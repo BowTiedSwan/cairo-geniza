@@ -1,0 +1,139 @@
+{
+  "id": "03",
+  "title": "Ten dirhams and half a measure of rose syrup",
+  "kicker": "Commerce and work · Two sides of a merchant’s note",
+  "description": "On a piece of paper just 107 millimetres wide, Abū Zikrī Kohen tells a reader how to split the cost of a commentary. Turn it over and the same merchant specifies exactly how much rose syrup to hand to the bearer. The two texts share a writer and a sheet; whether the errands had anything else in common is unknown.",
+  "records": [
+    {
+      "id": "03-book",
+      "title": "“You pay ten, and I forty”",
+      "shelfmark": "JRL B 4066, recto",
+      "pgpid": 5220,
+      "date": {
+        "label": "Undated; 12th century",
+        "start": 1101,
+        "end": 1200,
+        "basis": "Manchester dates the signed order on the reverse to the 12th century; it does not date this face separately. PGP attributes both texts to Abū Zikrī Kohen’s hand. The bounds 1101–1200 CE index that whole century, not a written date or the duration of the transaction."
+      },
+      "language": "Judaeo-Arabic in Hebrew script, with a Hebrew invocation and greeting",
+      "genre": "Business note",
+      "summary": "Abū Zikrī says he has sent the commentary as instructed. Then he does the sums for his correspondent: fifty dirhams in all, ten to be paid by the reader and forty by himself. The last request breaks off at the torn edge.",
+      "topics": ["Books", "Manuscript copies", "Prices", "Sharing costs"],
+      "people": [
+        {"name": "Abū Zikrī Kohen", "role": "Sender, identified by handwriting; also known as Yehuda b. Yosef ha-Kohen al-Sijilmāsī."},
+        {"name": "Unnamed correspondent", "role": "Addressed as “my lord”; had given instructions about the commentary."}
+      ],
+      "places": [
+        {"name": "Fustat", "lat": 30.00472, "lon": 31.2375, "role": "Abū Zikrī represented merchants in Fustat. Manchester records the Ben Ezra Synagogue there as the findspot. The note gives no address or place of writing."}
+      ],
+      "relationships": [
+        {"from": "Abū Zikrī Kohen", "to": "Unnamed correspondent", "type": "Sends a commentary and apportions its cost", "evidence": "Recto, lines 2–5: “I have sent you the commentary … You are to pay ten, and I … forty dirhams.”"}
+      ],
+      "events": [
+        {"name": "A book is sent", "detail": "The writer reports dispatching the commentary and sets out the shares of the bill. He does not say that the recipient has paid.", "sources": [
+          {"label": "Franklin’s edition of the book note", "url": "https://geniza.princeton.edu/en/documents/5220/", "note": "The dispatch is expressed in the past; the payment split follows in lines 3–5."}
+        ]}
+      ],
+      "edition": {
+        "citation": "Arnold Franklin, digital edition of JRL B 4066, recto, with a minor addition by Alan Elbaum (2023), Princeton Geniza Project v4.32.0, PGPID 5220; accessed 11 December 2026.",
+        "url": "https://geniza.princeton.edu/en/documents/5220/scholarship/",
+        "rights": "PGP identifies Arnold Franklin as editor; the export credits Alan Elbaum’s minor addition. PGP permits reuse of its transcriptions with citation. This text is supplied in the CC BY-NC 4.0 dataset; the scholarship entry gives no separate license for Franklin’s edition. Hebrew and English translations by this guide.",
+        "scope": "All six surviving lines as transcribed, including the invocation, crossed-out letters and broken ending.",
+        "note": "“The two copies are one” is literal: the writer does not explain in what respect they are alike. The word “ten” after “commentary” has no stated unit there; the total and shares are given next. [[אב]] is cancelled. The final אל[ preserves only the beginning of the next phrase. Brackets in translation mark expansions, uncertainty or loss."
+      },
+      "images": [
+        {"label": "Book note · recto", "url": "https://luna.manchester.ac.uk/luna/servlet/detail/ManchesterDev~95~2~36915~103087", "manifest": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/ManchesterDev~95~2~36915~103087/manifest", "allowExternalManifest": true, "directImageUrl": "https://luna.manchester.ac.uk/luna/servlet/iiif/ManchesterDev~95~2~36915~103087/full/1800,/0/default.jpg", "thumbnail": "assets/03-b4066-recto.jpg", "credit": "The University of Manchester Library, Rylands Genizah Collection, B 4066–1 (JRL0704313dc).", "reuseTerms": "CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Reduced-size image; no crop."}
+      ],
+      "passages": [
+        {
+          "label": "Recto · lines 1–3",
+          "original": "בשמ\nיא מולאי אלנסכתין ואחד וקד אנפדת לך\nאלפירוש בעשרה כמא רסמת ויכון אל",
+          "he": "בשמ[ך]. אדוני, שני העותקים הם אחד [כלומר, זהים?]. שלחתי לך את הפירוש בעשרה, כפי שהורית, והסכום",
+          "en": "In [Your] name. My lord, the two copies are one [and the same?]. I have sent you the commentary for ten, as you instructed. The total"
+        },
+        {
+          "label": "Recto · lines 4–6",
+          "original": "גמיע כמסין דרהם תדפע אנת עשרה\nואנא [[אב]] ארבעין דרהם ערפת חצרתך\nדלך ושלום ולא תכלי אל[",
+          "he": "יהיה חמישים דרהם. אתה תשלם עשרה, ואני [[אב — מחוק]] ארבעים דרהם. אני מביא זאת לידיעתך. ושלום. ואל תשאיר את ה־[…]",
+          "en": "will be fifty dirhams. You are to pay ten, and I [[ʾb, struck out]] forty dirhams. I let you know this, my lord. Peace. And do not leave the […]"
+        }
+      ],
+      "sources": [
+        {"label": "The book note and transcription", "url": "https://geniza.princeton.edu/en/documents/5220/", "note": "PGP identifies the hand and the commentary; the first-person wording and figures come from the text."},
+        {"label": "The signed order on the reverse", "url": "https://geniza.princeton.edu/en/documents/5221/", "note": "The second document on the same fragment, with an approximate date."},
+        {"label": "Manchester’s object record (IIIF)", "url": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/ManchesterDev~95~2~36915~103087/manifest", "note": "Paper, 68 × 107 mm; folio, findspot, image identification and item-specific rights."},
+        {"label": "Manchester’s date for the reverse", "url": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/ManchesterDev~95~2~36919~103088/manifest", "note": "The verso has the explicit “12th century” date. The recto’s century assignment is inferred from common authorship."},
+        {"label": "Abū Zikrī Kohen", "url": "https://geniza.princeton.edu/en/people/abu-zikri-kohen/", "note": "Names, profession and association with Fustat."},
+        {"label": "Fustat gazetteer entry", "url": "https://geniza.princeton.edu/en/places/fustat/", "note": "Coordinates are a city reference point."},
+        {"label": "PGP data and terms", "url": "https://github.com/princetongenizalab/pgp-metadata/tree/9ae0d99440bd01ca8271d65c37dcbcb12fc1dbce", "note": "The footnotes export includes Franklin’s transcription and the credit to Alan Elbaum; the dataset is CC BY-NC 4.0."},
+        {"label": "PGP transcription reuse and citation", "url": "https://geniza.princeton.edu/en/how-to/how-to-cite/", "note": "PGP invites use of its transcriptions with a citation naming the editor, shelfmark and project."}
+      ]
+    },
+    {
+      "id": "03-rose",
+      "title": "Rose syrup for the bearer",
+      "shelfmark": "JRL B 4066, verso",
+      "pgpid": 5221,
+      "date": {
+        "label": "Mid-12th century (estimated)",
+        "start": 1101,
+        "end": 1200,
+        "basis": "Manchester catalogues this signed order to the 12th century. The bounds 1101–1200 CE index that whole century, not an exact date or the duration of the transaction. PGP’s narrower mid-century dating is an estimate; no date is written."
+      },
+      "language": "Judaeo-Arabic in Hebrew script, with Hebrew formulae",
+      "genre": "Signed order for goods",
+      "summary": "The bearer is unnamed. Abū Zikrī signs an instruction to give that person half a raṭl of rose syrup only. The amount is a weight: nothing in the order sets a price or acknowledges delivery.",
+      "topics": ["Rose syrup", "Weights and measures", "Bearer orders", "Signatures"],
+      "people": [
+        {"name": "Abū Zikrī Kohen", "role": "Merchant who signed the order; the same hand wrote the book note on the recto."},
+        {"name": "Ibn al-Ḥasan al-Hūd (?)", "role": "Person instructed to hand over the syrup. Franklin reads Ibn; the catalogues also consider Abū."},
+        {"name": "Unnamed bearer", "role": "Person authorized to collect the syrup by presenting the note."}
+      ],
+      "places": [
+        {"name": "Fustat", "lat": 30.00472, "lon": 31.2375, "role": "Manchester gives the Ben Ezra Synagogue as the findspot. Abū Zikrī worked in Fustat; the order itself does not locate the handover."}
+      ],
+      "relationships": [
+        {"from": "Abū Zikrī Kohen", "to": "Ibn al-Ḥasan al-Hūd (?)", "type": "Issues an instruction", "evidence": "The signatory names the shaykh in line 3; the second part of the name is written above the line."},
+        {"from": "Ibn al-Ḥasan al-Hūd (?)", "to": "Unnamed bearer", "type": "Instructed to deliver goods", "evidence": "Lines 3–4 specify who is to receive half a raṭl and what it should contain. No receipt is recorded."}
+      ],
+      "events": [
+        {"name": "Syrup is ordered by weight", "detail": "A signed instruction authorizes the bearer to collect exactly half a raṭl of rose syrup. The inverted writing below belongs to another hand.", "sources": [
+          {"label": "Franklin’s edition of the order", "url": "https://geniza.princeton.edu/en/documents/5221/", "note": "Main writing, lines 3–5; the material beneath the order is separately identified by the editor."}
+        ]}
+      ],
+      "edition": {
+        "citation": "Arnold Franklin, digital edition of JRL B 4066, verso, Princeton Geniza Project v4.32.0, PGPID 5221; accessed 11 December 2026.",
+        "url": "https://geniza.princeton.edu/en/documents/5221/scholarship/",
+        "rights": "PGP identifies Arnold Franklin as editor and permits reuse of its transcriptions with citation. This text is supplied in the CC BY-NC 4.0 dataset; the scholarship entry gives no separate license for Franklin’s edition. PGP cites S. D. Goitein for its description, not this transcription. Hebrew and English translations by this guide.",
+        "scope": "All five lines of the order plus both lines recorded from the inverted writing in a different hand.",
+        "note": "אמת means “truth.” בשמ abbreviates an invocation. Slashes mark the word inserted above the line. Sharāb ward is rose syrup; raṭl is left as a unit of weight rather than converted to a modern pound. The dots are the editor’s unread line, not an omission from this guide."
+      },
+      "images": [
+        {"label": "Rose-syrup order · verso", "url": "https://luna.manchester.ac.uk/luna/servlet/detail/ManchesterDev~95~2~36919~103088", "manifest": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/ManchesterDev~95~2~36919~103088/manifest", "allowExternalManifest": true, "directImageUrl": "https://luna.manchester.ac.uk/luna/servlet/iiif/ManchesterDev~95~2~36919~103088/full/1800,/0/default.jpg", "thumbnail": "assets/03-b4066-verso.jpg", "credit": "The University of Manchester Library, Rylands Genizah Collection, B 4066–2 (JRL0704314dc).", "reuseTerms": "CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Reduced-size image; no crop."}
+      ],
+      "passages": [
+        {
+          "label": "Verso · order and signature, lines 1–5",
+          "original": "אמת\nבשמ\nידפע אלשיך אבן אלחסן //אלהוד// למוצלהא נצף רטל\nשראב ורד לא גיר\nאבו זכרי כהן",
+          "he": "אמת.\nבשמ[ך].\nייתן השייח׳ אבן אלחסן //אלהוד// למי שיביא את הפתק חצי רטל של סירופ ורדים בלבד.\nאבו זכרי כהן.",
+          "en": "Truth.\nIn [Your] name.\nLet the shaykh Ibn al-Ḥasan //al-Hūd// give whoever brings this note half a raṭl of rose syrup, nothing else.\nAbū Zikrī Kohen."
+        },
+        {
+          "label": "Verso · upside down below the order, in another hand",
+          "original": ".................................................\nושלום",
+          "he": "[שורה לא פוענחה]\nושלום.",
+          "en": "[One line undeciphered]\nAnd peace."
+        }
+      ],
+      "sources": [
+        {"label": "The order and transcription", "url": "https://geniza.princeton.edu/en/documents/5221/", "note": "PGP gives the uncertain reading of the addressee, the commodity, weight and approximate period."},
+        {"label": "The book note on the reverse", "url": "https://geniza.princeton.edu/en/documents/5220/", "note": "Same physical leaf and same writer. The book note does not name its addressee."},
+        {"label": "Manchester’s object record (IIIF)", "url": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/ManchesterDev~95~2~36919~103088/manifest", "note": "Identifies the signatory, date at century precision, material and findspot; gives rights for this image."},
+        {"label": "Abū Zikrī Kohen", "url": "https://geniza.princeton.edu/en/people/abu-zikri-kohen/", "note": "Merchant biography and his connection to Fustat."},
+        {"label": "Fustat gazetteer entry", "url": "https://geniza.princeton.edu/en/places/fustat/", "note": "Coordinates are a city reference point."},
+        {"label": "PGP data and terms", "url": "https://github.com/princetongenizalab/pgp-metadata/tree/9ae0d99440bd01ca8271d65c37dcbcb12fc1dbce", "note": "The footnotes export includes Franklin’s full edition, including the inverted text. Dataset: CC BY-NC 4.0."},
+        {"label": "PGP transcription reuse and citation", "url": "https://geniza.princeton.edu/en/how-to/how-to-cite/", "note": "PGP invites use of its transcriptions with a citation naming the editor, shelfmark and project."}
+      ]
+    }
+  ]
+}

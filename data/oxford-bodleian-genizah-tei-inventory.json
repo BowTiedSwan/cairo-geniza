@@ -1,0 +1,5140 @@
+{
+  "schema": "cairo-geniza.oxford-bodleian-tei-index.v1",
+  "holding": "Bodleian Libraries, University of Oxford",
+  "source_repository": "https://github.com/bodleian/genizah-mss",
+  "source_commit": "48ff4d6ee3bdf2584b195461b026c5497b7aadbe",
+  "source_tree": "b439bed0425769caabd2fccab6f0f3581ea9802a",
+  "source_tarball": "https://api.github.com/repos/bodleian/genizah-mss/tarball/48ff4d6ee3bdf2584b195461b026c5497b7aadbe",
+  "source_tarball_sha256": "a7976d218f24bb69ec9b359a63fe1c48abd93f036caef5b539dabec9dce1878b",
+  "retrieved_at_utc": "2026-12-11T14:52:20+00:00",
+  "record_count": 234,
+  "record_unit": "TEI XML records in collections/ at pinned source commit; repository includes manuscript descriptions beyond narrowly defined Genizah fragments; not a count of physical fragments or unique shelfmarks",
+  "credit": "Catalogue descriptions provided by Bodleian Libraries; cite the pinned source commit. Check Bodleian terms before redistribution or reuse. catalogue_url and tei_url resolve catalogue/XML records; digital_links are identifiers explicitly present in TEI (ARK identifiers represented as N2T resolver URLs), not downloaded image files.",
+  "records": [
+    {
+      "shelfmarks": [
+        "MS. Georg. c. 1 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0kp78gf76b9",
+        "ark:29072/x03f462653r1"
+      ],
+      "title": "Digital description of MS. Georg. c. 1 (P)",
+      "ms_id": "MS_Georg_c_1_P",
+      "tei_xml_id": "volume_1",
+      "is_stub": false,
+      "tei_file": "MS_Georg_c_1_P.xml",
+      "tei_blob_sha1": "6025655d9d7af1315556e45ef45c2d30e757e6e2",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Georg_c_1_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_1",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0kp78gf76b9",
+        "https://n2t.net/ark:29072/x03f462653r1"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Georg. d. 3 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0m326m109kz",
+        "ark:29072/x03j33333727"
+      ],
+      "title": "Digital description of MS. Georg. d. 3 (P)",
+      "ms_id": "MS_Georg_d_3_P",
+      "tei_xml_id": "volume_2",
+      "is_stub": false,
+      "tei_file": "MS_Georg_d_3_P.xml",
+      "tei_blob_sha1": "0ef42c12fae63f7b068662cb4b6ad56c2f6d92fc",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Georg_d_3_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_2",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0m326m109kz",
+        "https://n2t.net/ark:29072/x03j33333727"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 1"
+      ],
+      "ark_ids": [
+        "ark:29072/x03r074w03pg",
+        "ark:29072/x03n204020cz"
+      ],
+      "title": "Digital description of MS. Heb. a. 1",
+      "ms_id": "MS_Heb_a_1",
+      "tei_xml_id": "volume_3",
+      "is_stub": false,
+      "tei_file": "MS_Heb_a_1.xml",
+      "tei_blob_sha1": "04d1103a5d3972aec31daa16b11c8db75f07be23",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_1.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_3",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x03r074w03pg",
+        "https://n2t.net/ark:29072/x03n204020cz"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 2"
+      ],
+      "ark_ids": [
+        "ark:29072/x03x816n709t",
+        "ark:29072/x03t945r8703"
+      ],
+      "title": "Digital description of MS. Heb. a. 2",
+      "ms_id": "MS_Heb_a_2",
+      "tei_xml_id": "volume_4",
+      "is_stub": false,
+      "tei_file": "MS_Heb_a_2.xml",
+      "tei_blob_sha1": "36089f393ae9d63385ecca3e93a2083a0c09f0a1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_2.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_4",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_226",
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_227"
+      ],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x03x816n709t",
+        "https://n2t.net/ark:29072/x03t945r8703"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 2. fol. 1-12"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 2. fol. 1-12",
+      "ms_id": "MS_Heb_a_2_fol_1-12",
+      "tei_xml_id": "volume_226",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_2_fol_1-12.xml",
+      "tei_blob_sha1": "194eb08252924854239fe2a0bd28c5312bdfae92",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_2_fol_1-12.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_226",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_4"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 2. fol. 13-24"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 2. fol. 13-24",
+      "ms_id": "MS_Heb_a_2_fol_13-24",
+      "tei_xml_id": "volume_227",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_2_fol_13-24.xml",
+      "tei_blob_sha1": "a228d42dca7389666579bb864e15fe5ba582b680",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_2_fol_13-24.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_227",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_4"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 3"
+      ],
+      "ark_ids": [
+        "ark:29072/x044558f36xj",
+        "ark:29072/x041687j53mp"
+      ],
+      "title": "Digital description of MS. Heb. a. 3",
+      "ms_id": "MS_Heb_a_3",
+      "tei_xml_id": "volume_5",
+      "is_stub": false,
+      "tei_file": "MS_Heb_a_3.xml",
+      "tei_blob_sha1": "3cd0311dd49d2192ff7951c3df4ae92a8c10e4bc",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_3.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_5",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_228",
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_229",
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_230",
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_231",
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_232"
+      ],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x044558f36xj",
+        "https://n2t.net/ark:29072/x041687j53mp"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 3. fol. 1-13"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 3. fol. 1-13",
+      "ms_id": "MS_Heb_a_3_fol_1-13",
+      "tei_xml_id": "volume_228",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_3_fol_1-13.xml",
+      "tei_blob_sha1": "89743b98c2c7b227aa0411daf1c8fd88b1023c53",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_3_fol_1-13.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_228",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_5"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 3. fol. 14-26"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 3. fol. 14-26",
+      "ms_id": "MS_Heb_a_3_fol_14-26",
+      "tei_xml_id": "volume_229",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_3_fol_14-26.xml",
+      "tei_blob_sha1": "a41e3051fb73526712ac2eae2eae5bd0589848b2",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_3_fol_14-26.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_229",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_5"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 3. fol. 27-36"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 3. fol. 27-36",
+      "ms_id": "MS_Heb_a_3_fol_27-36",
+      "tei_xml_id": "volume_230",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_3_fol_27-36.xml",
+      "tei_blob_sha1": "f789f1637a2dc7aeb635f3474d679de895b00973",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_3_fol_27-36.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_230",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_5"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 3. fol. 37-41"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 3. fol. 37-41",
+      "ms_id": "MS_Heb_a_3_fol_37-41",
+      "tei_xml_id": "volume_231",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_3_fol_37-41.xml",
+      "tei_blob_sha1": "8c474a801a05eecef5110a5e81abe9eb8578e42c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_3_fol_37-41.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_231",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_5"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 3. fol. 42-46"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 3. fol. 42-46",
+      "ms_id": "MS_Heb_a_3_fol_42-46",
+      "tei_xml_id": "volume_232",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_3_fol_42-46.xml",
+      "tei_blob_sha1": "0c9b28e06835bc334e76f0eb9bc15ff1655e8465",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_3_fol_42-46.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_232",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_5"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 4"
+      ],
+      "ark_ids": [
+        "ark:29072/x04b29b703jc",
+        "ark:29072/x047429b207m"
+      ],
+      "title": "Digital description of MS. Heb. a. 4",
+      "ms_id": "MS_Heb_a_4",
+      "tei_xml_id": "volume_6",
+      "is_stub": false,
+      "tei_file": "MS_Heb_a_4.xml",
+      "tei_blob_sha1": "aac8e052084f64aaf67730f26127a31ba77a9e5a",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_4.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_6",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_233",
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_234"
+      ],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x04b29b703jc",
+        "https://n2t.net/ark:29072/x047429b207m"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 4. fol. 1-7"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 4. fol. 1-7",
+      "ms_id": "MS_Heb_a_4_fol_1-7",
+      "tei_xml_id": "volume_233",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_4_fol_1-7.xml",
+      "tei_blob_sha1": "74a4f2f63834842c5b2eda02488aba7213737257",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_4_fol_1-7.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_233",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_6"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. a. 4. fol. 8-14"
+      ],
+      "ark_ids": [],
+      "title": "MS. Heb. a. 4. fol. 8-14",
+      "ms_id": "MS_Heb_a_4_fol_8-14",
+      "tei_xml_id": "volume_234",
+      "is_stub": true,
+      "tei_file": "MS_Heb_a_4_fol_8-14.xml",
+      "tei_blob_sha1": "5bd3a540d7c51654722c78eb8c6e1074a635023a",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_a_4_fol_8-14.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_234",
+      "catalogue_links": [
+        "https://hebrew.bodleian.ox.ac.uk/catalog/volume_6"
+      ],
+      "digital_links": []
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 1"
+      ],
+      "ark_ids": [
+        "ark:29072/x04j03d07054",
+        "ark:29072/x04f16c386v2"
+      ],
+      "title": "Digital description of MS. Heb. b. 1",
+      "ms_id": "MS_Heb_b_1",
+      "tei_xml_id": "volume_7",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_1.xml",
+      "tei_blob_sha1": "5c027e2e14e5434f14fbbcff43124adee5525ec5",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_1.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_7",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x04j03d07054",
+        "https://n2t.net/ark:29072/x04f16c386v2"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 10"
+      ],
+      "ark_ids": [
+        "ark:29072/x04q77fs36s3",
+        "ark:29072/x04m90dw53gb"
+      ],
+      "title": "Digital description of MS. Heb. b. 10",
+      "ms_id": "MS_Heb_b_10",
+      "tei_xml_id": "volume_8",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_10.xml",
+      "tei_blob_sha1": "172a52f2bbbcbac684c37a54250e71943b648a0e",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_10.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_8",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x04q77fs36s3",
+        "https://n2t.net/ark:29072/x04m90dw53gb"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 11"
+      ],
+      "ark_ids": [
+        "ark:29072/x04x51hk03d1",
+        "ark:29072/x04t64gp2035"
+      ],
+      "title": "Digital description of MS. Heb. b. 11",
+      "ms_id": "MS_Heb_b_11",
+      "tei_xml_id": "volume_9",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_11.xml",
+      "tei_blob_sha1": "ad70ef82be3d6d0c3eda5d77783908df8b75fbfc",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_11.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_9",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x04x51hk03d1",
+        "https://n2t.net/ark:29072/x04t64gp2035"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 12"
+      ],
+      "ark_ids": [
+        "ark:29072/x05425kb701s",
+        "ark:29072/x05138jf86qq"
+      ],
+      "title": "Digital description of MS. Heb. b. 12",
+      "ms_id": "MS_Heb_b_12",
+      "tei_xml_id": "volume_10",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_12.xml",
+      "tei_blob_sha1": "90828170f96588debd611aa587badc73de4b44ba",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_12.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_10",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05425kb701s",
+        "https://n2t.net/ark:29072/x05138jf86qq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 13"
+      ],
+      "ark_ids": [
+        "ark:29072/x05999n436n0",
+        "ark:29072/x05712m753bn"
+      ],
+      "title": "Digital description of MS. Heb. b. 13",
+      "ms_id": "MS_Heb_b_13",
+      "tei_xml_id": "volume_11",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_13.xml",
+      "tei_blob_sha1": "01f021a33d2af7e25f558f797304f891e29e9c07",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_13.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_11",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05999n436n0",
+        "https://n2t.net/ark:29072/x05712m753bn"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 17"
+      ],
+      "ark_ids": [
+        "ark:29072/x05h73px038p",
+        "ark:29072/x05d86p119zv"
+      ],
+      "title": "Digital description of MS. Heb. b. 17",
+      "ms_id": "MS_Heb_b_17",
+      "tei_xml_id": "volume_12",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_17.xml",
+      "tei_blob_sha1": "5d06eec9c69aaf89233d08c91e0031654ef1564c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_17.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_12",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05h73px038p",
+        "https://n2t.net/ark:29072/x05d86p119zv"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 18"
+      ],
+      "ark_ids": [
+        "ark:29072/x05q47rp69w4",
+        "ark:29072/x05m60qs86kc"
+      ],
+      "title": "Digital description of MS. Heb. b. 18",
+      "ms_id": "MS_Heb_b_18",
+      "tei_xml_id": "volume_13",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_18.xml",
+      "tei_blob_sha1": "f3d61b47c2a53c7aff8cb5658aecb0076ddba0fb",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_18.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_13",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05q47rp69w4",
+        "https://n2t.net/ark:29072/x05m60qs86kc"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 2"
+      ],
+      "ark_ids": [
+        "ark:29072/x05x21tg36h2",
+        "ark:29072/x05t34sk5366"
+      ],
+      "title": "Digital description of MS. Heb. b. 2",
+      "ms_id": "MS_Heb_b_2",
+      "tei_xml_id": "volume_14",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_2.xml",
+      "tei_blob_sha1": "7fe1246ceb00901ffc32d1e4925087146c212876",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_2.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_14",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05x21tg36h2",
+        "https://n2t.net/ark:29072/x05t34sk5366"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 3"
+      ],
+      "ark_ids": [
+        "ark:29072/x06395w8034k",
+        "ark:29072/x06108vc19tx"
+      ],
+      "title": "Digital description of MS. Heb. b. 3",
+      "ms_id": "MS_Heb_b_3",
+      "tei_xml_id": "volume_15",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_3.xml",
+      "tei_blob_sha1": "2981a78fe558773c9cfdb5154ea60500931224ee",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_3.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_15",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06395w8034k",
+        "https://n2t.net/ark:29072/x06108vc19tx"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 4"
+      ],
+      "ark_ids": [
+        "ark:29072/x06969z169r1",
+        "ark:29072/x06682x486f8"
+      ],
+      "title": "Digital description of MS. Heb. b. 4",
+      "ms_id": "MS_Heb_b_4",
+      "tei_xml_id": "volume_16",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_4.xml",
+      "tei_blob_sha1": "515abbd8fb223021c60df1fd548c9e919d3d90b4",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_4.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_16",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06969z169r1",
+        "https://n2t.net/ark:29072/x06682x486f8"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 5"
+      ],
+      "ark_ids": [
+        "ark:29072/x06h440t36cx",
+        "ark:29072/x06d56zx532v"
+      ],
+      "title": "Digital description of MS. Heb. b. 5",
+      "ms_id": "MS_Heb_b_5",
+      "tei_xml_id": "volume_17",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_5.xml",
+      "tei_blob_sha1": "8c8103322e4f8c4c5a8bf97e4081edf1081f50f3",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_5.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_17",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06h440t36cx",
+        "https://n2t.net/ark:29072/x06d56zx532v"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 7"
+      ],
+      "ark_ids": [
+        "ark:29072/x06q182m030r",
+        "ark:29072/x06m311q19ps"
+      ],
+      "title": "Digital description of MS. Heb. b. 7",
+      "ms_id": "MS_Heb_b_7",
+      "tei_xml_id": "volume_18",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_7.xml",
+      "tei_blob_sha1": "14928388a4bb7ccd2684baa27e46f0ec0d45cb1b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_7.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_18",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06q182m030r",
+        "https://n2t.net/ark:29072/x06m311q19ps"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 8"
+      ],
+      "ark_ids": [
+        "ark:29072/x06w924c69mw",
+        "ark:29072/x06t053g869f"
+      ],
+      "title": "Digital description of MS. Heb. b. 8",
+      "ms_id": "MS_Heb_b_8",
+      "tei_xml_id": "volume_19",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_8.xml",
+      "tei_blob_sha1": "de3606eb42b12f9af0d60290af81ae44b41fae55",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_8.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_19",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06w924c69mw",
+        "https://n2t.net/ark:29072/x06t053g869f"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. b. 9"
+      ],
+      "ark_ids": [
+        "ark:29072/x0736665367t",
+        "ark:29072/x070795852xm"
+      ],
+      "title": "Digital description of MS. Heb. b. 9",
+      "ms_id": "MS_Heb_b_9",
+      "tei_xml_id": "volume_20",
+      "is_stub": false,
+      "tei_file": "MS_Heb_b_9.xml",
+      "tei_blob_sha1": "7285089189b33ea2944ff89aabf9f2b1b066714c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_b_9.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_20",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0736665367t",
+        "https://n2t.net/ark:29072/x070795852xm"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 1"
+      ],
+      "ark_ids": [
+        "ark:29072/x079407z02v5",
+        "ark:29072/x076537219jp"
+      ],
+      "title": "Digital description of MS. Heb. c. 1",
+      "ms_id": "MS_Heb_c_1",
+      "tei_xml_id": "volume_21",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_1.xml",
+      "tei_blob_sha1": "81d4ea8819f62eab6adca698f912955b3de8fcae",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_1.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_21",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x079407z02v5",
+        "https://n2t.net/ark:29072/x076537219jp"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 10"
+      ],
+      "ark_ids": [
+        "ark:29072/x07h149q69gz",
+        "ark:29072/x07d278t8653"
+      ],
+      "title": "Digital description of MS. Heb. c. 10",
+      "ms_id": "MS_Heb_c_10",
+      "tei_xml_id": "volume_22",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_10.xml",
+      "tei_blob_sha1": "dfe38c48564f410bed1151e738b7c0d84d233da9",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_10.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_22",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x07h149q69gz",
+        "https://n2t.net/ark:29072/x07d278t8653"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 11"
+      ],
+      "ark_ids": [
+        "ark:29072/x07p88ch363c",
+        "ark:29072/x07m01bm52sp"
+      ],
+      "title": "Digital description of MS. Heb. c. 11",
+      "ms_id": "MS_Heb_c_11",
+      "tei_xml_id": "volume_23",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_11.xml",
+      "tei_blob_sha1": "1faee42af673b2e2a9650490ad76ceac5c9ab94d",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_11.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_23",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x07p88ch363c",
+        "https://n2t.net/ark:29072/x07m01bm52sp"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 12"
+      ],
+      "ark_ids": [
+        "ark:29072/x07w62f902qz",
+        "ark:29072/x07s75dd19d7"
+      ],
+      "title": "Digital description of MS. Heb. c. 12",
+      "ms_id": "MS_Heb_c_12",
+      "tei_xml_id": "volume_24",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_12.xml",
+      "tei_blob_sha1": "f8d2865aeda2f463bbbcb58e53b2a939b0e68661",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_12.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_24",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x07w62f902qz",
+        "https://n2t.net/ark:29072/x07s75dd19d7"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 13"
+      ],
+      "ark_ids": [
+        "ark:29072/x08336h269bv",
+        "ark:29072/x08049g58610"
+      ],
+      "title": "Digital description of MS. Heb. c. 13",
+      "ms_id": "MS_Heb_c_13",
+      "tei_xml_id": "volume_25",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_13.xml",
+      "tei_blob_sha1": "08aa457444f47d9d229f4e1bb6a802181825ac6c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_13.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_25",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08336h269bv",
+        "https://n2t.net/ark:29072/x08049g58610"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 14 (R)"
+      ],
+      "ark_ids": [
+        "ark:29072/x08910jv35z6",
+        "ark:29072/x08623hz52nb"
+      ],
+      "title": "Digital description of MS. Heb. c. 14 (R)",
+      "ms_id": "MS_Heb_c_14_R",
+      "tei_xml_id": "volume_26",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_14_R.xml",
+      "tei_blob_sha1": "546166fc19164a8dd847f3b788d7fe27b730d02e",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_14_R.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_26",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08910jv35z6",
+        "https://n2t.net/ark:29072/x08623hz52nb"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 16"
+      ],
+      "ark_ids": [
+        "ark:29072/x08g84mn02km",
+        "ark:29072/x08c97kr198w"
+      ],
+      "title": "Digital description of MS. Heb. c. 16",
+      "ms_id": "MS_Heb_c_16",
+      "tei_xml_id": "volume_27",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_16.xml",
+      "tei_blob_sha1": "a353ec68b340b5b27908eced37104efcb47c5407",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_16.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_27",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08g84mn02km",
+        "https://n2t.net/ark:29072/x08c97kr198w"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 17"
+      ],
+      "ark_ids": [
+        "ark:29072/x08p58pd696d",
+        "ark:29072/x08k71nh85w9"
+      ],
+      "title": "Digital description of MS. Heb. c. 17",
+      "ms_id": "MS_Heb_c_17",
+      "tei_xml_id": "volume_28",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_17.xml",
+      "tei_blob_sha1": "983f5471b17a62b4c5f8425b1ed45a1a69fa0b03",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_17.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_28",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08p58pd696d",
+        "https://n2t.net/ark:29072/x08k71nh85w9"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 18"
+      ],
+      "ark_ids": [
+        "ark:29072/x08w32r635t0",
+        "ark:29072/x08s45q952h4"
+      ],
+      "title": "Digital description of MS. Heb. c. 18",
+      "ms_id": "MS_Heb_c_18",
+      "tei_xml_id": "volume_29",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_18.xml",
+      "tei_blob_sha1": "48b1157c808352f94c7f05a70277c4b23fa9e8e3",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_18.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_29",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08w32r635t0",
+        "https://n2t.net/ark:29072/x08s45q952h4"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 19"
+      ],
+      "ark_ids": [
+        "ark:29072/x09306t002fx",
+        "ark:29072/x09019s31946"
+      ],
+      "title": "Digital description of MS. Heb. c. 19",
+      "ms_id": "MS_Heb_c_19",
+      "tei_xml_id": "volume_30",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_19.xml",
+      "tei_blob_sha1": "46458188ac5045010cfd3916e7f6d48878fb954f",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_19.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_30",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09306t002fx",
+        "https://n2t.net/ark:29072/x09019s31946"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 20"
+      ],
+      "ark_ids": [
+        "ark:29072/x09880vr6925",
+        "ark:29072/x09593tv85rz"
+      ],
+      "title": "Digital description of MS. Heb. c. 20",
+      "ms_id": "MS_Heb_c_20",
+      "tei_xml_id": "volume_31",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_20.xml",
+      "tei_blob_sha1": "21d72f877243a39ea6abefd86733a09bbe2139fb",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_20.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_31",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09880vr6925",
+        "https://n2t.net/ark:29072/x09593tv85rz"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 21"
+      ],
+      "ark_ids": [
+        "ark:29072/x09g54xj35pn",
+        "ark:29072/x09c67wn52cs"
+      ],
+      "title": "Digital description of MS. Heb. c. 21",
+      "ms_id": "MS_Heb_c_21",
+      "tei_xml_id": "volume_32",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_21.xml",
+      "tei_blob_sha1": "e5abb67ca156eba535ae309a0d63abfd61af9412",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_21.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_32",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09g54xj35pn",
+        "https://n2t.net/ark:29072/x09c67wn52cs"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 23"
+      ],
+      "ark_ids": [
+        "ark:29072/x09p290b029p",
+        "ark:29072/x09k41zf190v"
+      ],
+      "title": "Digital description of MS. Heb. c. 23",
+      "ms_id": "MS_Heb_c_23",
+      "tei_xml_id": "volume_33",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_23.xml",
+      "tei_blob_sha1": "61983877a85661360578676d22df4a3330f4bddc",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_23.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_33",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09p290b029p",
+        "https://n2t.net/ark:29072/x09k41zf190v"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 26"
+      ],
+      "ark_ids": [
+        "ark:29072/x09w032368x7",
+        "ark:29072/x09s161685mc"
+      ],
+      "title": "Digital description of MS. Heb. c. 26",
+      "ms_id": "MS_Heb_c_26",
+      "tei_xml_id": "volume_34",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_26.xml",
+      "tei_blob_sha1": "7b97efaca4fc5f36b26a0741a264a0ff278d3841",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_26.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_34",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09w032368x7",
+        "https://n2t.net/ark:29072/x09s161685mc"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 27"
+      ],
+      "ark_ids": [
+        "ark:29072/x0b2773w35jh",
+        "ark:29072/x09z9030527w"
+      ],
+      "title": "Digital description of MS. Heb. c. 27",
+      "ms_id": "MS_Heb_c_27",
+      "tei_xml_id": "volume_35",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_27.xml",
+      "tei_blob_sha1": "bf43cd10c443c214b52bc97487e7e2fe065849a1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_27.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_35",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0b2773w35jh",
+        "https://n2t.net/ark:29072/x09z9030527w"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 28"
+      ],
+      "ark_ids": [
+        "ark:29072/x0b8515p025f",
+        "ark:29072/x0b5644s18vc"
+      ],
+      "title": "Digital description of MS. Heb. c. 28",
+      "ms_id": "MS_Heb_c_28",
+      "tei_xml_id": "volume_36",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_28.xml",
+      "tei_blob_sha1": "0038aac4007b5b387c6bd853417b9584ddd2ccdc",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_28.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_36",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0b8515p025f",
+        "https://n2t.net/ark:29072/x0b5644s18vc"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 50"
+      ],
+      "ark_ids": [
+        "ark:29072/x0bg257f68sw",
+        "ark:29072/x0bc386j85g1"
+      ],
+      "title": "Digital description of MS. Heb. c. 50",
+      "ms_id": "MS_Heb_c_50",
+      "tei_xml_id": "volume_37",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_50.xml",
+      "tei_blob_sha1": "53e9b71518cd046dc5ebc4a99f4e0214a77219a3",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_50.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_37",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0bg257f68sw",
+        "https://n2t.net/ark:29072/x0bc386j85g1"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 51"
+      ],
+      "ark_ids": [
+        "ark:29072/x0bn999735d9",
+        "ark:29072/x0bk128b523z"
+      ],
+      "title": "Digital description of MS. Heb. c. 51",
+      "ms_id": "MS_Heb_c_51",
+      "tei_xml_id": "volume_38",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_51.xml",
+      "tei_blob_sha1": "a5ddce172b486e042d9c64162a343734198637cd",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_51.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_38",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0bn999735d9",
+        "https://n2t.net/ark:29072/x0bk128b523z"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 52"
+      ],
+      "ark_ids": [
+        "ark:29072/x0bv73c10217",
+        "ark:29072/x0br86b418q5"
+      ],
+      "title": "Digital description of MS. Heb. c. 52",
+      "ms_id": "MS_Heb_c_52",
+      "tei_xml_id": "volume_39",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_52.xml",
+      "tei_blob_sha1": "6b7904ae67a5f3bfb9bfb1cd9e9d17a0c7454fa4",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_52.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_39",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0bv73c10217",
+        "https://n2t.net/ark:29072/x0br86b418q5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 53"
+      ],
+      "ark_ids": [
+        "ark:29072/x0c247ds68nj",
+        "ark:29072/x0bz60cw85bp"
+      ],
+      "title": "Digital description of MS. Heb. c. 53",
+      "ms_id": "MS_Heb_c_53",
+      "tei_xml_id": "volume_40",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_53.xml",
+      "tei_blob_sha1": "162ea72d601019e5cdd07cf22ea72c336cb6db79",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_53.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_40",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0c247ds68nj",
+        "https://n2t.net/ark:29072/x0bz60cw85bp"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 54"
+      ],
+      "ark_ids": [
+        "ark:29072/x0c821gk358g",
+        "ark:29072/x0c534fp51z8"
+      ],
+      "title": "Digital description of MS. Heb. c. 54",
+      "ms_id": "MS_Heb_c_54",
+      "tei_xml_id": "volume_41",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_54.xml",
+      "tei_blob_sha1": "f453aeacdaaaf6454b5e93ad3ceea9d34629766b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_54.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_41",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0c821gk358g",
+        "https://n2t.net/ark:29072/x0c534fp51z8"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 55"
+      ],
+      "ark_ids": [
+        "ark:29072/x0cf95jc01wj",
+        "ark:29072/x0cc08hg18k7"
+      ],
+      "title": "Digital description of MS. Heb. c. 55",
+      "ms_id": "MS_Heb_c_55",
+      "tei_xml_id": "volume_42",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_55.xml",
+      "tei_blob_sha1": "cc1d29bc534d88ac8321c33dc7198898fbb44ce0",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_55.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_42",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0cf95jc01wj",
+        "https://n2t.net/ark:29072/x0cc08hg18k7"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 56"
+      ],
+      "ark_ids": [
+        "ark:29072/x0cn69m468hb",
+        "ark:29072/x0cj82k7856k"
+      ],
+      "title": "Digital description of MS. Heb. c. 56",
+      "ms_id": "MS_Heb_c_56",
+      "tei_xml_id": "volume_43",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_56.xml",
+      "tei_blob_sha1": "7d553bfd7a998056a0be577ca6d1bd7f9aaf03f0",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_56.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_43",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0cn69m468hb",
+        "https://n2t.net/ark:29072/x0cj82k7856k"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 8"
+      ],
+      "ark_ids": [
+        "ark:29072/x0cv43nx3541",
+        "ark:29072/x0cr56n151t2"
+      ],
+      "title": "Digital description of MS. Heb. c. 8",
+      "ms_id": "MS_Heb_c_8",
+      "tei_xml_id": "volume_44",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_8.xml",
+      "tei_blob_sha1": "8ff47754236865ad06a5a3efee6a1bb2fd0df0e4",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_8.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_44",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0cv43nx3541",
+        "https://n2t.net/ark:29072/x0cr56n151t2"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. c. 9"
+      ],
+      "ark_ids": [
+        "ark:29072/x0d217qq01rm",
+        "ark:29072/x0cz30pt18fw"
+      ],
+      "title": "Digital description of MS. Heb. c. 9",
+      "ms_id": "MS_Heb_c_9",
+      "tei_xml_id": "volume_45",
+      "is_stub": false,
+      "tei_file": "MS_Heb_c_9.xml",
+      "tei_blob_sha1": "f69c6a7b2380291ceaa309126130f0df9411aac0",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_c_9.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_45",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0d217qq01rm",
+        "https://n2t.net/ark:29072/x0cz30pt18fw"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 19"
+      ],
+      "ark_ids": [
+        "ark:29072/x0d791sg68c3",
+        "ark:29072/x0d504rk852n"
+      ],
+      "title": "Digital description of MS. Heb. d. 19",
+      "ms_id": "MS_Heb_d_19",
+      "tei_xml_id": "volume_46",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_19.xml",
+      "tei_blob_sha1": "d8d009e84ef34d66cc4864371a94328f5ac79202",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_19.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_46",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0d791sg68c3",
+        "https://n2t.net/ark:29072/x0d504rk852n"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 20"
+      ],
+      "ark_ids": [
+        "ark:29072/x0df65v8350x",
+        "ark:29072/x0db78tc51pq"
+      ],
+      "title": "Digital description of MS. Heb. d. 20",
+      "ms_id": "MS_Heb_d_20",
+      "tei_xml_id": "volume_47",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_20.xml",
+      "tei_blob_sha1": "e48aa184f341230a69003000c52b7a66dff5e767",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_20.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_47",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0df65v8350x",
+        "https://n2t.net/ark:29072/x0db78tc51pq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 21"
+      ],
+      "ark_ids": [
+        "ark:29072/x0dn39x201md",
+        "ark:29072/x0dj52w5189s"
+      ],
+      "title": "Digital description of MS. Heb. d. 21",
+      "ms_id": "MS_Heb_d_21",
+      "tei_xml_id": "volume_48",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_21.xml",
+      "tei_blob_sha1": "ba53a2ae63066eae3bd0d7f85fff5f046a903a6f",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_21.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_48",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0dn39x201md",
+        "https://n2t.net/ark:29072/x0dj52w5189s"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 22"
+      ],
+      "ark_ids": [
+        "ark:29072/x0dv13zt6872",
+        "ark:29072/x0dr26xx84xv"
+      ],
+      "title": "Digital description of MS. Heb. d. 22",
+      "ms_id": "MS_Heb_d_22",
+      "tei_xml_id": "volume_49",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_22.xml",
+      "tei_blob_sha1": "3948ce52d3bfca55d253c6038e20dea47096324a",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_22.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_49",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0dv13zt6872",
+        "https://n2t.net/ark:29072/x0dr26xx84xv"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 23"
+      ],
+      "ark_ids": [
+        "ark:29072/x0f1881m34vf",
+        "ark:29072/x0dz010q51j0"
+      ],
+      "title": "Digital description of MS. Heb. d. 23",
+      "ms_id": "MS_Heb_d_23",
+      "tei_xml_id": "volume_50",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_23.xml",
+      "tei_blob_sha1": "70ae7fa67a2edcb579a20a161d9260b7f8082ff1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_23.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_50",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0f1881m34vf",
+        "https://n2t.net/ark:29072/x0dz010q51j0"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 24"
+      ],
+      "ark_ids": [
+        "ark:29072/x0f7623d01gc",
+        "ark:29072/x0f4752h185n"
+      ],
+      "title": "Digital description of MS. Heb. d. 24",
+      "ms_id": "MS_Heb_d_24",
+      "tei_xml_id": "volume_51",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_24.xml",
+      "tei_blob_sha1": "b9b657f40806e4740fe091107407c7719f4e0557",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_24.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_51",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0f7623d01gc",
+        "https://n2t.net/ark:29072/x0f4752h185n"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 25"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ff36556835",
+        "ark:29072/x0fb494884sz"
+      ],
+      "title": "Digital description of MS. Heb. d. 25",
+      "ms_id": "MS_Heb_d_25",
+      "tei_xml_id": "volume_52",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_25.xml",
+      "tei_blob_sha1": "7b006b5c81b433ade22a5247ab1a1c4308d4e9ed",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_25.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_52",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ff36556835",
+        "https://n2t.net/ark:29072/x0fb494884sz"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 26"
+      ],
+      "ark_ids": [
+        "ark:29072/x0fn106z34qh",
+        "ark:29072/x0fj236251dw"
+      ],
+      "title": "Digital description of MS. Heb. d. 26",
+      "ms_id": "MS_Heb_d_26",
+      "tei_xml_id": "volume_53",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_26.xml",
+      "tei_blob_sha1": "a0d4608d19e6d244aa40a2a3ce6e2a5fc5e7163f",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_26.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_53",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0fn106z34qh",
+        "https://n2t.net/ark:29072/x0fj236251dw"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 27"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ft848r01bx",
+        "ark:29072/x0fq977v1816"
+      ],
+      "title": "Digital description of MS. Heb. d. 27",
+      "ms_id": "MS_Heb_d_27",
+      "tei_xml_id": "volume_54",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_27.xml",
+      "tei_blob_sha1": "e13e8c922b2a5b85a9357894eb4bc0c0d6c83744",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_27.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_54",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ft848r01bx",
+        "https://n2t.net/ark:29072/x0fq977v1816"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 28"
+      ],
+      "ark_ids": [
+        "ark:29072/x0g158bh67zg",
+        "ark:29072/x0fx719m84nm"
+      ],
+      "title": "Digital description of MS. Heb. d. 28",
+      "ms_id": "MS_Heb_d_28",
+      "tei_xml_id": "volume_55",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_28.xml",
+      "tei_blob_sha1": "35a6f8ea4cca17b7b0019169fa44b79faf01295d",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_28.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_55",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0g158bh67zg",
+        "https://n2t.net/ark:29072/x0fx719m84nm"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 29"
+      ],
+      "ark_ids": [
+        "ark:29072/x0g732d934kd",
+        "ark:29072/x0g445cd518j"
+      ],
+      "title": "Digital description of MS. Heb. d. 29",
+      "ms_id": "MS_Heb_d_29",
+      "tei_xml_id": "volume_56",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_29.xml",
+      "tei_blob_sha1": "959d93d16369cf158dc04841912bd02ea965b30c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_29.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_56",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0g732d934kd",
+        "https://n2t.net/ark:29072/x0g445cd518j"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 31"
+      ],
+      "ark_ids": [
+        "ark:29072/x0gf06g30167",
+        "ark:29072/x0gb19f617w5"
+      ],
+      "title": "Digital description of MS. Heb. d. 31",
+      "ms_id": "MS_Heb_d_31",
+      "tei_xml_id": "volume_57",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_31.xml",
+      "tei_blob_sha1": "cb74fe1dde38b942453ab5a2a23f5516d86b4868",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_31.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_57",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0gf06g30167",
+        "https://n2t.net/ark:29072/x0gb19f617w5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 32"
+      ],
+      "ark_ids": [
+        "ark:29072/x0gm80hv67t4",
+        "ark:29072/x0gh93gz84h8"
+      ],
+      "title": "Digital description of MS. Heb. d. 32",
+      "ms_id": "MS_Heb_d_32",
+      "tei_xml_id": "volume_58",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_32.xml",
+      "tei_blob_sha1": "65c10488925996aec4e692bcc949dd06af0e18f1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_32.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_58",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0gm80hv67t4",
+        "https://n2t.net/ark:29072/x0gh93gz84h8"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 33"
+      ],
+      "ark_ids": [
+        "ark:29072/x0gt54kn34fz",
+        "ark:29072/x0gq67jr5143"
+      ],
+      "title": "Digital description of MS. Heb. d. 33",
+      "ms_id": "MS_Heb_d_33",
+      "tei_xml_id": "volume_59",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_33.xml",
+      "tei_blob_sha1": "c90dd5cdb63ac31e99d1c394988b717308062f4b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_33.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_59",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0gt54kn34fz",
+        "https://n2t.net/ark:29072/x0gq67jr5143"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 34"
+      ],
+      "ark_ids": [
+        "ark:29072/x0h128nf012w",
+        "ark:29072/x0gx41mj17rt"
+      ],
+      "title": "Digital description of MS. Heb. d. 34",
+      "ms_id": "MS_Heb_d_34",
+      "tei_xml_id": "volume_60",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_34.xml",
+      "tei_blob_sha1": "6b9c638bfb8fba4b6e72fd383c08a35e9a0b0134",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_34.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_60",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0h128nf012w",
+        "https://n2t.net/ark:29072/x0gx41mj17rt"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 35"
+      ],
+      "ark_ids": [
+        "ark:29072/x0h702q667pf",
+        "ark:29072/x0h415p984ck"
+      ],
+      "title": "Digital description of MS. Heb. d. 35",
+      "ms_id": "MS_Heb_d_35",
+      "tei_xml_id": "volume_61",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_35.xml",
+      "tei_blob_sha1": "59a55680a03f7c3d4ee6348aa4f07029df46ddb6",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_35.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_61",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0h702q667pf",
+        "https://n2t.net/ark:29072/x0h415p984ck"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 36"
+      ],
+      "ark_ids": [
+        "ark:29072/x0hd76s0349v",
+        "ark:29072/x0h989r35100"
+      ],
+      "title": "Digital description of MS. Heb. d. 36",
+      "ms_id": "MS_Heb_d_36",
+      "tei_xml_id": "volume_62",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_36.xml",
+      "tei_blob_sha1": "cf0ad3a24655fcab4d3c7b7e84d61abf050a2017",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_36.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_62",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0hd76s0349v",
+        "https://n2t.net/ark:29072/x0h989r35100"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 37"
+      ],
+      "ark_ids": [
+        "ark:29072/x0hm50ts00x6",
+        "ark:29072/x0hh63sw17mg"
+      ],
+      "title": "Digital description of MS. Heb. d. 37",
+      "ms_id": "MS_Heb_d_37",
+      "tei_xml_id": "volume_63",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_37.xml",
+      "tei_blob_sha1": "013fc1034247dcdbdce7b84ae5695b822fe62d01",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_37.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_63",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0hm50ts00x6",
+        "https://n2t.net/ark:29072/x0hh63sw17mg"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 38"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ht24wj67j0",
+        "ark:29072/x0hq37vn8474"
+      ],
+      "title": "Digital description of MS. Heb. d. 38",
+      "ms_id": "MS_Heb_d_38",
+      "tei_xml_id": "volume_64",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_38.xml",
+      "tei_blob_sha1": "7d89942b86ec2950c105f507d8592913f748f305",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_38.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_64",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ht24wj67j0",
+        "https://n2t.net/ark:29072/x0hq37vn8474"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 39"
+      ],
+      "ark_ids": [
+        "ark:29072/x0j098zb345h",
+        "ark:29072/x0hx11xf50vq"
+      ],
+      "title": "Digital description of MS. Heb. d. 39",
+      "ms_id": "MS_Heb_d_39",
+      "tei_xml_id": "volume_65",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_39.xml",
+      "tei_blob_sha1": "93bfdbaa992694f0ee4ac2002eac74d76d395650",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_39.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_65",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0j098zb345h",
+        "https://n2t.net/ark:29072/x0hx11xf50vq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 41"
+      ],
+      "ark_ids": [
+        "ark:29072/x0j6731400s9",
+        "ark:29072/x0j3860717gk"
+      ],
+      "title": "Digital description of MS. Heb. d. 41",
+      "ms_id": "MS_Heb_d_41",
+      "tei_xml_id": "volume_66",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_41.xml",
+      "tei_blob_sha1": "d66b60a7e1277ff668fa25c1bc6542b6f40b49ae",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_41.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_66",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0j6731400s9",
+        "https://n2t.net/ark:29072/x0j3860717gk"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 42"
+      ],
+      "ark_ids": [
+        "ark:29072/x0jd472w67dv",
+        "ark:29072/x0j96020843b"
+      ],
+      "title": "Digital description of MS. Heb. d. 42",
+      "ms_id": "MS_Heb_d_42",
+      "tei_xml_id": "volume_67",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_42.xml",
+      "tei_blob_sha1": "ddbffcc0f059d313bfa1f8177e44b3e808810be6",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_42.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_67",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0jd472w67dv",
+        "https://n2t.net/ark:29072/x0j96020843b"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 43"
+      ],
+      "ark_ids": [
+        "ark:29072/x0jm214p341s",
+        "ark:29072/x0jh343s50qk"
+      ],
+      "title": "Digital description of MS. Heb. d. 43",
+      "ms_id": "MS_Heb_d_43",
+      "tei_xml_id": "volume_68",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_43.xml",
+      "tei_blob_sha1": "43a710db1b3756cc50460d9fcdf2c839182b4247",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_43.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_68",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0jm214p341s",
+        "https://n2t.net/ark:29072/x0jh343s50qk"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 44"
+      ],
+      "ark_ids": [
+        "ark:29072/x0js956g00nv",
+        "ark:29072/x0jq085k17bj"
+      ],
+      "title": "Digital description of MS. Heb. d. 44",
+      "ms_id": "MS_Heb_d_44",
+      "tei_xml_id": "volume_69",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_44.xml",
+      "tei_blob_sha1": "c7744c4ff6f1079f5c64b862b79cf503544ebadf",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_44.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_69",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0js956g00nv",
+        "https://n2t.net/ark:29072/x0jq085k17bj"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 45"
+      ],
+      "ark_ids": [
+        "ark:29072/x0k06987678r",
+        "ark:29072/x0jw827b83zj"
+      ],
+      "title": "Digital description of MS. Heb. d. 45",
+      "ms_id": "MS_Heb_d_45",
+      "tei_xml_id": "volume_70",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_45.xml",
+      "tei_blob_sha1": "7038bbd73a0576ec4f14c881375d39c8123c2bb9",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_45.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_70",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0k06987678r",
+        "https://n2t.net/ark:29072/x0jw827b83zj"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 46"
+      ],
+      "ark_ids": [
+        "ark:29072/x0k643b133wb",
+        "ark:29072/x0k3569450kg"
+      ],
+      "title": "Digital description of MS. Heb. d. 46",
+      "ms_id": "MS_Heb_d_46",
+      "tei_xml_id": "volume_71",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_46.xml",
+      "tei_blob_sha1": "789cb15c2dfa5c0b8e548e55b55a0da16e9debb7",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_46.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_71",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0k643b133wb",
+        "https://n2t.net/ark:29072/x0k3569450kg"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 47"
+      ],
+      "ark_ids": [
+        "ark:29072/x0kd17ct00hx",
+        "ark:29072/x0k930bx1769"
+      ],
+      "title": "Digital description of MS. Heb. d. 47",
+      "ms_id": "MS_Heb_d_47",
+      "tei_xml_id": "volume_72",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_47.xml",
+      "tei_blob_sha1": "2abea466ddc57a61371467b52ac9f92bae3bff41",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_47.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_72",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0kd17ct00hx",
+        "https://n2t.net/ark:29072/x0k930bx1769"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 48"
+      ],
+      "ark_ids": [
+        "ark:29072/x0kw52j810qw",
+        "ark:29072/x0kh04dp83tm"
+      ],
+      "title": "Digital description of MS. Heb. d. 48",
+      "ms_id": "MS_Heb_d_48",
+      "tei_xml_id": "volume_73",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_48.xml",
+      "tei_blob_sha1": "c04195f9b0afaef61e98fac70a59345be0f223cf",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_48.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_73",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0kw52j810qw",
+        "https://n2t.net/ark:29072/x0kh04dp83tm"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 49"
+      ],
+      "ark_ids": [
+        "ark:29072/x0kp78gg50f1",
+        "ark:29072/x0kk91fk674d"
+      ],
+      "title": "Digital description of MS. Heb. d. 49",
+      "ms_id": "MS_Heb_d_49",
+      "tei_xml_id": "volume_74",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_49.xml",
+      "tei_blob_sha1": "51f35339e0678abf3f0406d7266c4132c76a30b8",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_49.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_74",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0kp78gg50f1",
+        "https://n2t.net/ark:29072/x0kk91fk674d"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 50"
+      ],
+      "ark_ids": [
+        "ark:29072/x0kw52j81723",
+        "ark:29072/x0ks65hc33rw"
+      ],
+      "title": "Digital description of MS. Heb. d. 50",
+      "ms_id": "MS_Heb_d_50",
+      "tei_xml_id": "volume_75",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_50.xml",
+      "tei_blob_sha1": "d5f884096a109e9e238b3d32a9a420769c7b3553",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_50.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_75",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0kw52j81723",
+        "https://n2t.net/ark:29072/x0ks65hc33rw"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 51"
+      ],
+      "ark_ids": [
+        "ark:29072/x0m326m183ph",
+        "ark:29072/x0m039k500ct"
+      ],
+      "title": "Digital description of MS. Heb. d. 51",
+      "ms_id": "MS_Heb_d_51",
+      "tei_xml_id": "volume_76",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_51.xml",
+      "tei_blob_sha1": "0e5246c377f5afe7b7a15e54514f0624930bc7e8",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_51.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_76",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0m326m183ph",
+        "https://n2t.net/ark:29072/x0m039k500ct"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 54"
+      ],
+      "ark_ids": [
+        "ark:29072/x0m900nt5096",
+        "ark:29072/x0m613mx670g"
+      ],
+      "title": "Digital description of MS. Heb. d. 54",
+      "ms_id": "MS_Heb_d_54",
+      "tei_xml_id": "volume_77",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_54.xml",
+      "tei_blob_sha1": "fae9dda86d0eb13c8673d9eb1f50ef1c66964b62",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_54.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_77",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0m900nt5096",
+        "https://n2t.net/ark:29072/x0m613mx670g"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 55"
+      ],
+      "ark_ids": [
+        "ark:29072/x0mg74qm16xd",
+        "ark:29072/x0mc87pq33mj"
+      ],
+      "title": "Digital description of MS. Heb. d. 55",
+      "ms_id": "MS_Heb_d_55",
+      "tei_xml_id": "volume_78",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_55.xml",
+      "tei_blob_sha1": "2f0d0485e0c3aa78e5a17b648b14b9a742ed5b99",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_55.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_78",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0mg74qm16xd",
+        "https://n2t.net/ark:29072/x0mc87pq33mj"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 56"
+      ],
+      "ark_ids": [
+        "ark:29072/x0mp48sc83j2",
+        "ark:29072/x0mk61rh007g"
+      ],
+      "title": "Digital description of MS. Heb. d. 56",
+      "ms_id": "MS_Heb_d_56",
+      "tei_xml_id": "volume_79",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_56.xml",
+      "tei_blob_sha1": "a6d2c04947c8132b4899c2baf427614021518dff",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_56.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_79",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0mp48sc83j2",
+        "https://n2t.net/ark:29072/x0mk61rh007g"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 57"
+      ],
+      "ark_ids": [
+        "ark:29072/x0mw22v55050",
+        "ark:29072/x0ms35t866vx"
+      ],
+      "title": "Digital description of MS. Heb. d. 57",
+      "ms_id": "MS_Heb_d_57",
+      "tei_xml_id": "volume_80",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_57.xml",
+      "tei_blob_sha1": "c67e31d8bfc578cf3c101d7f284b06d3477cb9ee",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_57.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_80",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0mw22v55050",
+        "https://n2t.net/ark:29072/x0ms35t866vx"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 58"
+      ],
+      "ark_ids": [
+        "ark:29072/x0n296wz16s2",
+        "ark:29072/x0n009w233gv"
+      ],
+      "title": "Digital description of MS. Heb. d. 58",
+      "ms_id": "MS_Heb_d_58",
+      "tei_xml_id": "volume_81",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_58.xml",
+      "tei_blob_sha1": "093b3305ed5667079977d705acff8eb51ea686d9",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_58.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_81",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0n296wz16s2",
+        "https://n2t.net/ark:29072/x0n009w233gv"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 59"
+      ],
+      "ark_ids": [
+        "ark:29072/x0n870zq83dt",
+        "ark:29072/x0n583xv0034"
+      ],
+      "title": "Digital description of MS. Heb. d. 59",
+      "ms_id": "MS_Heb_d_59",
+      "tei_xml_id": "volume_82",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_59.xml",
+      "tei_blob_sha1": "9fb63080ccbc1b48b1e70a758cf30edc49ce6e67",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_59.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_82",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0n870zq83dt",
+        "https://n2t.net/ark:29072/x0n583xv0034"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 60"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ng451h501v",
+        "ark:29072/x0nc580m66qs"
+      ],
+      "title": "Digital description of MS. Heb. d. 60",
+      "ms_id": "MS_Heb_d_60",
+      "tei_xml_id": "volume_83",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_60.xml",
+      "tei_blob_sha1": "47043081b00935d91b05a9d19a679bdf285e7ec6",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_60.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_83",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ng451h501v",
+        "https://n2t.net/ark:29072/x0nc580m66qs"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 61"
+      ],
+      "ark_ids": [
+        "ark:29072/x0np193916ng",
+        "ark:29072/x0nk322d33bq"
+      ],
+      "title": "Digital description of MS. Heb. d. 61",
+      "ms_id": "MS_Heb_d_61",
+      "tei_xml_id": "volume_84",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_61.xml",
+      "tei_blob_sha1": "6b2d9fd321ff14a8ebbbafd61e39b5eb2f96e708",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_61.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_84",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0np193916ng",
+        "https://n2t.net/ark:29072/x0nk322d33bq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 62"
+      ],
+      "ark_ids": [
+        "ark:29072/x0nv9352838t",
+        "ark:29072/x0ns064599z5"
+      ],
+      "title": "Digital description of MS. Heb. d. 62",
+      "ms_id": "MS_Heb_d_62",
+      "tei_xml_id": "volume_85",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_62.xml",
+      "tei_blob_sha1": "47cfe9b85c41b6316fd6a850e4b8ca484664d00a",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_62.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_85",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0nv9352838t",
+        "https://n2t.net/ark:29072/x0ns064599z5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 63"
+      ],
+      "ark_ids": [
+        "ark:29072/x0p2676v49w9",
+        "ark:29072/x0nz805z66kf"
+      ],
+      "title": "Digital description of MS. Heb. d. 63",
+      "ms_id": "MS_Heb_d_63",
+      "tei_xml_id": "volume_86",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_63.xml",
+      "tei_blob_sha1": "ff35a68571696bb082d787c56f45cfb986640a3b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_63.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_86",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0p2676v49w9",
+        "https://n2t.net/ark:29072/x0nz805z66kf"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 64"
+      ],
+      "ark_ids": [
+        "ark:29072/x0m326m177bs",
+        "ark:29072/x0p5547r336c"
+      ],
+      "title": "Digital description of MS. Heb. d. 64",
+      "ms_id": "MS_Heb_d_64",
+      "tei_xml_id": "volume_87",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_64.xml",
+      "tei_blob_sha1": "f7954b955f8779f3485ef694eec1518d8d7a6905",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_64.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_87",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0m326m177bs",
+        "https://n2t.net/ark:29072/x0p5547r336c"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 65"
+      ],
+      "ark_ids": [
+        "ark:29072/x0pc289h99tt",
+        "ark:29072/x0p8418n16h7"
+      ],
+      "title": "Digital description of MS. Heb. d. 65",
+      "ms_id": "MS_Heb_d_65",
+      "tei_xml_id": "volume_88",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_65.xml",
+      "tei_blob_sha1": "337d7343a67d55cdce377e477735d08e47f68d31",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_65.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_88",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0pc289h99tt",
+        "https://n2t.net/ark:29072/x0p8418n16h7"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 66"
+      ],
+      "ark_ids": [
+        "ark:29072/x0pk02c966fr",
+        "ark:29072/x0pg15bd834w"
+      ],
+      "title": "Digital description of MS. Heb. d. 66",
+      "ms_id": "MS_Heb_d_66",
+      "tei_xml_id": "volume_89",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_66.xml",
+      "tei_blob_sha1": "a5a7c91110b3039c799c86257d7d42e6ebae6f54",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_66.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_89",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0pk02c966fr",
+        "https://n2t.net/ark:29072/x0pg15bd834w"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 67"
+      ],
+      "ark_ids": [
+        "ark:29072/x0pr76f33325",
+        "ark:29072/x0pn89d649r3"
+      ],
+      "title": "Digital description of MS. Heb. d. 67",
+      "ms_id": "MS_Heb_d_67",
+      "tei_xml_id": "volume_90",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_67.xml",
+      "tei_blob_sha1": "f25176d06f280b129592c46e790adb7228296e84",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_67.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_90",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0pr76f33325",
+        "https://n2t.net/ark:29072/x0pn89d649r3"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 68"
+      ],
+      "ark_ids": [
+        "ark:29072/x0pz50gv99pg",
+        "ark:29072/x0pv63g016c1"
+      ],
+      "title": "Digital description of MS. Heb. d. 68",
+      "ms_id": "MS_Heb_d_68",
+      "tei_xml_id": "volume_91",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_68.xml",
+      "tei_blob_sha1": "d67eefc4e516d87e5c67dc2e35cdcdef17932189",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_68.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_91",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0pz50gv99pg",
+        "https://n2t.net/ark:29072/x0pv63g016c1"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 73"
+      ],
+      "ark_ids": [
+        "ark:29072/x0q524jn669d",
+        "ark:29072/x0q237hr830j"
+      ],
+      "title": "Digital description of MS. Heb. d. 73",
+      "ms_id": "MS_Heb_d_73",
+      "tei_xml_id": "volume_92",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_73.xml",
+      "tei_blob_sha1": "5e5cacbab1f3f68e2d0ccf5997f0c3c46b58eec6",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_73.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_92",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0q524jn669d",
+        "https://n2t.net/ark:29072/x0q237hr830j"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 74"
+      ],
+      "ark_ids": [
+        "ark:29072/x0qb98mf32xg",
+        "ark:29072/x0q811kj49m8"
+      ],
+      "title": "Digital description of MS. Heb. d. 74",
+      "ms_id": "MS_Heb_d_74",
+      "tei_xml_id": "volume_93",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_74.xml",
+      "tei_blob_sha1": "2a2917419c8ca4ef0587b2c0d3c2f2d5fb442d20",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_74.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_93",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0qb98mf32xg",
+        "https://n2t.net/ark:29072/x0q811kj49m8"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 75"
+      ],
+      "ark_ids": [
+        "ark:29072/x0qj72p699jc",
+        "ark:29072/x0qf85nb167p"
+      ],
+      "title": "Digital description of MS. Heb. d. 75",
+      "ms_id": "MS_Heb_d_75",
+      "tei_xml_id": "volume_94",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_75.xml",
+      "tei_blob_sha1": "4f6902a768dad264945c194d99bfbf335b244c49",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_75.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_94",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0qj72p699jc",
+        "https://n2t.net/ark:29072/x0qf85nb167p"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 76"
+      ],
+      "ark_ids": [
+        "ark:29072/x0qr46r06656",
+        "ark:29072/x0qn59q382v0"
+      ],
+      "title": "Digital description of MS. Heb. d. 76",
+      "ms_id": "MS_Heb_d_76",
+      "tei_xml_id": "volume_95",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_76.xml",
+      "tei_blob_sha1": "3d70b61377dd3d814c6673ff8dba80e70c87c01c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_76.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_95",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0qr46r06656",
+        "https://n2t.net/ark:29072/x0qn59q382v0"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 77"
+      ],
+      "ark_ids": [
+        "ark:29072/x0qz20ss32sj",
+        "ark:29072/x0qv33rw49gt"
+      ],
+      "title": "Digital description of MS. Heb. d. 77",
+      "ms_id": "MS_Heb_d_77",
+      "tei_xml_id": "volume_96",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_77.xml",
+      "tei_blob_sha1": "202453dec144bc29a87302297856e4a212b564a4",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_77.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_96",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0qz20ss32sj",
+        "https://n2t.net/ark:29072/x0qv33rw49gt"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 78"
+      ],
+      "ark_ids": [
+        "ark:29072/x0r494vj99d1",
+        "ark:29072/x0r207tp163r"
+      ],
+      "title": "Digital description of MS. Heb. d. 78",
+      "ms_id": "MS_Heb_d_78",
+      "tei_xml_id": "volume_97",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_78.xml",
+      "tei_blob_sha1": "090c4c377140ce14593b3b04c5f194c8b421af43",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_78.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_97",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0r494vj99d1",
+        "https://n2t.net/ark:29072/x0r207tp163r"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 79"
+      ],
+      "ark_ids": [
+        "ark:29072/x0rb68xb661v",
+        "ark:29072/x0r781wf82qr"
+      ],
+      "title": "Digital description of MS. Heb. d. 79",
+      "ms_id": "MS_Heb_d_79",
+      "tei_xml_id": "volume_98",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_79.xml",
+      "tei_blob_sha1": "d2e79a9614b67cbaa03cc320fffcf755d487a74e",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_79.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_98",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0rb68xb661v",
+        "https://n2t.net/ark:29072/x0r781wf82qr"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 80"
+      ],
+      "ark_ids": [
+        "ark:29072/x0rj430432nn",
+        "ark:29072/x0rf55z749bq"
+      ],
+      "title": "Digital description of MS. Heb. d. 80",
+      "ms_id": "MS_Heb_d_80",
+      "tei_xml_id": "volume_99",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_80.xml",
+      "tei_blob_sha1": "7a91f31c9710783b410b6f18eb5aae2e3209f4c3",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_80.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_99",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0rj430432nn",
+        "https://n2t.net/ark:29072/x0rf55z749bq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. d. 81"
+      ],
+      "ark_ids": [
+        "ark:29072/x0rr171w9986",
+        "ark:29072/x0rn301115zh"
+      ],
+      "title": "Digital description of MS. Heb. d. 81",
+      "ms_id": "MS_Heb_d_81",
+      "tei_xml_id": "volume_100",
+      "is_stub": false,
+      "tei_file": "MS_Heb_d_81.xml",
+      "tei_blob_sha1": "815499ebbb318e44cc7b982ea6ac570bf4521cd4",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_d_81.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_100",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0rr171w9986",
+        "https://n2t.net/ark:29072/x0rn301115zh"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 100"
+      ],
+      "ark_ids": [
+        "ark:29072/x0rx913p65wc",
+        "ark:29072/x0rv042s82kx"
+      ],
+      "title": "Digital description of MS. Heb. e. 100",
+      "ms_id": "MS_Heb_e_100",
+      "tei_xml_id": "volume_101",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_100.xml",
+      "tei_blob_sha1": "50ee38aef1486df99c87266757c6d3ea3ae79b25",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_100.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_101",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0rx913p65wc",
+        "https://n2t.net/ark:29072/x0rv042s82kx"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 101"
+      ],
+      "ark_ids": [
+        "ark:29072/x0s4655g32h9",
+        "ark:29072/x0s1784k496k"
+      ],
+      "title": "Digital description of MS. Heb. e. 101",
+      "ms_id": "MS_Heb_e_101",
+      "tei_xml_id": "volume_102",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_101.xml",
+      "tei_blob_sha1": "5062216cb145aaaf67443a46b93b7085fb459873",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_101.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_102",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0s4655g32h9",
+        "https://n2t.net/ark:29072/x0s1784k496k"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 102"
+      ],
+      "ark_ids": [
+        "ark:29072/x0sb39779943",
+        "ark:29072/x0s7526c15t5"
+      ],
+      "title": "Digital description of MS. Heb. e. 102",
+      "ms_id": "MS_Heb_e_102",
+      "tei_xml_id": "volume_103",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_102.xml",
+      "tei_blob_sha1": "f4daf19bf0796c6bbcaf9e22b001d375d4f95165",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_102.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_103",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0sb39779943",
+        "https://n2t.net/ark:29072/x0s7526c15t5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 103"
+      ],
+      "ark_ids": [
+        "ark:29072/x0sj139165rp",
+        "ark:29072/x0sf268482ft"
+      ],
+      "title": "Digital description of MS. Heb. e. 103",
+      "ms_id": "MS_Heb_e_103",
+      "tei_xml_id": "volume_104",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_103.xml",
+      "tei_blob_sha1": "9fb1b005bc278b8e999b69a81b8f075ef63d6a73",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_103.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_104",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0sj139165rp",
+        "https://n2t.net/ark:29072/x0sf268482ft"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 104"
+      ],
+      "ark_ids": [
+        "ark:29072/x0sq87bt32cv",
+        "ark:29072/x0sn009x492n"
+      ],
+      "title": "Digital description of MS. Heb. e. 104",
+      "ms_id": "MS_Heb_e_104",
+      "tei_xml_id": "volume_105",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_104.xml",
+      "tei_blob_sha1": "c2f3f0a0bb77f45d84d01364eb9a456c97199801",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_104.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_105",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0sq87bt32cv",
+        "https://n2t.net/ark:29072/x0sn009x492n"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 105"
+      ],
+      "ark_ids": [
+        "ark:29072/x0sx61dk990r",
+        "ark:29072/x0st74cq15pq"
+      ],
+      "title": "Digital description of MS. Heb. e. 105",
+      "ms_id": "MS_Heb_e_105",
+      "tei_xml_id": "volume_106",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_105.xml",
+      "tei_blob_sha1": "bded64c213345ffb736d9ab785352e71f35a8be7",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_105.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_106",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0sx61dk990r",
+        "https://n2t.net/ark:29072/x0st74cq15pq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 106"
+      ],
+      "ark_ids": [
+        "ark:29072/x0t435gc65mb",
+        "ark:29072/x0t148fg829g"
+      ],
+      "title": "Digital description of MS. Heb. e. 106",
+      "ms_id": "MS_Heb_e_106",
+      "tei_xml_id": "volume_107",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_106.xml",
+      "tei_blob_sha1": "843abbe572b9ee7ddb10dc918194183989ec786a",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_106.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_107",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0t435gc65mb",
+        "https://n2t.net/ark:29072/x0t148fg829g"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 107"
+      ],
+      "ark_ids": [
+        "ark:29072/x0tb09j53275",
+        "ark:29072/x0t722h848x6"
+      ],
+      "title": "Digital description of MS. Heb. e. 107",
+      "ms_id": "MS_Heb_e_107",
+      "tei_xml_id": "volume_108",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_107.xml",
+      "tei_blob_sha1": "cf9977c3b6db02ad2f9d0de7c3c955d975bfc69b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_107.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_108",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0tb09j53275",
+        "https://n2t.net/ark:29072/x0t722h848x6"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 108"
+      ],
+      "ark_ids": [
+        "ark:29072/x0th83kx98v2",
+        "ark:29072/x0td96k215jm"
+      ],
+      "title": "Digital description of MS. Heb. e. 108",
+      "ms_id": "MS_Heb_e_108",
+      "tei_xml_id": "volume_109",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_108.xml",
+      "tei_blob_sha1": "1195e1cdec9dcc7ccbc5800c4cc122a6789092e1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_108.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_109",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0th83kx98v2",
+        "https://n2t.net/ark:29072/x0td96k215jm"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 110"
+      ],
+      "ark_ids": [
+        "ark:29072/x0tq57nq65gw",
+        "ark:29072/x0tm70mt8254"
+      ],
+      "title": "Digital description of MS. Heb. e. 110",
+      "ms_id": "MS_Heb_e_110",
+      "tei_xml_id": "volume_110",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_110.xml",
+      "tei_blob_sha1": "edce360ee80d9a0ec32f26e4dc6b50a99a3bb678",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_110.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_110",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0tq57nq65gw",
+        "https://n2t.net/ark:29072/x0tm70mt8254"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 22"
+      ],
+      "ark_ids": [
+        "ark:29072/x0tx31qh323t",
+        "ark:29072/x0tt44pm48sr"
+      ],
+      "title": "Digital description of MS. Heb. e. 22",
+      "ms_id": "MS_Heb_e_22",
+      "tei_xml_id": "volume_111",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_22.xml",
+      "tei_blob_sha1": "18719285d40c4b180fe9f7d169de9a842322222e",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_22.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_111",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0tx31qh323t",
+        "https://n2t.net/ark:29072/x0tt44pm48sr"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 23"
+      ],
+      "ark_ids": [
+        "ark:29072/x0v405s898qc",
+        "ark:29072/x0v118rd15dp"
+      ],
+      "title": "Digital description of MS. Heb. e. 23",
+      "ms_id": "MS_Heb_e_23",
+      "tei_xml_id": "volume_112",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_23.xml",
+      "tei_blob_sha1": "686a48257ccb9a5c6ea9fcce9a667fa1e2584f45",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_23.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_112",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0v405s898qc",
+        "https://n2t.net/ark:29072/x0v118rd15dp"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 24"
+      ],
+      "ark_ids": [
+        "ark:29072/x0v979v265bs",
+        "ark:29072/x0v692t58211"
+      ],
+      "title": "Digital description of MS. Heb. e. 24",
+      "ms_id": "MS_Heb_e_24",
+      "tei_xml_id": "volume_113",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_24.xml",
+      "tei_blob_sha1": "b7ea75949dcb85c213010b6607dd66c08d2641b3",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_24.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_113",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0v979v265bs",
+        "https://n2t.net/ark:29072/x0v692t58211"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 25"
+      ],
+      "ark_ids": [
+        "ark:29072/x0vh53wv31z4",
+        "ark:29072/x0vd66vz48nd"
+      ],
+      "title": "Digital description of MS. Heb. e. 25",
+      "ms_id": "MS_Heb_e_25",
+      "tei_xml_id": "volume_114",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_25.xml",
+      "tei_blob_sha1": "77e10203f312cb8e092ee1b9d024da607ced7989",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_25.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_114",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0vh53wv31z4",
+        "https://n2t.net/ark:29072/x0vd66vz48nd"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 26"
+      ],
+      "ark_ids": [
+        "ark:29072/x0vq27zm98kx",
+        "ark:29072/x0vm40xr158b"
+      ],
+      "title": "Digital description of MS. Heb. e. 26",
+      "ms_id": "MS_Heb_e_26",
+      "tei_xml_id": "volume_115",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_26.xml",
+      "tei_blob_sha1": "5e0d981402ce687dc60db6beb7a52005f10f8764",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_26.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_115",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0vq27zm98kx",
+        "https://n2t.net/ark:29072/x0vm40xr158b"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 27"
+      ],
+      "ark_ids": [
+        "ark:29072/x0vx021d6562",
+        "ark:29072/x0vt150h81wv"
+      ],
+      "title": "Digital description of MS. Heb. e. 27",
+      "ms_id": "MS_Heb_e_27",
+      "tei_xml_id": "volume_116",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_27.xml",
+      "tei_blob_sha1": "93b9befb00bb5cdcf5536673aac611af078e5d74",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_27.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_116",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0vx021d6562",
+        "https://n2t.net/ark:29072/x0vt150h81wv"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 28"
+      ],
+      "ark_ids": [
+        "ark:29072/x0w3763631t7",
+        "ark:29072/x0w0892948hh"
+      ],
+      "title": "Digital description of MS. Heb. e. 28",
+      "ms_id": "MS_Heb_e_28",
+      "tei_xml_id": "volume_117",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_28.xml",
+      "tei_blob_sha1": "8a7e819b886debf063fba2f4fea819434fa65233",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_28.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_117",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0w3763631t7",
+        "https://n2t.net/ark:29072/x0w0892948hh"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 29"
+      ],
+      "ark_ids": [
+        "ark:29072/x0w9504z98fw",
+        "ark:29072/x0w66343154f"
+      ],
+      "title": "Digital description of MS. Heb. e. 29",
+      "ms_id": "MS_Heb_e_29",
+      "tei_xml_id": "volume_118",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_29.xml",
+      "tei_blob_sha1": "73255ef7f44213901d0f4b3a80e34d2f4c76cc45",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_29.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_118",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0w9504z98fw",
+        "https://n2t.net/ark:29072/x0w66343154f"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 30"
+      ],
+      "ark_ids": [
+        "ark:29072/x0wh246r652q",
+        "ark:29072/x0wd375v81rh"
+      ],
+      "title": "Digital description of MS. Heb. e. 30",
+      "ms_id": "MS_Heb_e_30",
+      "tei_xml_id": "volume_119",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_30.xml",
+      "tei_blob_sha1": "181b1f0124cb351ecca6fa101b5a94d8d017efa8",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_30.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_119",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0wh246r652q",
+        "https://n2t.net/ark:29072/x0wd375v81rh"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 31"
+      ],
+      "ark_ids": [
+        "ark:29072/x0wp988j31ps",
+        "ark:29072/x0wm117n48ck"
+      ],
+      "title": "Digital description of MS. Heb. e. 31",
+      "ms_id": "MS_Heb_e_31",
+      "tei_xml_id": "volume_120",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_31.xml",
+      "tei_blob_sha1": "c5e4238b60f4bd759aa64d14050ff35a6719c442",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_31.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_120",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0wp988j31ps",
+        "https://n2t.net/ark:29072/x0wm117n48ck"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 32"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ww72b9989p",
+        "ark:29072/x0ws859f1500"
+      ],
+      "title": "Digital description of MS. Heb. e. 32",
+      "ms_id": "MS_Heb_e_32",
+      "tei_xml_id": "volume_121",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_32.xml",
+      "tei_blob_sha1": "057db749e19ab82583d4f7e8c4233b5e90c53376",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_32.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_121",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ww72b9989p",
+        "https://n2t.net/ark:29072/x0ws859f1500"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 33"
+      ],
+      "ark_ids": [
+        "ark:29072/x0x346d364x8",
+        "ark:29072/x0x059c681md"
+      ],
+      "title": "Digital description of MS. Heb. e. 33",
+      "ms_id": "MS_Heb_e_33",
+      "tei_xml_id": "volume_122",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_33.xml",
+      "tei_blob_sha1": "5a62316f11f4894025e692bd978a9cbd4ed3d510",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_33.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_122",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0x346d364x8",
+        "https://n2t.net/ark:29072/x0x059c681md"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 34"
+      ],
+      "ark_ids": [
+        "ark:29072/x0x920fw31jz",
+        "ark:29072/x0x633f0487g"
+      ],
+      "title": "Digital description of MS. Heb. e. 34",
+      "ms_id": "MS_Heb_e_34",
+      "tei_xml_id": "volume_123",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_34.xml",
+      "tei_blob_sha1": "ba2785273dc1736bf5da87be1966da451e3d9eb8",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_34.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_123",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0x920fw31jz",
+        "https://n2t.net/ark:29072/x0x633f0487g"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 35"
+      ],
+      "ark_ids": [
+        "ark:29072/x0xg94hn985b",
+        "ark:29072/x0xd07gs14vq"
+      ],
+      "title": "Digital description of MS. Heb. e. 35",
+      "ms_id": "MS_Heb_e_35",
+      "tei_xml_id": "volume_124",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_35.xml",
+      "tei_blob_sha1": "3cc872a851398892ef5f5b21402d8dd6d1a237a0",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_35.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_124",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0xg94hn985b",
+        "https://n2t.net/ark:29072/x0xd07gs14vq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 36"
+      ],
+      "ark_ids": [
+        "ark:29072/x0xp68kf64st",
+        "ark:29072/x0xk81jj81g2"
+      ],
+      "title": "Digital description of MS. Heb. e. 36",
+      "ms_id": "MS_Heb_e_36",
+      "tei_xml_id": "volume_125",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_36.xml",
+      "tei_blob_sha1": "dd97428b478f422d187e527c93d084d7247db47c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_36.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_125",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0xp68kf64st",
+        "https://n2t.net/ark:29072/x0xk81jj81g2"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 37"
+      ],
+      "ark_ids": [
+        "ark:29072/x0xw42n731dr",
+        "ark:29072/x0xs55mb4831"
+      ],
+      "title": "Digital description of MS. Heb. e. 37",
+      "ms_id": "MS_Heb_e_37",
+      "tei_xml_id": "volume_126",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_37.xml",
+      "tei_blob_sha1": "922b8d3e0a95a9f3f673fb762ec5b585da2b19fa",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_37.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_126",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0xw42n731dr",
+        "https://n2t.net/ark:29072/x0xs55mb4831"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 38"
+      ],
+      "ark_ids": [
+        "ark:29072/x0z316q0981n",
+        "ark:29072/x0z029p414qm"
+      ],
+      "title": "Digital description of MS. Heb. e. 38",
+      "ms_id": "MS_Heb_e_38",
+      "tei_xml_id": "volume_127",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_38.xml",
+      "tei_blob_sha1": "8fafcc7a0f23b642920cc5bd6d0aadd9c1949449",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_38.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_127",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0z316q0981n",
+        "https://n2t.net/ark:29072/x0z029p414qm"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 39"
+      ],
+      "ark_ids": [
+        "ark:29072/x0z890rs64nk",
+        "ark:29072/x0z603qw81b4"
+      ],
+      "title": "Digital description of MS. Heb. e. 39",
+      "ms_id": "MS_Heb_e_39",
+      "tei_xml_id": "volume_128",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_39.xml",
+      "tei_blob_sha1": "90e542853a5882792629fc18008075a39a003661",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_39.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_128",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0z890rs64nk",
+        "https://n2t.net/ark:29072/x0z603qw81b4"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 40"
+      ],
+      "ark_ids": [
+        "ark:29072/x0zg64tk318d",
+        "ark:29072/x0zc77sp47zb"
+      ],
+      "title": "Digital description of MS. Heb. e. 40",
+      "ms_id": "MS_Heb_e_40",
+      "tei_xml_id": "volume_129",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_40.xml",
+      "tei_blob_sha1": "133c5ba834f770f6a2647dada867ac20583ba903",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_40.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_129",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0zg64tk318d",
+        "https://n2t.net/ark:29072/x0zc77sp47zb"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 41"
+      ],
+      "ark_ids": [
+        "ark:29072/x0zp38wb97wv",
+        "ark:29072/x0zk51vg14k8"
+      ],
+      "title": "Digital description of MS. Heb. e. 41",
+      "ms_id": "MS_Heb_e_41",
+      "tei_xml_id": "volume_130",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_41.xml",
+      "tei_blob_sha1": "1fbbab5441b52a858568823cd6aa289a7aa96aff",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_41.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_130",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0zp38wb97wv",
+        "https://n2t.net/ark:29072/x0zk51vg14k8"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 43"
+      ],
+      "ark_ids": [
+        "ark:29072/x0zw12z464hs",
+        "ark:29072/x0zs25x7816x"
+      ],
+      "title": "Digital description of MS. Heb. e. 43",
+      "ms_id": "MS_Heb_e_43",
+      "tei_xml_id": "volume_131",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_43.xml",
+      "tei_blob_sha1": "851ebad084fb014cdae53d0ab5c967ce8aa24e75",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_43.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_131",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0zw12z464hs",
+        "https://n2t.net/ark:29072/x0zs25x7816x"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 44"
+      ],
+      "ark_ids": [
+        "ark:29072/x002870x2173",
+        "ark:29072/x000000137xs"
+      ],
+      "title": "Digital description of MS. Heb. e. 44",
+      "ms_id": "MS_Heb_e_44",
+      "tei_xml_id": "volume_132",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_44.xml",
+      "tei_blob_sha1": "3e94f91be8e54a05e0d6061d45788c2965127d56",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_44.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_132",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x002870x2173",
+        "https://n2t.net/ark:29072/x000000137xs"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 45"
+      ],
+      "ark_ids": [
+        "ark:29072/x0m900nt43z4",
+        "ark:29072/x005741t04jz"
+      ],
+      "title": "Digital description of MS. Heb. e. 45",
+      "ms_id": "MS_Heb_e_45",
+      "tei_xml_id": "volume_133",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_45.xml",
+      "tei_blob_sha1": "46bf5d0cfc5da2ce8cf2b00ab75cab278bb1197c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_45.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_133",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0m900nt43z4",
+        "https://n2t.net/ark:29072/x005741t04jz"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 46"
+      ],
+      "ark_ids": [
+        "ark:29072/x00c483k715m",
+        "ark:29072/x008612p87vn"
+      ],
+      "title": "Digital description of MS. Heb. e. 46",
+      "ms_id": "MS_Heb_e_46",
+      "tei_xml_id": "volume_134",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_46.xml",
+      "tei_blob_sha1": "63c03288be7789eedb8c72f88702542a22086d02",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_46.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_134",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x00c483k715m",
+        "https://n2t.net/ark:29072/x008612p87vn"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 47"
+      ],
+      "ark_ids": [
+        "ark:29072/x00k225c37sb",
+        "ark:29072/x00g354g54gg"
+      ],
+      "title": "Digital description of MS. Heb. e. 47",
+      "ms_id": "MS_Heb_e_47",
+      "tei_xml_id": "volume_135",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_47.xml",
+      "tei_blob_sha1": "9ab36891ec99d4fe0ae0ee4418ab4487232eedaf",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_47.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_135",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x00k225c37sb",
+        "https://n2t.net/ark:29072/x00g354g54gg"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 48"
+      ],
+      "ark_ids": [
+        "ark:29072/x00r967504dr",
+        "ark:29072/x00p09682139"
+      ],
+      "title": "Digital description of MS. Heb. e. 48",
+      "ms_id": "MS_Heb_e_48",
+      "tei_xml_id": "volume_136",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_48.xml",
+      "tei_blob_sha1": "a3d22dd0e095edbe6569e9a1a6cc51f59c3148f2",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_48.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_136",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x00r967504dr",
+        "https://n2t.net/ark:29072/x00p09682139"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 49"
+      ],
+      "ark_ids": [
+        "ark:29072/x00z708x7118",
+        "ark:29072/x00v838187qf"
+      ],
+      "title": "Digital description of MS. Heb. e. 49",
+      "ms_id": "MS_Heb_e_49",
+      "tei_xml_id": "volume_137",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_49.xml",
+      "tei_blob_sha1": "0471c9d362e7daa09ad7736aeb1f020024469a5c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_49.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_137",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x00z708x7118",
+        "https://n2t.net/ark:29072/x00v838187qf"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 50"
+      ],
+      "ark_ids": [
+        "ark:29072/x01544bq37n0",
+        "ark:29072/x012579t54b4"
+      ],
+      "title": "Digital description of MS. Heb. e. 50",
+      "ms_id": "MS_Heb_e_50",
+      "tei_xml_id": "volume_138",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_50.xml",
+      "tei_blob_sha1": "5be5ca617669d5f11049ceacf9c204f843550681",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_50.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_138",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x01544bq37n0",
+        "https://n2t.net/ark:29072/x012579t54b4"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 51"
+      ],
+      "ark_ids": [
+        "ark:29072/x01c18dh048t",
+        "ark:29072/x01831cm20zq"
+      ],
+      "title": "Digital description of MS. Heb. e. 51",
+      "ms_id": "MS_Heb_e_51",
+      "tei_xml_id": "volume_139",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_51.xml",
+      "tei_blob_sha1": "a6284e032808c680d862a7cd2fe8f94400107a3f",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_51.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_139",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x01c18dh048t",
+        "https://n2t.net/ark:29072/x01831cm20zq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 52 (R)"
+      ],
+      "ark_ids": [
+        "ark:29072/x01j92g870wt",
+        "ark:29072/x01g05fc87kh"
+      ],
+      "title": "Digital description of MS. Heb. e. 52 (R)",
+      "ms_id": "MS_Heb_e_52_R",
+      "tei_xml_id": "volume_140",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_52_R.xml",
+      "tei_blob_sha1": "b9b6053eecb6e0a1fb153eb595ccfc0fe2b7d43e",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_52_R.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_140",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x01j92g870wt",
+        "https://n2t.net/ark:29072/x01g05fc87kh"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 54"
+      ],
+      "ark_ids": [
+        "ark:29072/x01r66j237hs",
+        "ark:29072/x01n79h5546x"
+      ],
+      "title": "Digital description of MS. Heb. e. 54",
+      "ms_id": "MS_Heb_e_54",
+      "tei_xml_id": "volume_141",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_54.xml",
+      "tei_blob_sha1": "efd17ecb560e9e962d212a909767f0549593e715",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_54.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_141",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x01r66j237hs",
+        "https://n2t.net/ark:29072/x01n79h5546x"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 55"
+      ],
+      "ark_ids": [
+        "ark:29072/x01z40kv044g",
+        "ark:29072/x01v53jz20t8"
+      ],
+      "title": "Digital description of MS. Heb. e. 55",
+      "ms_id": "MS_Heb_e_55",
+      "tei_xml_id": "volume_142",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_55.xml",
+      "tei_blob_sha1": "9db353b9d55f6a3fd82de7dd7205aa5a6cdccc82",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_55.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_142",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x01z40kv044g",
+        "https://n2t.net/ark:29072/x01v53jz20t8"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 56"
+      ],
+      "ark_ids": [
+        "ark:29072/x02514nm70rw",
+        "ark:29072/x02227mq87f5"
+      ],
+      "title": "Digital description of MS. Heb. e. 56",
+      "ms_id": "MS_Heb_e_56",
+      "tei_xml_id": "volume_143",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_56.xml",
+      "tei_blob_sha1": "b4e3c5888a90dff852f1dafaf3dd2f4f0b2326f6",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_56.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_143",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x02514nm70rw",
+        "https://n2t.net/ark:29072/x02227mq87f5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 58 (R)"
+      ],
+      "ark_ids": [
+        "ark:29072/x02b88qd37cf",
+        "ark:29072/x02801ph5423"
+      ],
+      "title": "Digital description of MS. Heb. e. 58 (R)",
+      "ms_id": "MS_Heb_e_58_R",
+      "tei_xml_id": "volume_144",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_58_R.xml",
+      "tei_blob_sha1": "ca498bd62d45863ba9b006a469d98575cd954dd0",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_58_R.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_144",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x02b88qd37cf",
+        "https://n2t.net/ark:29072/x02801ph5423"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 62"
+      ],
+      "ark_ids": [
+        "ark:29072/x02j62s6040c",
+        "ark:29072/x02f75r920p5"
+      ],
+      "title": "Digital description of MS. Heb. e. 62",
+      "ms_id": "MS_Heb_e_62",
+      "tei_xml_id": "volume_145",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_62.xml",
+      "tei_blob_sha1": "7dfc8601e74961610d0444f67a76f49435f37a9a",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_62.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_145",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://digital.bodleian.ox.ac.uk/objects/01bc51ec-80fb-4318-aaf3-bc313692691f/",
+        "https://n2t.net/ark:29072/x02j62s6040c",
+        "https://n2t.net/ark:29072/x02f75r920p5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 69"
+      ],
+      "ark_ids": [
+        "ark:29072/x02r36tz70mf",
+        "ark:29072/x02n49t2879z"
+      ],
+      "title": "Digital description of MS. Heb. e. 69",
+      "ms_id": "MS_Heb_e_69",
+      "tei_xml_id": "volume_146",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_69.xml",
+      "tei_blob_sha1": "b45cfba04786a24d277cc151295f504a026b8938",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_69.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_146",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x02r36tz70mf",
+        "https://n2t.net/ark:29072/x02n49t2879z"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 70"
+      ],
+      "ark_ids": [
+        "ark:29072/x02z10wr377h",
+        "ark:29072/x02v23vv53x9"
+      ],
+      "title": "Digital description of MS. Heb. e. 70",
+      "ms_id": "MS_Heb_e_70",
+      "tei_xml_id": "volume_147",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_70.xml",
+      "tei_blob_sha1": "84846f7c5fdd0d96fbe823e3012cde866a3c2873",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_70.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_147",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x02z10wr377h",
+        "https://n2t.net/ark:29072/x02v23vv53x9"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 71"
+      ],
+      "ark_ids": [
+        "ark:29072/x03484zj03vp",
+        "ark:29072/x03197xn20jt"
+      ],
+      "title": "Digital description of MS. Heb. e. 71",
+      "ms_id": "MS_Heb_e_71",
+      "tei_xml_id": "volume_148",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_71.xml",
+      "tei_blob_sha1": "d20938d675f5121783a8862a08550096c6f2ab5b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_71.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_148",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x03484zj03vp",
+        "https://n2t.net/ark:29072/x03197xn20jt"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 72"
+      ],
+      "ark_ids": [
+        "ark:29072/x03b591970gj",
+        "ark:29072/x037720d875x"
+      ],
+      "title": "Digital description of MS. Heb. e. 72",
+      "ms_id": "MS_Heb_e_72",
+      "tei_xml_id": "volume_149",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_72.xml",
+      "tei_blob_sha1": "de2f9cb41c71183e128f7decd0e5551a766f7d84",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_72.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_149",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x03b591970gj",
+        "https://n2t.net/ark:29072/x037720d875x"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 73"
+      ],
+      "ark_ids": [
+        "ark:29072/x03j3333373m",
+        "ark:29072/x03f462653sd"
+      ],
+      "title": "Digital description of MS. Heb. e. 73",
+      "ms_id": "MS_Heb_e_73",
+      "tei_xml_id": "volume_150",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_73.xml",
+      "tei_blob_sha1": "77d93c87f2ff8364f2fa8e7acda9ef2decd64ed6",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_73.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_150",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x03j3333373m",
+        "https://n2t.net/ark:29072/x03f462653sd"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 74"
+      ],
+      "ark_ids": [
+        "ark:29072/x03r074w03qv",
+        "ark:29072/x03n204020db"
+      ],
+      "title": "Digital description of MS. Heb. e. 74",
+      "ms_id": "MS_Heb_e_74",
+      "tei_xml_id": "volume_151",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_74.xml",
+      "tei_blob_sha1": "1e05da9f8a465ffa918e11a898f1ea0bb693e795",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_74.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_151",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x03r074w03qv",
+        "https://n2t.net/ark:29072/x03n204020db"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 75"
+      ],
+      "ark_ids": [
+        "ark:29072/x03x816n70b6",
+        "ark:29072/x03t945r871g"
+      ],
+      "title": "Digital description of MS. Heb. e. 75",
+      "ms_id": "MS_Heb_e_75",
+      "tei_xml_id": "volume_152",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_75.xml",
+      "tei_blob_sha1": "391b58afd16fe8bd0e711683a9673a8c1b650a30",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_75.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_152",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x03x816n70b6",
+        "https://n2t.net/ark:29072/x03t945r871g"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 76"
+      ],
+      "ark_ids": [
+        "ark:29072/x044558f36zx",
+        "ark:29072/x041687j53n2"
+      ],
+      "title": "Digital description of MS. Heb. e. 76",
+      "ms_id": "MS_Heb_e_76",
+      "tei_xml_id": "volume_153",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_76.xml",
+      "tei_blob_sha1": "751cff38fef884c0870fa92b03049fa9f25c664c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_76.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_153",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x044558f36zx",
+        "https://n2t.net/ark:29072/x041687j53n2"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 77"
+      ],
+      "ark_ids": [
+        "ark:29072/x04b29b703kr",
+        "ark:29072/x047429b2080"
+      ],
+      "title": "Digital description of MS. Heb. e. 77",
+      "ms_id": "MS_Heb_e_77",
+      "tei_xml_id": "volume_154",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_77.xml",
+      "tei_blob_sha1": "25e51ce110bcc89a96d5df5e89d9cfd532371b24",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_77.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_154",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x04b29b703kr",
+        "https://n2t.net/ark:29072/x047429b2080"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 78"
+      ],
+      "ark_ids": [
+        "ark:29072/x04j03d0706h",
+        "ark:29072/x04f16c386wf"
+      ],
+      "title": "Digital description of MS. Heb. e. 78",
+      "ms_id": "MS_Heb_e_78",
+      "tei_xml_id": "volume_155",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_78.xml",
+      "tei_blob_sha1": "032ae8023b236cd9cad6b81514e725e1265eb9e6",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_78.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_155",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x04j03d0706h",
+        "https://n2t.net/ark:29072/x04f16c386wf"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 82"
+      ],
+      "ark_ids": [
+        "ark:29072/x04q77fs36tg",
+        "ark:29072/x04m90dw53hq"
+      ],
+      "title": "Digital description of MS. Heb. e. 82",
+      "ms_id": "MS_Heb_e_82",
+      "tei_xml_id": "volume_156",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_82.xml",
+      "tei_blob_sha1": "387ed4fd97a56e97a594256024f0feee42a79dc1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_82.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_156",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x04q77fs36tg",
+        "https://n2t.net/ark:29072/x04m90dw53hq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 93"
+      ],
+      "ark_ids": [
+        "ark:29072/x04x51hk03fd",
+        "ark:29072/x04t64gp204j"
+      ],
+      "title": "Digital description of MS. Heb. e. 93",
+      "ms_id": "MS_Heb_e_93",
+      "tei_xml_id": "volume_157",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_93.xml",
+      "tei_blob_sha1": "26619088c545396b8bef58cb1fe13dcce4b45c63",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_93.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_157",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x04x51hk03fd",
+        "https://n2t.net/ark:29072/x04t64gp204j"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 94"
+      ],
+      "ark_ids": [
+        "ark:29072/x05425kb7025",
+        "ark:29072/x05138jf86r3"
+      ],
+      "title": "Digital description of MS. Heb. e. 94",
+      "ms_id": "MS_Heb_e_94",
+      "tei_xml_id": "volume_158",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_94.xml",
+      "tei_blob_sha1": "fc0122d20b2e547614dd75633a2a40929377e3e1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_94.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_158",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05425kb7025",
+        "https://n2t.net/ark:29072/x05138jf86r3"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 95"
+      ],
+      "ark_ids": [
+        "ark:29072/x05999n436pc",
+        "ark:29072/x05712m753c1"
+      ],
+      "title": "Digital description of MS. Heb. e. 95",
+      "ms_id": "MS_Heb_e_95",
+      "tei_xml_id": "volume_159",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_95.xml",
+      "tei_blob_sha1": "8eaab50c60e8e5ad9d0ccbe2ba91ca51675f8c03",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_95.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_159",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05999n436pc",
+        "https://n2t.net/ark:29072/x05712m753c1"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 96"
+      ],
+      "ark_ids": [
+        "ark:29072/x05h73px0392",
+        "ark:29072/x05d86p1200f"
+      ],
+      "title": "Digital description of MS. Heb. e. 96",
+      "ms_id": "MS_Heb_e_96",
+      "tei_xml_id": "volume_160",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_96.xml",
+      "tei_blob_sha1": "f8e6082d1b6e18e74a0eb64b692396d1bb588a6e",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_96.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_160",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05h73px0392",
+        "https://n2t.net/ark:29072/x05d86p1200f"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 97"
+      ],
+      "ark_ids": [
+        "ark:29072/x05q47rp69xh",
+        "ark:29072/x05m60qs86mr"
+      ],
+      "title": "Digital description of MS. Heb. e. 97",
+      "ms_id": "MS_Heb_e_97",
+      "tei_xml_id": "volume_161",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_97.xml",
+      "tei_blob_sha1": "726297ef9d843e3d286561918c9f553977ac3332",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_97.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_161",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05q47rp69xh",
+        "https://n2t.net/ark:29072/x05m60qs86mr"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 98"
+      ],
+      "ark_ids": [
+        "ark:29072/x05x21tg36jf",
+        "ark:29072/x05t34sk537k"
+      ],
+      "title": "Digital description of MS. Heb. e. 98",
+      "ms_id": "MS_Heb_e_98",
+      "tei_xml_id": "volume_162",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_98.xml",
+      "tei_blob_sha1": "4d3d3ae653383c9a414a686b3726c00a7a23af3d",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_98.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_162",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x05x21tg36jf",
+        "https://n2t.net/ark:29072/x05t34sk537k"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. e. 99"
+      ],
+      "ark_ids": [
+        "ark:29072/x06395w8035z",
+        "ark:29072/x06108vc19v9"
+      ],
+      "title": "Digital description of MS. Heb. e. 99",
+      "ms_id": "MS_Heb_e_99",
+      "tei_xml_id": "volume_163",
+      "is_stub": false,
+      "tei_file": "MS_Heb_e_99.xml",
+      "tei_blob_sha1": "98703bfcd686a33791d7aa8aa934103ae14a837e",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_e_99.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_163",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06395w8035z",
+        "https://n2t.net/ark:29072/x06108vc19v9"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 100"
+      ],
+      "ark_ids": [
+        "ark:29072/x06969z169sd",
+        "ark:29072/x06682x486gn"
+      ],
+      "title": "Digital description of MS. Heb. f. 100",
+      "ms_id": "MS_Heb_f_100",
+      "tei_xml_id": "volume_164",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_100.xml",
+      "tei_blob_sha1": "a9763e24dd1885da63ee56228c254eb0e52ef407",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_100.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_164",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06969z169sd",
+        "https://n2t.net/ark:29072/x06682x486gn"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 101"
+      ],
+      "ark_ids": [
+        "ark:29072/x06h440t36d9",
+        "ark:29072/x06d56zx5337"
+      ],
+      "title": "Digital description of MS. Heb. f. 101",
+      "ms_id": "MS_Heb_f_101",
+      "tei_xml_id": "volume_165",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_101.xml",
+      "tei_blob_sha1": "b13986a091943b45bee24998df70b2a863d6e77b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_101.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_165",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06h440t36d9",
+        "https://n2t.net/ark:29072/x06d56zx5337"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 102"
+      ],
+      "ark_ids": [
+        "ark:29072/x06q182m0314",
+        "ark:29072/x06m311q19q5"
+      ],
+      "title": "Digital description of MS. Heb. f. 102",
+      "ms_id": "MS_Heb_f_102",
+      "tei_xml_id": "volume_166",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_102.xml",
+      "tei_blob_sha1": "b5503dc6ce2465e45ab4cb6ad1648c553109a795",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_102.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_166",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06q182m0314",
+        "https://n2t.net/ark:29072/x06m311q19q5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 103"
+      ],
+      "ark_ids": [
+        "ark:29072/x06w924c69n8",
+        "ark:29072/x06t053g86bt"
+      ],
+      "title": "Digital description of MS. Heb. f. 103",
+      "ms_id": "MS_Heb_f_103",
+      "tei_xml_id": "volume_167",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_103.xml",
+      "tei_blob_sha1": "e5ea3c8b9a28116708cf7538949e14aea9044869",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_103.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_167",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x06w924c69n8",
+        "https://n2t.net/ark:29072/x06t053g86bt"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 104"
+      ],
+      "ark_ids": [
+        "ark:29072/x07366653686",
+        "ark:29072/x070795852z0"
+      ],
+      "title": "Digital description of MS. Heb. f. 104",
+      "ms_id": "MS_Heb_f_104",
+      "tei_xml_id": "volume_168",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_104.xml",
+      "tei_blob_sha1": "ea1b2b9e3751f6ee63ed42e2cd8afb44fc14adae",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_104.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_168",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x07366653686",
+        "https://n2t.net/ark:29072/x070795852z0"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 105"
+      ],
+      "ark_ids": [
+        "ark:29072/x079407z02wj",
+        "ark:29072/x076537219k2"
+      ],
+      "title": "Digital description of MS. Heb. f. 105",
+      "ms_id": "MS_Heb_f_105",
+      "tei_xml_id": "volume_169",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_105.xml",
+      "tei_blob_sha1": "f3d9ca8193e7885556ac61307e0d999a76c66215",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_105.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_169",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x079407z02wj",
+        "https://n2t.net/ark:29072/x076537219k2"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 106"
+      ],
+      "ark_ids": [
+        "ark:29072/x07h149q69hb",
+        "ark:29072/x07d278t866g"
+      ],
+      "title": "Digital description of MS. Heb. f. 106",
+      "ms_id": "MS_Heb_f_106",
+      "tei_xml_id": "volume_170",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_106.xml",
+      "tei_blob_sha1": "531375a8c6117524f0a71f1c95395d16ccd335b7",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_106.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_170",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x07h149q69hb",
+        "https://n2t.net/ark:29072/x07d278t866g"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 107"
+      ],
+      "ark_ids": [
+        "ark:29072/x07p88ch364r",
+        "ark:29072/x07m01bm52t2"
+      ],
+      "title": "Digital description of MS. Heb. f. 107",
+      "ms_id": "MS_Heb_f_107",
+      "tei_xml_id": "volume_171",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_107.xml",
+      "tei_blob_sha1": "6b509bc43ec9f9a07588d93e87c1214c09586be9",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_107.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_171",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x07p88ch364r",
+        "https://n2t.net/ark:29072/x07m01bm52t2"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 108"
+      ],
+      "ark_ids": [
+        "ark:29072/x07w62f902rb",
+        "ark:29072/x07s75dd19fm"
+      ],
+      "title": "Digital description of MS. Heb. f. 108",
+      "ms_id": "MS_Heb_f_108",
+      "tei_xml_id": "volume_172",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_108.xml",
+      "tei_blob_sha1": "167428c19be105a82126dba6cb92dec266f0adaa",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_108.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_172",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x07w62f902rb",
+        "https://n2t.net/ark:29072/x07s75dd19fm"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 110"
+      ],
+      "ark_ids": [
+        "ark:29072/x08336h269c7",
+        "ark:29072/x08049g5862c"
+      ],
+      "title": "Digital description of MS. Heb. f. 110",
+      "ms_id": "MS_Heb_f_110",
+      "tei_xml_id": "volume_173",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_110.xml",
+      "tei_blob_sha1": "64a62388e46307f0fe83c6e8a2bc72759e1e5231",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_110.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_173",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08336h269c7",
+        "https://n2t.net/ark:29072/x08049g5862c"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 111"
+      ],
+      "ark_ids": [
+        "ark:29072/x08910jv360x",
+        "ark:29072/x08623hz52pq"
+      ],
+      "title": "Digital description of MS. Heb. f. 111",
+      "ms_id": "MS_Heb_f_111",
+      "tei_xml_id": "volume_174",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_111.xml",
+      "tei_blob_sha1": "1631dc33ef2f9ec476aeba3b768796d088cdb8c6",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_111.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_174",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08910jv360x",
+        "https://n2t.net/ark:29072/x08623hz52pq"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 18"
+      ],
+      "ark_ids": [
+        "ark:29072/x08g84mn02m0",
+        "ark:29072/x08c97kr1998"
+      ],
+      "title": "Digital description of MS. Heb. f. 18",
+      "ms_id": "MS_Heb_f_18",
+      "tei_xml_id": "volume_175",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_18.xml",
+      "tei_blob_sha1": "e1f85a5ae1cedcbfa3c597ae3303cc7a9c648d06",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_18.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_175",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08g84mn02m0",
+        "https://n2t.net/ark:29072/x08c97kr1998"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 19"
+      ],
+      "ark_ids": [
+        "ark:29072/x08p58pd697s",
+        "ark:29072/x08k71nh85xp"
+      ],
+      "title": "Digital description of MS. Heb. f. 19",
+      "ms_id": "MS_Heb_f_19",
+      "tei_xml_id": "volume_176",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_19.xml",
+      "tei_blob_sha1": "ebc543fd7e419001321dfafbbf6a40910647cf8c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_19.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_176",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08p58pd697s",
+        "https://n2t.net/ark:29072/x08k71nh85xp"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 20"
+      ],
+      "ark_ids": [
+        "ark:29072/x08w32r635vc",
+        "ark:29072/x08s45q952jh"
+      ],
+      "title": "Digital description of MS. Heb. f. 20",
+      "ms_id": "MS_Heb_f_20",
+      "tei_xml_id": "volume_177",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_20.xml",
+      "tei_blob_sha1": "928ec5430e937cd93d3ca16cc868db3374b428d1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_20.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_177",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x08w32r635vc",
+        "https://n2t.net/ark:29072/x08s45q952jh"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 21"
+      ],
+      "ark_ids": [
+        "ark:29072/x09306t002g9",
+        "ark:29072/x09019s3195k"
+      ],
+      "title": "Digital description of MS. Heb. f. 21",
+      "ms_id": "MS_Heb_f_21",
+      "tei_xml_id": "volume_178",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_21.xml",
+      "tei_blob_sha1": "3f2aa416eb3cd882bc285f9ae2807d65e3aad46d",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_21.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_178",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09306t002g9",
+        "https://n2t.net/ark:29072/x09019s3195k"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 22"
+      ],
+      "ark_ids": [
+        "ark:29072/x09880vr693j",
+        "ark:29072/x09593tv85sb"
+      ],
+      "title": "Digital description of MS. Heb. f. 22",
+      "ms_id": "MS_Heb_f_22",
+      "tei_xml_id": "volume_179",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_22.xml",
+      "tei_blob_sha1": "a20b2cea2612b239221a4859f5dc593d3fa123b1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_22.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_179",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09880vr693j",
+        "https://n2t.net/ark:29072/x09593tv85sb"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 23"
+      ],
+      "ark_ids": [
+        "ark:29072/x09g54xj35q1",
+        "ark:29072/x09c67wn52d5"
+      ],
+      "title": "Digital description of MS. Heb. f. 23",
+      "ms_id": "MS_Heb_f_23",
+      "tei_xml_id": "volume_180",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_23.xml",
+      "tei_blob_sha1": "114a31d43dc2de63cc86029cf281f3dcbd8824df",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_23.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_180",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09g54xj35q1",
+        "https://n2t.net/ark:29072/x09c67wn52d5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 24"
+      ],
+      "ark_ids": [
+        "ark:29072/x09p290b02b2",
+        "ark:29072/x09k41zf1917"
+      ],
+      "title": "Digital description of MS. Heb. f. 24",
+      "ms_id": "MS_Heb_f_24",
+      "tei_xml_id": "volume_181",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_24.xml",
+      "tei_blob_sha1": "dcdfc70eb331912519d89570a8d45b38b63f1986",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_24.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_181",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09p290b02b2",
+        "https://n2t.net/ark:29072/x09k41zf1917"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 25"
+      ],
+      "ark_ids": [
+        "ark:29072/x09w032368zm",
+        "ark:29072/x09s161685nr"
+      ],
+      "title": "Digital description of MS. Heb. f. 25",
+      "ms_id": "MS_Heb_f_25",
+      "tei_xml_id": "volume_182",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_25.xml",
+      "tei_blob_sha1": "7356a3e5070e7a89cfad3d85e8a8fdee39b1ac7c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_25.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_182",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x09w032368zm",
+        "https://n2t.net/ark:29072/x09s161685nr"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 26"
+      ],
+      "ark_ids": [
+        "ark:29072/x0b2773w35kw",
+        "ark:29072/x09z90305288"
+      ],
+      "title": "Digital description of MS. Heb. f. 26",
+      "ms_id": "MS_Heb_f_26",
+      "tei_xml_id": "volume_183",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_26.xml",
+      "tei_blob_sha1": "2daa0c2c43a07b0cde6e2fbfb559f80c17847cd1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_26.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_183",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0b2773w35kw",
+        "https://n2t.net/ark:29072/x09z90305288"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 27"
+      ],
+      "ark_ids": [
+        "ark:29072/x0b8515p026t",
+        "ark:29072/x0b5644s18wr"
+      ],
+      "title": "Digital description of MS. Heb. f. 27",
+      "ms_id": "MS_Heb_f_27",
+      "tei_xml_id": "volume_184",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_27.xml",
+      "tei_blob_sha1": "95eed73259af7ddbbb5a9b61ef1f772fce8f5637",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_27.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_184",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0b8515p026t",
+        "https://n2t.net/ark:29072/x0b5644s18wr"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 28"
+      ],
+      "ark_ids": [
+        "ark:29072/x0bg257f68t8",
+        "ark:29072/x0bc386j85hd"
+      ],
+      "title": "Digital description of MS. Heb. f. 28",
+      "ms_id": "MS_Heb_f_28",
+      "tei_xml_id": "volume_185",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_28.xml",
+      "tei_blob_sha1": "7066179ded9e0b44e3546c3fb55f4b486c1ab3b3",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_28.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_185",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0bg257f68t8",
+        "https://n2t.net/ark:29072/x0bc386j85hd"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 29"
+      ],
+      "ark_ids": [
+        "ark:29072/x0bn999735fp",
+        "ark:29072/x0bk128b524b"
+      ],
+      "title": "Digital description of MS. Heb. f. 29",
+      "ms_id": "MS_Heb_f_29",
+      "tei_xml_id": "volume_186",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_29.xml",
+      "tei_blob_sha1": "847c6570d107dbf23447a3daf488d25b4b636342",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_29.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_186",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0bn999735fp",
+        "https://n2t.net/ark:29072/x0bk128b524b"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 30"
+      ],
+      "ark_ids": [
+        "ark:29072/x0bv73c1022m",
+        "ark:29072/x0br86b418rj"
+      ],
+      "title": "Digital description of MS. Heb. f. 30",
+      "ms_id": "MS_Heb_f_30",
+      "tei_xml_id": "volume_187",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_30.xml",
+      "tei_blob_sha1": "0a58261268e22b0454f70aef2c0489eae87e1cdd",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_30.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_187",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0bv73c1022m",
+        "https://n2t.net/ark:29072/x0br86b418rj"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 31"
+      ],
+      "ark_ids": [
+        "ark:29072/x0c247ds68px",
+        "ark:29072/x0bz60cw85c2"
+      ],
+      "title": "Digital description of MS. Heb. f. 31",
+      "ms_id": "MS_Heb_f_31",
+      "tei_xml_id": "volume_188",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_31.xml",
+      "tei_blob_sha1": "f67f6cca721ad80f987c7e0f2075ca414ab10c55",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_31.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_188",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0c247ds68px",
+        "https://n2t.net/ark:29072/x0bz60cw85c2"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 32"
+      ],
+      "ark_ids": [
+        "ark:29072/x0c821gk359v",
+        "ark:29072/x0c534fp5200"
+      ],
+      "title": "Digital description of MS. Heb. f. 32",
+      "ms_id": "MS_Heb_f_32",
+      "tei_xml_id": "volume_189",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_32.xml",
+      "tei_blob_sha1": "715644d04a94f1dc8f12de81d4f85224ad928f37",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_32.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_189",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0c821gk359v",
+        "https://n2t.net/ark:29072/x0c534fp5200"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 33"
+      ],
+      "ark_ids": [
+        "ark:29072/x0cf95jc01xx",
+        "ark:29072/x0cc08hg18mm"
+      ],
+      "title": "Digital description of MS. Heb. f. 33",
+      "ms_id": "MS_Heb_f_33",
+      "tei_xml_id": "volume_190",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_33.xml",
+      "tei_blob_sha1": "71ce35986d7a19fc5c3775d5c108adb02a690eb2",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_33.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_190",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0cf95jc01xx",
+        "https://n2t.net/ark:29072/x0cc08hg18mm"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 34"
+      ],
+      "ark_ids": [
+        "ark:29072/x0cn69m468jq",
+        "ark:29072/x0cj82k7857z"
+      ],
+      "title": "Digital description of MS. Heb. f. 34",
+      "ms_id": "MS_Heb_f_34",
+      "tei_xml_id": "volume_191",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_34.xml",
+      "tei_blob_sha1": "84161eda56bde240383f049e87312d40c62bec06",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_34.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_191",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0cn69m468jq",
+        "https://n2t.net/ark:29072/x0cj82k7857z"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 35 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0cv43nx355d",
+        "ark:29072/x0cr56n151vf"
+      ],
+      "title": "Digital description of MS. Heb. f. 35 (P)",
+      "ms_id": "MS_Heb_f_35_P",
+      "tei_xml_id": "volume_192",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_35_P.xml",
+      "tei_blob_sha1": "72f7ea615ed1062b6cdbb1223741caf30072655e",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_35_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_192",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0cv43nx355d",
+        "https://n2t.net/ark:29072/x0cr56n151vf"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 36"
+      ],
+      "ark_ids": [
+        "ark:29072/x0d217qq01s0",
+        "ark:29072/x0cz30pt18g8"
+      ],
+      "title": "Digital description of MS. Heb. f. 36",
+      "ms_id": "MS_Heb_f_36",
+      "tei_xml_id": "volume_193",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_36.xml",
+      "tei_blob_sha1": "6932d541e57867238a59ec0a0d771533ccf9b1cf",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_36.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_193",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0d217qq01s0",
+        "https://n2t.net/ark:29072/x0cz30pt18g8"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 37"
+      ],
+      "ark_ids": [
+        "ark:29072/x0d791sg68dg",
+        "ark:29072/x0d504rk8531"
+      ],
+      "title": "Digital description of MS. Heb. f. 37",
+      "ms_id": "MS_Heb_f_37",
+      "tei_xml_id": "volume_194",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_37.xml",
+      "tei_blob_sha1": "94635fe463fcaf15164587dd5b8de3a0bc787e7c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_37.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_194",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0d791sg68dg",
+        "https://n2t.net/ark:29072/x0d504rk8531"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 38"
+      ],
+      "ark_ids": [
+        "ark:29072/x0df65v83519",
+        "ark:29072/x0db78tc51q3"
+      ],
+      "title": "Digital description of MS. Heb. f. 38",
+      "ms_id": "MS_Heb_f_38",
+      "tei_xml_id": "volume_195",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_38.xml",
+      "tei_blob_sha1": "20ff9157b91202e25c8f15eae5f4fc35c9037f77",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_38.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_195",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0df65v83519",
+        "https://n2t.net/ark:29072/x0db78tc51q3"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 39"
+      ],
+      "ark_ids": [
+        "ark:29072/x0dn39x201ns",
+        "ark:29072/x0dj52w518b5"
+      ],
+      "title": "Digital description of MS. Heb. f. 39",
+      "ms_id": "MS_Heb_f_39",
+      "tei_xml_id": "volume_196",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_39.xml",
+      "tei_blob_sha1": "d458b404044fefec54ad7ea59d8bbef12ba6f2c9",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_39.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_196",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0dn39x201ns",
+        "https://n2t.net/ark:29072/x0dj52w518b5"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 40"
+      ],
+      "ark_ids": [
+        "ark:29072/x0dv13zt688f",
+        "ark:29072/x0dr26xx84z7"
+      ],
+      "title": "Digital description of MS. Heb. f. 40",
+      "ms_id": "MS_Heb_f_40",
+      "tei_xml_id": "volume_197",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_40.xml",
+      "tei_blob_sha1": "76da1e2b109fd1daee42eafeea880681b13ab480",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_40.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_197",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0dv13zt688f",
+        "https://n2t.net/ark:29072/x0dr26xx84z7"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 42"
+      ],
+      "ark_ids": [
+        "ark:29072/x0f1881m34wt",
+        "ark:29072/x0dz010q51kc"
+      ],
+      "title": "Digital description of MS. Heb. f. 42",
+      "ms_id": "MS_Heb_f_42",
+      "tei_xml_id": "volume_198",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_42.xml",
+      "tei_blob_sha1": "e9f8d67f85ee2eb5b054c02457aba39339fcd41f",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_42.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_198",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0f1881m34wt",
+        "https://n2t.net/ark:29072/x0dz010q51kc"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 43"
+      ],
+      "ark_ids": [
+        "ark:29072/x0f7623d01hr",
+        "ark:29072/x0f4752h1861"
+      ],
+      "title": "Digital description of MS. Heb. f. 43",
+      "ms_id": "MS_Heb_f_43",
+      "tei_xml_id": "volume_199",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_43.xml",
+      "tei_blob_sha1": "16389ac537122d4abd5284987e7ff605768039e5",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_43.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_199",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0f7623d01hr",
+        "https://n2t.net/ark:29072/x0f4752h1861"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 44"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ff3655684j",
+        "ark:29072/x0fb494884tb"
+      ],
+      "title": "Digital description of MS. Heb. f. 44",
+      "ms_id": "MS_Heb_f_44",
+      "tei_xml_id": "volume_200",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_44.xml",
+      "tei_blob_sha1": "41ff3c6c62d0d17756105ac94ef475de26dded79",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_44.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_200",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ff3655684j",
+        "https://n2t.net/ark:29072/x0fb494884tb"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 45"
+      ],
+      "ark_ids": [
+        "ark:29072/x0fn106z34rw",
+        "ark:29072/x0fj236251f8"
+      ],
+      "title": "Digital description of MS. Heb. f. 45",
+      "ms_id": "MS_Heb_f_45",
+      "tei_xml_id": "volume_201",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_45.xml",
+      "tei_blob_sha1": "aba88bd370838b7c2ca74a9a32ce7985a3a73ea7",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_45.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_201",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0fn106z34rw",
+        "https://n2t.net/ark:29072/x0fj236251f8"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 47"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ft848r01c9",
+        "ark:29072/x0fq977v182k"
+      ],
+      "title": "Digital description of MS. Heb. f. 47",
+      "ms_id": "MS_Heb_f_47",
+      "tei_xml_id": "volume_202",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_47.xml",
+      "tei_blob_sha1": "8c09ec3b1687bc60bd0cc19951718de69251bb05",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_47.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_202",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ft848r01c9",
+        "https://n2t.net/ark:29072/x0fq977v182k"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 48"
+      ],
+      "ark_ids": [
+        "ark:29072/x0g158bh6806",
+        "ark:29072/x0fx719m84p0"
+      ],
+      "title": "Digital description of MS. Heb. f. 48",
+      "ms_id": "MS_Heb_f_48",
+      "tei_xml_id": "volume_203",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_48.xml",
+      "tei_blob_sha1": "fd8b8a64767ab0acfe5301c91d81db2e722eae7d",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_48.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_203",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0g158bh6806",
+        "https://n2t.net/ark:29072/x0fx719m84p0"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 51"
+      ],
+      "ark_ids": [
+        "ark:29072/x0g732d934ms",
+        "ark:29072/x0g445cd519x"
+      ],
+      "title": "Digital description of MS. Heb. f. 51",
+      "ms_id": "MS_Heb_f_51",
+      "tei_xml_id": "volume_204",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_51.xml",
+      "tei_blob_sha1": "5ef24ba9464d1afc02ca136d5c7e0178da7b8830",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_51.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_204",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0g732d934ms",
+        "https://n2t.net/ark:29072/x0g445cd519x"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 54"
+      ],
+      "ark_ids": [
+        "ark:29072/x0gf06g3017m",
+        "ark:29072/x0gb19f617xj"
+      ],
+      "title": "Digital description of MS. Heb. f. 54",
+      "ms_id": "MS_Heb_f_54",
+      "tei_xml_id": "volume_205",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_54.xml",
+      "tei_blob_sha1": "7fdaa50a53f8a677beb0c636c58dc7b73bac45f1",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_54.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_205",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0gf06g3017m",
+        "https://n2t.net/ark:29072/x0gb19f617xj"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 56"
+      ],
+      "ark_ids": [
+        "ark:29072/x0gm80hv67vh",
+        "ark:29072/x0gh93gz84jn"
+      ],
+      "title": "Digital description of MS. Heb. f. 56",
+      "ms_id": "MS_Heb_f_56",
+      "tei_xml_id": "volume_206",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_56.xml",
+      "tei_blob_sha1": "a17390ac4ce019f68c8111d65972de173f25a8f7",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_56.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_206",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0gm80hv67vh",
+        "https://n2t.net/ark:29072/x0gh93gz84jn"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 57"
+      ],
+      "ark_ids": [
+        "ark:29072/x0gt54kn34gb",
+        "ark:29072/x0gq67jr515g"
+      ],
+      "title": "Digital description of MS. Heb. f. 57",
+      "ms_id": "MS_Heb_f_57",
+      "tei_xml_id": "volume_207",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_57.xml",
+      "tei_blob_sha1": "9230ec19682afc019d09ef8bfbf0ffa0bc5e468d",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_57.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_207",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0gt54kn34gb",
+        "https://n2t.net/ark:29072/x0gq67jr515g"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 58"
+      ],
+      "ark_ids": [
+        "ark:29072/x0h128nf0138",
+        "ark:29072/x0gx41mj17s6"
+      ],
+      "title": "Digital description of MS. Heb. f. 58",
+      "ms_id": "MS_Heb_f_58",
+      "tei_xml_id": "volume_208",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_58.xml",
+      "tei_blob_sha1": "86505f3ca21bb6ceb4b3e71edb60ff1d70d2635b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_58.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_208",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0h128nf0138",
+        "https://n2t.net/ark:29072/x0gx41mj17s6"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 59"
+      ],
+      "ark_ids": [
+        "ark:29072/x0h702q667qt",
+        "ark:29072/x0h415p984dz"
+      ],
+      "title": "Digital description of MS. Heb. f. 59",
+      "ms_id": "MS_Heb_f_59",
+      "tei_xml_id": "volume_209",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_59.xml",
+      "tei_blob_sha1": "c7586e7dc0a4d128227a356523df85905d82d0dc",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_59.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_209",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0h702q667qt",
+        "https://n2t.net/ark:29072/x0h415p984dz"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 61"
+      ],
+      "ark_ids": [
+        "ark:29072/x0hd76s034b7",
+        "ark:29072/x0h989r3511c"
+      ],
+      "title": "Digital description of MS. Heb. f. 61",
+      "ms_id": "MS_Heb_f_61",
+      "tei_xml_id": "volume_210",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_61.xml",
+      "tei_blob_sha1": "f46e3a418d9d584e475c6662f4bf1df41f1ae830",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_61.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_210",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0hd76s034b7",
+        "https://n2t.net/ark:29072/x0h989r3511c"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 98*"
+      ],
+      "ark_ids": [
+        "ark:29072/x0hm50ts00zk",
+        "ark:29072/x0hh63sw17nv"
+      ],
+      "title": "Digital description of MS. Heb. f. 98*",
+      "ms_id": "MS_Heb_f_98-star",
+      "tei_xml_id": "volume_211",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_98-star.xml",
+      "tei_blob_sha1": "78fac850744c72426355b4c136e24fa30e942e30",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_98-star.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_211",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0hm50ts00zk",
+        "https://n2t.net/ark:29072/x0hh63sw17nv"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 98"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ht24wj67kc",
+        "ark:29072/x0hq37vn848h"
+      ],
+      "title": "Digital description of MS. Heb. f. 98",
+      "ms_id": "MS_Heb_f_98",
+      "tei_xml_id": "volume_212",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_98.xml",
+      "tei_blob_sha1": "7cc506f1f7ede167684a26371a898df1a65d6584",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_98.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_212",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ht24wj67kc",
+        "https://n2t.net/ark:29072/x0hq37vn848h"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. f. 99"
+      ],
+      "ark_ids": [
+        "ark:29072/x0j098zb346w",
+        "ark:29072/x0hx11xf50w3"
+      ],
+      "title": "Digital description of MS. Heb. f. 99",
+      "ms_id": "MS_Heb_f_99",
+      "tei_xml_id": "volume_213",
+      "is_stub": false,
+      "tei_file": "MS_Heb_f_99.xml",
+      "tei_blob_sha1": "6c6806ebd7bb711cfed805c009efda8807e91fe3",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_f_99.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_213",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0j098zb346w",
+        "https://n2t.net/ark:29072/x0hx11xf50w3"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. g. 12"
+      ],
+      "ark_ids": [
+        "ark:29072/x0j6731400tp",
+        "ark:29072/x0j3860717hz"
+      ],
+      "title": "Digital description of MS. Heb. g. 12",
+      "ms_id": "MS_Heb_g_12",
+      "tei_xml_id": "volume_214",
+      "is_stub": false,
+      "tei_file": "MS_Heb_g_12.xml",
+      "tei_blob_sha1": "a3ea516c3946cd8d6d68377cb9b470ae5de57846",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_g_12.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_214",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0j6731400tp",
+        "https://n2t.net/ark:29072/x0j3860717hz"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. g. 2"
+      ],
+      "ark_ids": [
+        "ark:29072/x0jd472w67f7",
+        "ark:29072/x0j96020844q"
+      ],
+      "title": "Digital description of MS. Heb. g. 2",
+      "ms_id": "MS_Heb_g_2",
+      "tei_xml_id": "volume_215",
+      "is_stub": false,
+      "tei_file": "MS_Heb_g_2.xml",
+      "tei_blob_sha1": "c9d7d19b75dd6f22aad7a90bcfa7061f4aad59bb",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_g_2.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_215",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0jd472w67f7",
+        "https://n2t.net/ark:29072/x0j96020844q"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. g. 3"
+      ],
+      "ark_ids": [
+        "ark:29072/x0jm214p3425",
+        "ark:29072/x0jh343s50rz"
+      ],
+      "title": "Digital description of MS. Heb. g. 3",
+      "ms_id": "MS_Heb_g_3",
+      "tei_xml_id": "volume_216",
+      "is_stub": false,
+      "tei_file": "MS_Heb_g_3.xml",
+      "tei_blob_sha1": "b91310336b99ff6222eb9414070a3700ca6cd27d",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_g_3.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_216",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0jm214p3425",
+        "https://n2t.net/ark:29072/x0jh343s50rz"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. g. 5"
+      ],
+      "ark_ids": [
+        "ark:29072/x0js956g00p7",
+        "ark:29072/x0jq085k17cx"
+      ],
+      "title": "Digital description of MS. Heb. g. 5",
+      "ms_id": "MS_Heb_g_5",
+      "tei_xml_id": "volume_217",
+      "is_stub": false,
+      "tei_file": "MS_Heb_g_5.xml",
+      "tei_blob_sha1": "ae87539ad0e20c16e076549636a43a3ea098485c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_g_5.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_217",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0js956g00p7",
+        "https://n2t.net/ark:29072/x0jq085k17cx"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. g. 6"
+      ],
+      "ark_ids": [
+        "ark:29072/x0k069876794",
+        "ark:29072/x0jw827b8408"
+      ],
+      "title": "Digital description of MS. Heb. g. 6",
+      "ms_id": "MS_Heb_g_6",
+      "tei_xml_id": "volume_218",
+      "is_stub": false,
+      "tei_file": "MS_Heb_g_6.xml",
+      "tei_blob_sha1": "14ffd2294f0ef9fb0855c6f1cec5b1b72d444bff",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_g_6.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_218",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0k069876794",
+        "https://n2t.net/ark:29072/x0jw827b8408"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Heb. g. 8"
+      ],
+      "ark_ids": [
+        "ark:29072/x0k643b133xq",
+        "ark:29072/x0k3569450mv"
+      ],
+      "title": "Digital description of MS. Heb. g. 8",
+      "ms_id": "MS_Heb_g_8",
+      "tei_xml_id": "volume_219",
+      "is_stub": false,
+      "tei_file": "MS_Heb_g_8.xml",
+      "tei_blob_sha1": "db9ea72b8264172998fc3c9f7efb2519dfeaee0b",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Heb_g_8.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_219",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0k643b133xq",
+        "https://n2t.net/ark:29072/x0k3569450mv"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Syr. c. 15 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0kd17ct00j9",
+        "ark:29072/x0k930bx177p"
+      ],
+      "title": "Digital description of MS. Syr. c. 15 (P)",
+      "ms_id": "MS_Syr_c_15_P",
+      "tei_xml_id": "volume_220",
+      "is_stub": false,
+      "tei_file": "MS_Syr_c_15_P.xml",
+      "tei_blob_sha1": "dce331c3a4f3626c01c110e63310dd9cdc787b71",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Syr_c_15_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_220",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0kd17ct00j9",
+        "https://n2t.net/ark:29072/x0k930bx177p"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Syr. c. 16 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0kk91fk675s",
+        "ark:29072/x0kh04dp83v0"
+      ],
+      "title": "Digital description of MS. Syr. c. 16 (P)",
+      "ms_id": "MS_Syr_c_16_P",
+      "tei_xml_id": "volume_221",
+      "is_stub": false,
+      "tei_file": "MS_Syr_c_16_P.xml",
+      "tei_blob_sha1": "a44267e648866aedd76cd2afd93653ea91aa8a7c",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Syr_c_16_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_221",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0kk91fk675s",
+        "https://n2t.net/ark:29072/x0kh04dp83v0"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Syr. c. 17 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0ks65hc33s8",
+        "ark:29072/x0kp78gg50gd"
+      ],
+      "title": "Digital description of MS. Syr. c. 17 (P)",
+      "ms_id": "MS_Syr_c_17_P",
+      "tei_xml_id": "volume_222",
+      "is_stub": false,
+      "tei_file": "MS_Syr_c_17_P.xml",
+      "tei_blob_sha1": "05c2d7193a927c95955ee047e47890e47fa2d2cd",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Syr_c_17_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_222",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0ks65hc33s8",
+        "https://n2t.net/ark:29072/x0kp78gg50gd"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Syr. c. 18 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0m039k500d6",
+        "ark:29072/x0kw52j8173g"
+      ],
+      "title": "Digital description of MS. Syr. c. 18 (P)",
+      "ms_id": "MS_Syr_c_18_P",
+      "tei_xml_id": "volume_223",
+      "is_stub": false,
+      "tei_file": "MS_Syr_c_18_P.xml",
+      "tei_blob_sha1": "314308cc82d516d758f2e5b30d523c52204f0e03",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Syr_c_18_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_223",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0m039k500d6",
+        "https://n2t.net/ark:29072/x0kw52j8173g"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Syr. d. 32 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0m613mx671v",
+        "ark:29072/x0m326m183qw"
+      ],
+      "title": "Digital description of MS. Syr. d. 32 (P)",
+      "ms_id": "MS_Syr_d_32_P",
+      "tei_xml_id": "volume_224",
+      "is_stub": false,
+      "tei_file": "MS_Syr_d_32_P.xml",
+      "tei_blob_sha1": "d781d0c897cf25ed6c986f7788822dc73552ba93",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Syr_d_32_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_224",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0m613mx671v",
+        "https://n2t.net/ark:29072/x0m326m183qw"
+      ]
+    },
+    {
+      "shelfmarks": [
+        "MS. Syr. d. 33 (P)"
+      ],
+      "ark_ids": [
+        "ark:29072/x0mc87pq33nx",
+        "ark:29072/x0m900nt50bk"
+      ],
+      "title": "Digital description of MS. Syr. d. 33 (P)",
+      "ms_id": "MS_Syr_d_33_P",
+      "tei_xml_id": "volume_225",
+      "is_stub": false,
+      "tei_file": "MS_Syr_d_33_P.xml",
+      "tei_blob_sha1": "8f02414139ae50f51ce377d0685857072de08a2a",
+      "tei_url": "https://raw.githubusercontent.com/bodleian/genizah-mss/48ff4d6ee3bdf2584b195461b026c5497b7aadbe/collections/MS_Syr_d_33_P.xml",
+      "catalogue_url": "https://hebrew.bodleian.ox.ac.uk/catalog/volume_225",
+      "catalogue_links": [],
+      "digital_links": [
+        "https://n2t.net/ark:29072/x0mc87pq33nx",
+        "https://n2t.net/ark:29072/x0m900nt50bk"
+      ]
+    }
+  ]
+}

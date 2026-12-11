@@ -1,0 +1,99 @@
+{
+  "title": "Princeton Geniza Project documentary catalog",
+  "documentCount": 36723,
+  "peopleCount": 2127,
+  "placeCount": 594,
+  "sourceCount": 912,
+  "footnoteCount": 25734,
+  "documentsWithTextFiles": 7877,
+  "textFileCount": 21426,
+  "textFileCountsByKind": {
+    "transcription": 16907,
+    "translation": 4519,
+    "other": 0
+  },
+  "textWorkCountsByKind": {
+    "transcription": 8463,
+    "translation": 2260,
+    "other": 0
+  },
+  "textFileCountsByFormat": {
+    "txt": 10703,
+    "html": 10723,
+    "other": 0
+  },
+  "documentsWithTranscriptionFlag": 7740,
+  "documentsWithTranslationFlag": 2120,
+  "documentsWithIIIF": 32668,
+  "documentsWithImageLinks": 25734,
+  "documentTypeCounts": {
+    "(unspecified)": 3465,
+    "Credit instrument or private receipt": 697,
+    "Inscription": 5,
+    "Legal document": 8263,
+    "Legal query or responsum": 437,
+    "Letter": 11495,
+    "List or table": 5883,
+    "Literary text": 2815,
+    "Paraliterary text": 1317,
+    "State document": 2346
+  },
+  "documentsWithDateDisplay": 7080,
+  "documentsWithMachineDateRange": 7046,
+  "documentsWithDateButUnparsed": 34,
+  "openDateRangeCount": 0,
+  "populatedPlaceFieldCount": 8037,
+  "commaDelimitedPlaceFieldCount": 1100,
+  "unmatchedPlaceFieldCount": 0,
+  "parsing": {
+    "tags": "Comma-separated, as in the pinned source CSV.",
+    "languages": "Comma-separated, as in the pinned source CSV; whitespace around commas is ignored.",
+    "places": "Comma splitting is accepted only when resulting values resolve to exact canonical names in places.csv; unresolved values are retained intact and counted.",
+    "dateRange": "Only strict 3-4 digit CE year or year-month[-day] endpoints separated by one slash are parsed. Null endpoint denotes an open range; unrecognized/non-Gregorian displays remain in dateDisplay and dateRange is null."
+  },
+  "snapshot": {
+    "repository": "https://github.com/princetongenizalab/pgp-metadata",
+    "commit": "9ae0d99440bd01ca8271d65c37dcbcb12fc1dbce",
+    "commitUrl": "https://github.com/princetongenizalab/pgp-metadata/commit/9ae0d99440bd01ca8271d65c37dcbcb12fc1dbce",
+    "generatedFrom": [
+      "data/documents.csv",
+      "data/people.csv",
+      "data/places.csv",
+      "data/sources.csv",
+      "data/footnotes.csv"
+    ]
+  },
+  "license": {
+    "name": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "Noncommercial use; provide attribution. The original source includes its own complete terms."
+  },
+  "specification": {
+    "id": "PGP document identifier (string)",
+    "url": "PGP public document page",
+    "shelfmark": "Current shelfmark display text",
+    "type": "PGP document type",
+    "topics": "Comma-separated upstream tags",
+    "description": "English PGP description",
+    "people": "Empty: export does not include document-to-person edges",
+    "places": "Explicitly populated location fields, not every linked place",
+    "placeRoles": "Explicit role-specific location values; formerly_believed_to_be_mentioned preserves uncertainty and is not asserted as true",
+    "year": "Backwards-compatible CE year integer, [start,end] range, open endpoint integer, or null",
+    "dateDisplay": "Original scholarly inferred display, else date as written, else standardized source value",
+    "dateBasis": "scholarly-inferred-display, date-written-on-document, standardized-date-written-on-document, standardized-scholarly-inference, or null",
+    "dateRange": "Strictly parsed CE year endpoints as {start,end}; either endpoint may be null for an open range, otherwise null when unparseable",
+    "languages": "Primary and secondary languages, comma-separated in upstream CSV",
+    "editions": "Scholarship records and linked footnote source labels",
+    "transcription": "Whether PGP metadata marks a digital transcription",
+    "translation": "Whether PGP metadata marks a digital translation",
+    "iiif": "IIIF manifest/image URLs where supplied",
+    "imageLinks": "Non-IIIF fragment image URLs where supplied",
+    "texts": "PGPID-specific links into the independently versioned pgp-text repository; each has kind (transcription/translation/other), format (txt/html), and pinned URL; files are not copied locally"
+  },
+  "textRepository": {
+    "repository": "https://github.com/princetongenizalab/pgp-text",
+    "commit": "f3479c81be27200040e03088e4ab169d75c7409d",
+    "commitUrl": "https://github.com/princetongenizalab/pgp-text/commit/f3479c81be27200040e03088e4ab169d75c7409d",
+    "note": "This index links to repository files by PGPID; it does not redistribute transcription or translation bodies. The text files are distinct from metadata; verify applicable rights before reuse."
+  }
+}

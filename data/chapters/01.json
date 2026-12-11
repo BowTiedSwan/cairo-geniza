@@ -1,0 +1,325 @@
+{
+  "id": "01",
+  "title": "After Jerusalem fell",
+  "kicker": "Jerusalem · Ascalon · Egypt | 1099–1100",
+  "description": "More than twenty people were still waiting in Ascalon. Buying their freedom had not paid for their food, medicines or journey. A letter from Ascalon's Karaite elders asks the Jews of Fustat to hear their account and help meet the debt.",
+  "records": [
+    {
+      "id": "ascalon-elders",
+      "title": "The Ascalon elders’ appeal for Jerusalem’s captives",
+      "shelfmark": "T-S 10J5.6 + T-S 20.113",
+      "pgpid": 1560,
+      "date": {
+        "label": "Summer 1100 CE (inferred)",
+        "start": 1100,
+        "end": 1100,
+        "basis": "The letter looks back on the conquest and a Passover journey. PGP assigns it to summer 1100; Cambridge dates T-S 20.113 to 1100. No dated subscription survives. July 1099 dates the capture of Jerusalem."
+      },
+      "language": "Judaeo-Arabic, Hebrew and Arabic",
+      "genre": "Communal fundraising letter",
+      "summary": "The elders acknowledge a bill of exchange from Fustat. They describe people who escaped Jerusalem and others whose freedom had to be bought. Sahl borrowed money for camel drivers, provisions and guards; sacred books and scrolls were bought back too. The writers say that more than 200 dinars are still owed and that over twenty people in Ascalon need support and transport. One man, Mubārak, has sworn to accept only help given in his own name. The elders ask that the letter be read to the congregation. They identify their community with Ascalon, but are writing about bringing people from there to ‘here’; the Posen Library identifies ‘here’ as Alexandria.",
+      "topics": [
+        "First Crusade",
+        "Jewish captives",
+        "Ransom",
+        "Care for refugees",
+        "Communal debt",
+        "Sacred books",
+        "Bills of exchange",
+        "Karaite and Rabbanite communities"
+      ],
+      "people": [
+        {
+          "name": "Isaiah ha-Kohen b. Maṣliaḥ",
+          "role": "Names himself as the writer in the margin of T-S 20.113 verso; Cambridge identifies him as scribe."
+        },
+        {
+          "name": "Abū l-Faḍl Sahl b. Yūshaʿ b. Shaʿyā",
+          "role": "Intermediary with ties to the ruler; helped buy captives’ freedom and borrowed for the journey."
+        },
+        {
+          "name": "Abū l-Khayr Mubārak b. Hiba b. Nīsān",
+          "role": "A man still in Ascalon; an earlier oath limits the donations he can accept."
+        },
+        {
+          "name": "Ṣedaqa b. Saʿadya",
+          "role": "Bearer of the letter, commended in its postscript for setting aside his work to travel."
+        }
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lat": 31.7767,
+          "lon": 35.2342,
+          "role": "Home of the captives for whom the elders appeal; city taken in 1099."
+        },
+        {
+          "name": "Ascalon",
+          "lat": 31.67,
+          "lon": 34.57,
+          "role": "The elders’ community; staging point for ransoms and refuge. Some freed people and the recovered books were still here."
+        },
+        {
+          "name": "Alexandria",
+          "lat": 31.2044,
+          "lon": 29.88,
+          "role": "Probable place of writing in Egypt, according to the Posen Library; inferred, not a surviving dateline."
+        },
+        {
+          "name": "Fustat",
+          "lat": 30.0047,
+          "lon": 31.2375,
+          "role": "Community addressed; PGP identifies Karaite and Rabbanite recipients."
+        },
+        {
+          "name": "Antioch",
+          "lat": 36.2064,
+          "lon": 36.1569,
+          "role": "The elders say that a few captives had been taken there."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Ascalon’s elders",
+          "to": "Fustat’s Jewish communities",
+          "type": "Appeal for further funds",
+          "evidence": "T-S 10J5.6, letter recto 6–12, acknowledges an earlier bill of exchange; T-S 20.113 verso 21–35 requests a public reading and, if possible, another bill."
+        },
+        {
+          "from": "Abū l-Faḍl Sahl b. Yūshaʿ b. Shaʿyā",
+          "to": "Jerusalem refugees in Ascalon",
+          "type": "Ransom and travel assistance",
+          "evidence": "T-S 20.113 recto 13–18 and 33–37 names Sahl, then describes the party he transported, a Passover on the road and the loan for the costs."
+        },
+        {
+          "from": "Ascalon’s elders",
+          "to": "Abū l-Khayr Mubārak b. Hiba b. Nīsān",
+          "type": "Seeks designated aid for him",
+          "evidence": "T-S 20.113 verso 11–15 explains his oath about communal funds. The text is defective where the appeal turns to bringing people to Egypt."
+        },
+        {
+          "from": "Ṣedaqa b. Saʿadya",
+          "to": "Fustat’s Jewish communities",
+          "type": "Carries the appeal",
+          "evidence": "The postscript on T-S 10J5.6, letter verso 1–10, names the bearer and asks the addressees to assist him."
+        }
+      ],
+      "events": [
+        {
+          "name": "15 July 1099 · Jerusalem captured",
+          "dateCE": "1099-07-15",
+          "place": "Jerusalem",
+          "detail": "Independent context: a Latin crusader narrative, the anonymous Gesta Francorum, reports that the victors killed inhabitants and took men and women captive. It does not name these Jewish captives or document their ransom. For those details the witness is the elders’ letter.",
+          "sources": [
+            {
+              "label": "Gesta Francorum, book X, ch. 39",
+              "url": "https://sourcebooks.web.fordham.edu/source/cde-jlem.asp#gesta2",
+              "note": "The Fall of Jerusalem, §4, tr. August C. Krey, The First Crusade: The Accounts of Eyewitnesses and Participants (1921), pp. 256–57. A conqueror’s account."
+            },
+            {
+              "label": "Gesta Francorum · the date of the capture",
+              "url": "https://sourcebooks.web.fordham.edu/source/cde-jlem.asp#gesta3",
+              "note": "The Vision of Peace, §7, tr. August C. Krey (1921), p. 262: the author expressly dates the capture to Friday, 15 July."
+            }
+          ]
+        },
+        {
+          "name": "By summer 1100 · Ransom, transport and a debt still outstanding",
+          "detail": "Attested in the letter: after a party had kept Passover on the road, further money was needed both for the remaining debt and to maintain and move more than twenty people in Ascalon. The document asks for help; it does not record what this appeal ultimately brought in.",
+          "sources": [
+            {
+              "label": "PGP 1560, Gil no. 577",
+              "url": "https://geniza.princeton.edu/en/documents/1560/",
+              "note": "T-S 20.113 recto 33–43 (loan and costs); verso 8–10 (separate debt and prospective costs); verso 30–35 (messenger and remittance). Line numbers restart on each section in PGP."
+            }
+          ]
+        }
+      ],
+      "edition": {
+        "citation": "Moshe Gil, Palestine During the First Muslim Period (634–1099), vol. III (Tel Aviv University, 1983), no. 577; Princeton Geniza Project, PGPID 1560, digital edition. Source text from Princeton Geniza Project Datasets v1.3, data/footnotes.csv, document_id 1560, Gil, Digital Edition.",
+        "url": "https://geniza.princeton.edu/en/documents/1560/",
+        "rights": "PGP Datasets v1.3, CC BY-NC 4.0 (https://doi.org/10.5281/zenodo.24723829; https://creativecommons.org/licenses/by-nc/4.0/). Transcription credited to Gil and PGP; section order and divisions adapted for reading, modern Hebrew and English translations newly made for this guide. Manuscript photographs have separate terms.",
+        "scope": "Full surviving text as transcribed in PGP’s digital edition of Gil no. 577, including the opening fragment, margins, postscript and greetings. The original letter is damaged and its beginning is missing.",
+        "note": "Labels follow the sides of the joined letter. Cambridge’s 1v of T-S 10J5.6 is on the letter’s recto and its 1r on the letter’s verso. Original line breaks are retained. [Letters] are editorial restorations, dots mark missing or unread words, [[…]] is canceled and //…// inserted; | marks the join in a greeting. Both script versions printed by the editor are shown. Brackets in translation mark substantive restorations, gaps or clarifications. For published English readings compare Goitein (1952) and Ashur and Outhwaite (2026); the latter translates only part of the letter."
+      },
+      "images": [
+        {
+          "label": "T-S 20.113 · main fragment, recto and verso",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00020-00113/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00020-00113",
+          "credit": "Cambridge University Library, Taylor-Schechter Genizah Collection, T-S 20.113. Institutional viewer only; Cambridge requests permission for reproduction on the public web."
+        },
+        {
+          "label": "T-S 10J5.6 · joining fragment, beginning on Cambridge 1v",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-J-00005-00006/2",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00010-J-00005-00006",
+          "credit": "Cambridge University Library, Taylor-Schechter Genizah Collection, T-S 10J5.6. Institutional viewer only; Cambridge requests permission for reproduction on the public web."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Opening blessing · T-S 10J5.6, letter recto 1–5",
+          "original": "ויפדם שומר יצחק ויעזרם צור יעקב ויהי למו משגב [. . . . . וימלא]\nמשאלותיהם ויחון עליהם וברכותיו יפיק להם ויעדיף חסדו אליהם וישלח\nברכה במעשי ידיהם ויזכור למו זכות קדמונים וחסדי דויד הנאמנים\nוצדקות ראשונים ויתנם על כל גוי עליונים ככ בעת ההיא אביא אתכם\nובעת קבצי אתכם כי אתן אתכם לשם ולתהלה בכל עמי הארץ באשלאיי",
+          "he": "… ויפדה אותם שומרו של יצחק, ויעזור להם צור יעקב. יהיה להם למעוז [… וימלא] את משאלותיהם. יחון אותם, יעניק להם מברכותיו, ירבה עמם חסד וישלח ברכה במעשה ידיהם. יזכור להם את זכות אבותיהם, את החסדים הנאמנים שהובטחו לדוד ואת מעשי הצדקה של הראשונים. ירומם אותם מעל כל עם, ככתוב: ״בעת ההיא אביא אתכם, ובעת קבצי אתכם, כי אתן אתכם לשם ולתהלה בכל עמי הארץ״ [והמשך הפסוק בראשי תיבות: ״בשובי את שבותיכם לעיניכם אמר ה׳״].",
+          "en": "… May Isaac’s guardian redeem them, may the Rock of Jacob help them, and may he be their stronghold [… and grant] their requests. May he show them favor, bestow his blessings on them, deal generously with them in his kindness and bless the work of their hands. May he remember in their favor the merit of their ancestors, the faithful promises to David and the righteous deeds of those who went before. May he raise them above every nation, as it is written: “At that time I will bring you in, at the time I gather you; for I will give you renown and praise among all the peoples of the earth” [the rest is abbreviated: “when I restore your fortunes before your eyes, says the Lord”; Zephaniah 3:20]."
+        },
+        {
+          "label": "A bill of exchange reaches the elders · T-S 10J5.6, letter recto 6–12",
+          "original": "כאן וצלנא כתאב חצרה סאדתנא אלשיוך אלאגלא אטאל אללה בקאהם\nואדאם תמכינהם ועלאהם וסמוהם וסנאהם וכבת חסדתהם ואעדאהם\nמנטויא עלי דכר אלספתגה אלמקתרנה בה אלמתעלקה באכותנא אלשבויים\nמן אלמקאדסה ותסלמנאהא ממן כתב עליה בהא וכאן להא מן גמאעתנא\nמכאן מכין ומוקע כביר ולם נסתכתר מתל הדה אלמכרמה מן [. . .]הם אלסמחה\nבל מן אחואלהם אלרזחה ותאכדת אלמנה בהדה אלעארפה למא חצל מנהם\nמן אלתעגיל ואלמבאדרה ואלאסתטהאר באיקאעיהא עלי טריק אלפור דון אלתראכי",
+          "he": "קיבלנו את מכתבכם, רבותינו הזקנים הנכבדים. יאריך האל את ימיכם, יקיים את מעמדכם הרם, את כבודכם ואת תפארתכם, ויכניע את המקנאים בכם ואת אויביכם. במכתב הזכרתם את שטר החליפין שצורף אליו למען אחינו השבויים מבני ירושלים. גבינו אותו מן האדם שעל שמו נמשך, והדבר עשה רושם רב על קהילתנו והיה יקר לה מאוד. מעשה נדיב כזה לא הפתיע אותנו לנוכח […] הנדיב שלכם, אלא לנוכח הנסיבות המכבידות עליכם. טובה זו מחייבת אותנו עוד יותר משום שמיהרתם, הקדמתם לפעול והקפדתם לעשות זאת מיד, בלי להשתהות.",
+          "en": "We received the letter of our lords, the honored elders. May God prolong your lives, sustain your power, eminence, high rank and splendor, and humble those who envy or oppose you. You mentioned the bill of exchange enclosed for our captive brothers from Jerusalem. We collected it from the person on whom it was drawn. Our community set great store by it and felt its effect deeply. What surprised us in such generosity was not your openhanded […] but the straitened circumstances in which you gave. We owe you the more for this kindness because you took the initiative and made sure to act at once, without delay."
+        },
+        {
+          "label": "How the money was used; why the reply was late · T-S 20.113, recto 1–11",
+          "original": "ושכרנא אללה עז וגל עלי מא היאה לנא מן אלבעת עליהא ויסרה להם מן\nמשארכתנא פיהא וצרפנאהא פי פכאך בעץ אלאסירים בעד אן אעתמד[נא עלי]\nמקתצא מא תצמנה כתאבהם מן אנפאד מא כאן ענדנא למן ס[בק פכאכה ?]\nולם נהמל מכאתבתהם חרס אללה מדתהם בגואב מא אצדרוה אלינא מ[ן]\nאלמכאתבה בל אגבנא ען דלך ובקינא מרתאדין מן יסיר בדלך פחצל מן\nהגום תלך אלאמראץ וחלול דלך אלובא ואלפנא ואלבלא מא שגל בה כל[נא]\nאמא בוגע לחקה או מן יכצה וסאר מן ההנא מן ותקנא פי תעריפה להם\nבצורה אל[חאל] פימא אנפדוה ווצולה וצרפה פי אלוגהה (!) אלמשאר אליהא ולם\nתזל אלאכבאר מתואצלה בתפאני גמאעה ממן אפתכו מן אלאפרנג ובקו\nבעסקלאן גועא ועריא וצרא ובקא אקואם מאסורין יקתל מנהם אלבעץ\nקדאם אלבעץ אלמתאכר באנואע אלעקובה גרצא פי אלתשפי לתמחיקהם",
+          "he": "הודינו לאל האדיר והנשגב על שעורר אותנו למעשה הזה ואִפשר לכם להשתתף בו איתנו. השתמשנו בכסף לפדיון אחדים מן השבויים, אחרי ש[נהגנו לפי] ההוראה שבמכתבכם להעביר את מה שהיה בידנו למי ש[כבר נפדה?]. לא הזנחנו את המענה למכתבכם, ישמור האל על חייכם. אדרבה, כבר ענינו וחיפשנו אדם שיישא את התשובה. ואז תקפו אותנו המחלות ההן ובאו המגפה, התמותה והאסון, וכול[נו] היינו טרודים בחולי שפקד אותנו עצמנו או אדם קרוב לנו. מכאן יצא אדם שסמכנו עליו שיודיע לכם מה ה[מצב]: שהכסף ששלחתם הגיע ושימש למטרה שציינתם. שוב ושוב הגיעו ידיעות כי מקרב הפדויים מן הפרנקים שנשארו באשקלון אנשים הולכים וכלים מרעב, ממחסור בבגדים וממצוקה. אחרים עודם בשבי; אחדים מהם נהרגים לעיני הנותרים בייסורים למיניהם, כדי לספק את יצר הנקם בהשמדתם.",
+          "en": "We thanked God, mighty and exalted, for moving us to undertake this and for making it possible for you to take part with us. We used the money to free some prisoners, after [following] the instruction in your letter to forward what we had to those [already ransomed?]. We had not neglected to answer your letter, may God preserve your lives. In fact we had written back and were looking for someone to carry the reply. Then those illnesses struck; epidemic, death and calamity came on us. [All of us] were occupied with illness affecting ourselves or someone close to us. Someone left here whom we trusted to tell you the [state of affairs]: that what you sent had arrived and been spent as directed. News kept coming that some of those bought back from the Franks who had stayed in Ascalon were wasting away from hunger, lack of clothing and hardship. Others were still prisoners; some were being killed in front of those left, under various forms of torment, to satisfy a desire for vengeance by destroying them."
+        },
+        {
+          "label": "Sahl and those still held · T-S 20.113, recto 12–25a",
+          "original": "ומא כנא באלדי נסמע ען ישראל מא הדה חאלה ולא נבדל גהדנא ונסתלם\nוסענא פי כלאצהם וופק אללה //תע// לסלאמה אלאחאד אלפליטים אסבאב יסר\nונגח פאול דאך ואופאה בעד רחמי שמים כון אלשיך אלגליל אבו אלפצל סהל\nבן יושע בן שעיא שצ בעסקלאן והו מתצרף מע אלסלטאן אעז אללה נצרה\nוידה באסטה פי אלתגר וכלמתה נאפדה פתלטף ותסדר פי הדה אלנובה בוגוה\nיטול דכרהא ולם ימכנה פכאך קים ותכליה אכרין פודת אלחאל אלי אן אפתך\nכל מן אמכן אן ישתרי מנהם ולם יבק סוי אחאד חצל אלתצבט בהם מנהם\nטפיל יכון מקדר עמרה תמניה סנין יכון עשרה . . . אלמערוף באבי סעד אבן\nאמראה אלתסתרי פדכר אן אלאפרנג יערצו עליה אן יתנצר אכתיארא\nוועדוה באלאחסאן אליה פיקול להם כיף יכון כהן נצראני פיכלוה וקד בדל\nפיה מבלג כביר ואלי אלאן הו מעהם סוי מן אכדוה אלי אנטאכיה והם אחאד\nוגיר מן תשמד לתטאול אלמדה עליה ותעדר פכאכה ואיאסה מן תכליתהם\nולם נערף בחמד אללה תע אן אלארורים אלמדכורין אשכנז קהרו אמראה\nולא אתטוהא גצבא כסואהם",
+          "he": "לא יכולנו לשמוע על יהודים הנתונים בצרה כזאת בלי לעשות כל שביכולתנו ולהשקיע את כל כוחנו בשחרורם. האל, יתעלה, זימן לאותם מעטים שנמלטו דרכים להינצל ולראות הצלחה. בראש ובראשונה, אחרי רחמי שמים, עמדה להם נוכחותו באשקלון של השיח׳ הנכבד אבו אלפַצְ׳ל סהל בן יושע בן שעיא, ישמרהו צורו. הוא פועל בשירות השלטון, יחזק האל את ניצחונו, ויש לו השפעה בעיר הנמל ודבריו נשמעים. את המשבר הזה ניהל בתבונה ובעדינות בדרכים שתקצר היריעה מלפרטן. הוא לא יכול היה לפדות קצתם ולהניח לאחרים; לבסוף פדה כל מי שאפשר היה לקנות מידיהם. בידיהם נשארו רק מעטים שהתעקשו להחזיק בהם. ביניהם ילד שגילו כשמונה שנים, אולי עשר … המכונה אבו סעד, בן אשתו של אלתוסתרי. מסופר שהפרנקים הציעו לו להתנצר מרצונו והבטיחו להיטיב עמו. הוא אומר להם: ״איך יכול כוהן להיות נוצרי?״ והם מניחים לו. כבר הוצע בעדו סכום גדול, ועד היום הוא בידיהם. מלבדו ישנם המעטים שלקחו לאנטיוכיה, ומי שהמיר את דתו מפני שהתארכה שבייתו, ולא היה אפשר לפדותו ולא נותרה בו תקווה שיניחו לו לצאת. תודה לאל, יתעלה, לא נודע לנו שאותם ארורים המכונים אשכנז כפו את עצמם על אישה או אנסו אותה, כפי שעשו אחרים.",
+          "en": "We could not hear that Jews were in such straits without giving all our effort, all the strength we had, to free them. God, exalted be he, provided the few who escaped with means of safety and success. First and greatest, after Heaven’s mercy, was the presence in Ascalon of the honored shaykh Abū l-Faḍl Sahl b. Yūshaʿ b. Shaʿyā, may his Rock preserve him. He serves the ruler, may God strengthen his victory; his influence extends throughout the port and his word counts there. He handled this crisis with tact and foresight in ways it would take too long to recount. He could not redeem some and abandon others; in the end he redeemed everyone it was possible to buy from them. Only a few whom they insisted on holding were left. Among them was a little boy, perhaps eight years old, perhaps ten … known as Abū Saʿd, the son of al-Tustarī’s wife. It was reported that the Franks invited him to become a Christian of his own accord, promising to treat him well. He says to them, “How can a kohen be a Christian?” and they leave him alone. A large sum has already been offered for him, and he is still with them today. There are also the few they took to Antioch, and those who converted because their captivity dragged on, they could not be ransomed and they lost hope of being released. We have not learned, praise be to God exalted, that those accursed men called Ashkenaz forced themselves on a woman or raped her as others did."
+        },
+        {
+          "label": "Who got away · T-S 20.113, recto 25b–32a",
+          "original": "פאמא אלדי סלמת ארואחהם פי הדה אלחאדתה\nפאן מנהם אקואם הרבו תאני ותאלת יום אלוקעה וכרגו מע אלואלי כאן באמאן\nוקום בעד טפר אלאפרנג בהם ובקאהם מעהם מדה הרבו מנהם והם קלאיל\nואלאכתר הם אלדי אשתרו וזיז עלינא מר מנהם בצרוב אלמואחק ואלגזרות\nכלק פמנהם מן חמלה אלצר אלדי כאן לחקה עלי אלצעד אלי הדה אלדיאר\nמן דון מאונה כאנת מעה ולא מא דפע בה צרר אלברד פמאת פי אלטריק וקום\nפי אלבחר איצא //עלי מתל הדה אלצפה// וקום בעד וצולהם אלי ההנא סאלמין אכתלף עליהם אלהוא\nווצלו פי ענפואן דלך אלובא פמאת מנהם גמאעה",
+          "he": "מאלה שנותרו בחיים באסון הזה, היו שברחו ביום השני והשלישי אחרי הקרב ויצאו עם המושל, שקיבל הבטחה לצאת בשלום. אחרים הצליחו להימלט מן הפרנקים אחרי שכבר נפלו בידיהם ושהו אצלם זמן מה. אלה מעטים; את רובם קנו בכסף. קשה לנו לשאת את העובדה שרבים מהם מתו בכל מיני פורענויות וגזרות. היו שהמצוקה שפקדה אותם אילצה אותם לעלות לארץ הזאת בלי צידה ובלי דבר שיגן עליהם מן הקור, ומתו בדרך. אחרים מתו כך גם בים. והיו שהגיעו לכאן בשלום, אך האוויר היה שונה בשבילם. הם באו בשיא המגפה, ומקצתם מתו.",
+          "en": "Of those who survived this disaster, some fled on the second and third days after the battle and left with the governor, who had safe conduct. Others escaped from the Franks after they had been caught and held for some time. These were few: most were bought back. It grieves us that so many of them died amid calamities and persecutions of all kinds. Hardship drove some to make their way to this country with no provisions and nothing to ward off the cold, and they died on the road. Others died at sea in much the same way. Others reached us safely, only to find the air different here. They arrived at the height of the epidemic, and a number of them died."
+        },
+        {
+          "label": "Passover on the road; the books and the debt · T-S 20.113, recto 32b–44a",
+          "original": "וכאן קד תקדם מגי\nקום מנהם אול פאול פלמא וצל אלשיך אלגליל אלמקדם דכרה חמל [גמ]אעה\nמנהם והם מעטם מן כאן בעסקלאן ואסבת בהם ועיד עיד אלפסח פי אל\nטריק בחסבמא ודת אלי דלך [מ]ן אלצרורה פתכלף קרץ הדה אלגמלה אל\nמצרופה ללגמאלין ולמאונתהם וללכפארה וגיר דלך מן נואיבהם בעד מא\nתפצל בה ממא לם ירפעה עלי אלגמאעה פאנצאף דאך אלי מא כאן\nאקתרץ וצרף פי אבתיאע מאיתין ותלתין מצחף ומאיה דפתר וכ\nותמניה ספרי תורות גמיע דלך קודש והו בעסקלאן פתבקא עלי אל\nגמאעה בעד מא וזנוה פי דפעאת ממא אנצרף פי מגרד פכאך אלארואח\nוהו נחו מן כמס מאיה דינאר //ומאונה בעצהא ותמן מא דכרנאה מן אלקודש// מאיתי דינאר וכסור ובעד מא כרג ען אידיהם\nפי ממאסכה ארואח מן וצל מן אול חאל ואלי אלאן באלשראב ואלמדאואה\nואלמאונה ומא אמכן מן כסוה פאדא קרר מבלג דאך פי הדה אלמדה\nכאן גמלה כבירה",
+          "he": "קודם לכן כבר הגיעו מהם אנשים, בזה אחר זה. כשבא השיח׳ הנכבד שהזכרנו, הוא הביא עמו [קבוצה] מהם, את רוב מי שהיו באשקלון. הוא שבת איתם וחגג את חג הפסח בדרך, כפי שחייבו הנסיבות. הוא נטל על עצמו הלוואה כדי לשלם למובילי הגמלים, לספק לנוסעים מזון, לשלם בעד השמירה ולכסות הוצאות נוספות שלהם. זאת לאחר שכבר נתן מכספו ולא חייב בו את הקהילה. החוב הזה הצטרף להלוואה שלקח כדי לקנות מאתיים ושלושים מצחפים [ספרי מקרא כרוכים], מאה דפתרים [מחברות], ״וכ״ [קיצור לא ברור], ושמונה ספרי תורה. כל אלה רכוש ההקדש ונמצאים באשקלון. אחרי תשלומים שכבר שקלה הקהילה בכמה מועדים, על חשבון מה שהוצא לפדיון הנפשות עצמן — כחמש מאות דינרים, ובכלל זה גם כלכלת מקצתם ומחיר רכוש ההקדש שהזכרנו — נותרו עליה מאתיים דינרים ועוד קצת. מלבד זאת הוציאו מכספם כדי להחזיק בחיים את מי שהגיעו מאז ראשית הפרשה ועד עכשיו: משקאות, טיפול רפואי, מזון וכסות ככל שהיה אפשר. אילו חישבו את עלות כל אלה במשך הזמן הזה, היה הסכום גדול.",
+          "en": "Some had already come, one after another. When the honored shaykh just mentioned arrived, he brought a [group] of them, the majority of those who had been in Ascalon. He kept the Sabbath with them and celebrated Passover on the road, as circumstances required. He undertook to borrow what was needed for the camel drivers, the travelers’ upkeep, protection on the road and their other expenses. He had already contributed from his own funds without charging the community. This was added to what he had borrowed and spent to buy 230 codices of Scripture, a hundred notebooks, w-kh [abbreviation unclear], and eight Torah scrolls. All these belong to the pious foundation and are in Ascalon. After the community had weighed out a series of payments toward what was spent on ransoming the people themselves—about five hundred dinars, counting also the upkeep of some and the price of the sacred property already mentioned—two hundred dinars and a little more remained payable. Besides this, money went out of their hands to keep people alive as they arrived, from the beginning until now: drinks, medical care, provisions and such clothing as could be found. If the cost over this whole time were reckoned, it would be a large sum."
+        },
+        {
+          "label": "Three for a hundred · T-S 20.113, recto 44b and right margin 1–12",
+          "original": "ולו כאנת אלחאל גרת עלי אלמשהור מן אן סבי אליהוד\nמן ביעהם ג במאיה לכאנת הדה אלגמלה\nאנצרפת פי כלאץ אחאד ואנמא אלטאף אלבארי גל אסמה\nורחמיו שהיא (!) מתחדשות (!) שמלת האולי אלמסאכין\nאלעשוקים אלשבויים אלעניים אלמרודים אל\nמחקוקין באלתצור ואלשכיה ואלאסתגאתה\nבקול תתננו כצאן מאכל ובגוים זריתם\nתמכור עמך בלא הון ולא רבית במחיר[י]הם\nוחקיק אן נקול לולי יי צבאות הותיר לנו\nשריד כמעט כסדום היינו לעמורה דמינו\nונקול אן כלמא נזן פי הדה אלנובה מן אול\nחאל ואלי אלאן באלנסבה אלי כברהא\nועטם אלנאזלה בהא יסיר חקיר",
+          "he": "אילו נהגו לפי המחיר המקובל במכירת שבויים יהודים, שלושה במאה [דינרים], כל הסכום הזה היה מספיק לשחרר רק יחידים. אבל חסדי הבורא, יתגדל שמו, ורחמיו המתחדשים חלו על האומללים האלה, על העשוקים, השבויים, העניים והמרודים. הזכות להם לזעוק, להתלונן ולבקש עזרה במילים: ״נתת אותנו כצאן למאכל ופיזרת אותנו בין העמים; אתה מוכר את עמך בלא הון ואינך מרוויח מן המחיר״. ובצדק נאמר: ״אילו לא הותיר לנו ה׳ צבאות שריד קטן, היינו כסדום ודמינו לעמורה״. אנו אומרים שכל מה ששקלנו ושילמנו במשבר הזה מתחילתו ועד עתה הוא דבר קטן וחסר ערך ביחס לממדיו ולכובד האסון.",
+          "en": "Had Jewish captives been sold at the usual rate, three for a hundred [dinars], this whole sum would have freed only a handful. But the Creator’s kindness, exalted be his name, and his ever-renewed mercy reached these poor people, the oppressed, the captive, the destitute, the homeless. They have every right to groan, complain and call for help in the words: “You give us up like sheep for food and scatter us among the nations. You sell your people for no wealth and make nothing on their price” [Psalm 44:12–13, Hebrew numbering]. We too can rightly say: “Had the Lord of Hosts not left us a small remnant, we would have been like Sodom, we would have resembled Gomorrah” [Isaiah 1:9]. We say that everything we have weighed out in this crisis from the beginning until now is a paltry thing compared with its scale and the weight of the disaster."
+        },
+        {
+          "label": "A damaged margin · T-S 20.113, recto margin 13–14; join 1–2; T-S 10J5.6 margin 1–5",
+          "original": "ואנמא יקום אלעדר מן אלבעץ בפקר הדה\nאלטאיפה מן ארבאב אלאחואל ודוי אלאמואל\nומן [. . .] פי הדה אלשתוה מן צלאח\nגמאעתהא מא מס[. . .] מנהא ופת פי עצדהא\nוביין פי אמלאכהא וקטע בצעיפה[א]\nעדדהא ואכתלת מעה גמועהא\nתם מא נאב אלסאלם מנהא מן אלאוגע\n[וא]לאמראץ אלדי אסתנפר אלמעטם מנהא\n] אסתדאן מא צרפה",
+          "he": "אם יש למקצתנו תירוץ, הרי הוא בעוניה של העדה הזאת בבעלי אמצעים ובבעלי הון. ומן […] בחורף הזה משלומה של קהילתה, מה שפגע […] ממנה והחליש אותה, וניכר ברכושה; מספר חלשיה […] והתערערו שורותיה. נוסף על כך פקדו כאבים ו[חוליים] גם את מי שנותרו בריאים בה, והבריחו את רובם […]. […] לווה את מה שהוציא.",
+          "en": "If some have an excuse, it is that this community is poor in people of means and of people with property. And from […] this winter, of the well-being of its community, what touched […] of it and sapped its strength, and told on its property; the number of its weak […] and its ranks fell into disarray. Then pains and [illnesses] befell even those of it who had been well, driving most of them away […]. […] borrowed what he spent."
+        },
+        {
+          "label": "An appeal to shared grief · T-S 20.113, verso 1–8a",
+          "original": "ולם יכן לנא מנתדח ען מטאלעתהם במא ערפנאה ואנתהא אליה סעינא מן דלך\nלאנא עארפין אן ענדהם מתל מא ענדנא מן אלאסא ואלגם עלי אלמפקודין\nואלאהתמאם בחראסה אלמוגודין לא סימא מע מא טהר מן קוי נכותהם\nואשתהר מן עאלי המתהם ואריחיתהם וכאן להם מן אלמבאדרה ואלמתאברה\nלאנתהאז מתל הדה אלפרצה מא חצל להם עלי גירהם מן אלקהלות אלסבק אלכביר\nואלשרף אלכטיר וגרת חאלהם פי דאך מגרי מן וצף סבטה באלתהגם ללמכארם\nואלתסרע אלי פעל אלמחאמד דאך קו ויתא ראשי עם צדקת יי עשה ומשפטיו\nעם ישראל:",
+          "he": "לא יכולנו להימנע מלדווח לכם על מה שנודע לנו ועל מה שהשגנו במאמצינו. אנו יודעים כי גם אתם כמונו מצטערים ומתאבלים על מי שאבדו ומשתדלים לשמור על הנשארים. בייחוד ניכר בכם גודל האחריות כלפי אחיכם, ונודעו ברבים שאיפותיכם הנעלות ורוחב לבכם. בכך שמיהרתם והתמדתם לנצל הזדמנות כזאת הקדמתם בהרבה את הקהילות האחרות וזכיתם לכבוד גדול. נהגתם כמי שנאמר על שבטו שהוא ממהר למעשי נדיבות וחסד: ״הוא בא בראשי העם, עשה את צדקת ה׳ ואת משפטיו עם ישראל״.",
+          "en": "We could not help reporting what we learned and how far our efforts had got. We know that you share our grief and sorrow for those who are lost and our concern to safeguard those who remain. We have seen how strongly you stand by your fellows; word of your high purpose and readiness to give has spread. By being so quick and persistent in seizing such an occasion, you got well ahead of the other congregations and won great honor. You have done as one did whose tribe was praised for hastening to deeds of generosity and merit. Of him it is said: “He came at the head of the people; he carried out the Lord’s justice and his judgments with Israel” [Deuteronomy 33:21]."
+        },
+        {
+          "label": "More than twenty people still waiting · T-S 20.113, verso 8b–10",
+          "original": "וקד תקדם אן אלמתבקא עלינא אזיד מן מאיתי דינאר סוי\nמא יחתאג אליה פי מאוונה אלבאקיין [[בהא]] //בעסקלאן// מן אלסבי ועדתהם ניף ועשרין\nשכצא ולמא ינצרף פי חמלהם ובקייה נואיבהם אלי אן יצירו אלי ההנא",
+          "he": "כבר אמרנו שנותר לנו חוב של יותר ממאתיים דינרים. זאת מלבד הסכום הדרוש לכלכלת מי שנשארו מן השבויים באשקלון — יותר מעשרים נפש — ולמימון נסיעתם ושאר צורכיהם עד שיגיעו לכאן.",
+          "en": "As we said, we still owe more than two hundred dinars. That is apart from what it will take to support those of the captives still in Ascalon—more than twenty people—and to pay for their transport and other expenses until they reach us here."
+        },
+        {
+          "label": "Mubārak’s oath · T-S 20.113, verso 11–20",
+          "original": "ומן גמלה האולי אלמקימין בעסקלאן אלשיך אלפאצל אבי אלכיר מבארך ולד\nאלמעלם הבה בן ניסן אדאם אללה חראסתה והו מן אלפצל ואלעלם ואלדין ואל\nכלל אלגלילה עלי מא //הו// משהור ועליה ימין מתקדמה אנה לא יאכד שי מן [אלצ]ב[ו]ר\nפי גמלה קום ולא קבל אלא מא כאן באסמה מעיינא ויראד להם [. . . . . .]\nאלמגי ההנא בעד מה יתפצלו אלמואלי אלשיוך אלסאדה אדאם אללה נעמאהם\nעלינא בה פי מא יופא מנה דין פכאך אכותנא ואכותהם וישמרו מענא\nפי דלך ען סאק ויסתאנפו מן הדא אלזכות במתל מא אנפוה וישתם [. . .]\nאלמכרמה במתל מא אבתדו בה ויסעפונא פיהא במא יקלנא ויעינונא\nבכרמהם עלי מא ינהצנא פמא לנא פי הדא אלאקלים מן נכאתבה במתל\nמא כאתבנאהם בה ונחן אולי באלאנבסאט אליהם ואלאדלאל פי אלתתק[ל] עליהם",
+          "he": "בין אלה השוהים באשקלון נמצא השיח׳ הנכבד אבו אלח׳יר מובארכ, בנו של המורה הִבּה בן ניסן, יתמיד האל לשמור עליו. מעלתו, ידיעותיו, אדיקותו ומידותיו הנעלות ידועות ברבים. הוא נשבע מזמן שלא ייקח דבר מכספי [הציבור] כחלק מקבוצה, ולא יקבל אלא מה שייועד לו בשמו. הכוונה היא שיוכלו […] לבוא לכאן, לאחר שאתם, רבותינו הנכבדים, יוסיף האל להיטיב עמכם, תואילו לתת לנו ממה שיכסה את החוב מפדיון אחינו ואחיכם. הירתמו איתנו לכך במרץ; זכו שוב במצווה כפי שעשיתם קודם לכן, והשלימו […] את מעשה החסד כפי שהתחלתם בו. תנו לנו עזרה שתעמיד אותנו ותמכו בנו בנדיבותכם כדי שנוכל לקום. אין לנו בחבל הארץ הזה איש שנוכל לכתוב אליו כפי שכתבנו אליכם; מרוב קרבתנו אליכם אנו מעזים לפנות אליכם בגלוי אף שאנו מכבידים עליכם.",
+          "en": "Among those staying in Ascalon is the worthy elder Abū l-Khayr Mubārak, son of the teacher Hiba b. Nīsān, may God continue to guard him. His merit, learning, piety and fine qualities are well known. He is bound by an earlier oath not to take anything from [public funds] as one of a group; he will accept only what is expressly given in his name. What is wanted for them is […] to come here, once you, our lords and elders, may God continue his favor to you, are kind enough to give us what will pay the debt incurred in freeing our brothers and yours. Put your shoulders to the work with us. Earn this merit afresh as you have before, and bring […] this generous deed to completion as you began it. Give us help that will lift us up and, in your generosity, help us get back on our feet. We have nobody in this region to whom we could write as we have written to you. It is to you we can speak freely and presume even to be a burden."
+        },
+        {
+          "label": "Read it to the congregation · T-S 20.113, verso 21–30a",
+          "original": "ומא אולאהם בקראה גמל כתאבנא הדא עלי גמאעתהם בעד אלאכראג\nבחצור אלגמהור פאן אלמנפעה תכון תאמה עאמה ללדאפע ללמדפוע לה\nפקל אן יכלו מן אן יכון פיהם דו נדר או עליה שי לקודש גיר מעיין פידעוה\nאלדאעי אלי תעיין מא ען לה תעיינה או מן יתברע בנדבה מבתדאה או מן\nיכץ גהה ען גהה וקביל ען קביל ויבלגו אלי חית ינתהי סעיהם ויגרו מענא\nעלי עאדה כרמהם וגמיל סירתהם ויסתברכו מן אל[די יעטי] אלצעיף קוה\nויפיזו מן הדה אלמכרמה במא יחוזו בה נעים אלדארין פקל אן יתפק מתל\nהדא אלמוסם אלמפידה תגארתה אלמרבחה בצאעתה ומא נבעתהם עלי\nשי מן דלך לנדכרהם בפעלה אלא [. . . . . . . . . . .]הם אל\nגלילה אכבר מנבה ומחרך",
+          "he": "ראוי שתקראו את עיקרי מכתבנו לפני קהילתכם, לאחר שיזמנו את הציבור להתכנס. כך התועלת תהיה שלמה ותקיף הן את הנותן והן את המקבל. לא ייתכן כמעט שאין ביניהם מי שנדר נדר, או שחייב דבר־מה להקדש בלי שייעד אותו למטרה מסוימת, והפנייה תעורר אותו להחליט לְמה לייעד את כספו. ואולי מישהו יתנדב לתת תרומה חדשה, או יעדיף מטרה אחת על אחרת או קבוצה אחת על אחרת. עשו ככל שתשיג ידכם ונהגו איתנו בנדיבות ובטוב הלב שאתם רגילים בהם. קבלו ברכה ממי ש[נותן] כוח לחלש, ובזכות המעשה הזה זכו בטוב שבשני העולמות. רק לעיתים רחוקות מזדמן יריד כזה, שסחרו מועיל וסחורתו נושאת רווח. איננו מעוררים אתכם לכך כדי להזכיר לכם שעליכם לעשות זאת; […] הנכבד שלכם הוא המעורר והמניע הגדול ביותר.",
+          "en": "You would do well to read the substance of our letter to your congregation once the public has been summoned to attend. Then the benefit will be complete and extend to giver and recipient alike. There is hardly likely to be nobody there who has made a vow, or owes something to the sacred fund without having earmarked it; the appeal may move such a person to designate what seems right. Someone else may volunteer a new gift, or wish to favor one cause over another, or one group over another. Go as far as your efforts can take you; treat us with your customary generosity and kindness. Receive the blessing of the One [who gives] strength to the weak; through this generous deed gain the happiness of both worlds. Seldom does a market season like this come round, when the trading does such good and the wares yield such profit. We are not urging any of this to remind you to do it; your own distinguished […] is the strongest prompt and motive."
+        },
+        {
+          "label": "How to send what is collected · T-S 20.113, verso 30b–35a",
+          "original": "וקד אנפדנא רסול מן גהתנא אליהם ופי מא\nיוקפהם עליה מן תפציל הדה אלנובה מא יגנינא מן אלתוסעה ואלבסט ונחן\nנרגב אליהם חרס אללה מדתהם פי אלאשתמאל עליה אלי חין עודה ומא עסאה\nייסרה אללה //תע// מן גהתהם אלמחרוסה פאן תמכנו אן יכתבו בה ספתגה\nפהו אעפי ללמדכור כונה רסולא ואסרע לעודה ואן לם יתוגה דלך פיסים\nמא יתחצל אליה ויכון כתאבהם עלי ידה בדכר מבלגה",
+          "he": "שלחנו אליכם שליח מטעמנו. הפרטים שימסור לכם על המשבר הזה חוסכים מאיתנו את הצורך להאריך כאן. אנו מבקשים מכם, ישמור האל על חייכם, לדאוג לו עד שובו. אשר לסכום שהאל יתעלה יאפשר לאסוף אצלכם, המוגנים בחסדו: אם תוכלו לכתוב עליו שטר חליפין, יקל הדבר על האיש, שהוא רק שליח, ויזרז את שובו. אם לא יתאפשר הדבר, [ציינו?] מה נאסף ושלחו בידיו מכתב המפרט את הסכום.",
+          "en": "We have sent you a messenger on our behalf. What he can tell you of this crisis in detail saves us having to write at length. We ask you, may God preserve your lives, to take him into your care until he sets out again. As for whatever God, exalted be he, enables you to raise in your community, which he guards: if you can draw a bill of exchange for it, that will be easier on the man, who is only a messenger, and speed his return. If that cannot be arranged, [specify?] what has been collected and send a letter with him giving the amount."
+        },
+        {
+          "label": "A blessing made of promises to captives · T-S 20.113, verso 35b–44",
+          "original": "ואלהי ישראל ברחמיו\nהגדולים ישמרם כלם ויאר פניו אליהם ויחון ויחוס עליהם וישלח ברכה\nבמעשי ידיהם הם ובניהם ובנותיהם וקרוביהם ורעיהם ובתיהם וכל\nהנלוים עליהם ויקיים בהם בימיהם ובזמניהם ולקחום עמים והביאום\nאל מקומם והתנחלום בית ישראל על אדמת יי לעבדים ולשפחות והיו\nשובים לשוביהם ורדו בנוגשיהם כה אמר יי חנם נמכרתם ולא בכסף\nתגאלו כה אמר יי צבאות עשוקים בני ישראל ובני יהודה יחדו וכל שביהם\nהחזיקו בם מאנו שלחם גאלם חזק יי צבאות שמו ריב יריב [את ריבם]\nונודע בגוים זרעם וצאצאיהם בתוך העמים כל ראיהם יכירום כי [הם]\nזרע ברך יי ושלומם ישגה לעד אמן נצח",
+          "he": "אלוהי ישראל ברחמיו הגדולים ישמור עליכם כולכם, יאיר לכם פנים, יחון וירחם עליכם וישלח ברכה במעשה ידיכם, לכם, לבניכם ולבנותיכם, לקרוביכם, לחבריכם, לבני בתיכם ולכל הנלווים אליכם. בימיכם יקיים בכם את הדברים האלה: ״עמים ייקחו אותם ויביאו אותם אל מקומם. בית ישראל ינחל אותם באדמת ה׳ לעבדים ולשפחות. הם ישבו את שוביהם וימשלו במי שנגשו בהם״. ״כך אמר ה׳: בלי תמורה נמכרתם ולא בכסף תיפדו״. ״כך אמר ה׳ צבאות: בני ישראל ובני יהודה עשוקים יחד. כל שוביהם מחזיקים בהם ומסרבים לשלחם. גואלם חזק, ה׳ צבאות שמו, והוא יריב [את ריבם]״. ״זרעם יהיה מוכר בין הגויים וצאצאיהם בין העמים; כל רואיהם יכירו כי [הם] זרע שבירך ה׳״. יגדל שלומכם לעד. אמן, לנצח.",
+          "en": "May the God of Israel in his great mercy keep you all, turn his face toward you, show you favor and compassion, and bless the work of your hands: yours and your sons’ and daughters’, your relatives’, friends’ and households’, and that of all who join you. May he fulfill for you in your own days these words: “Peoples will take them and bring them home. The house of Israel will possess them on the Lord’s soil as male and female slaves; they will capture their captors and rule over their oppressors” [Isaiah 14:2]. “Thus says the Lord: You were sold for nothing and it is not with silver that you will be redeemed” [Isaiah 52:3]. “Thus says the Lord of Hosts: Israel and Judah alike are oppressed. All who took them captive hold on to them and refuse to let them go. Their redeemer is strong; the Lord of Hosts is his name. He will indeed plead [their cause]” [Jeremiah 50:33–34]. “Their offspring will be known among the nations, their descendants among the peoples; all who see them will recognize that [they] are the offspring the Lord has blessed” [Isaiah 61:9]. May your peace increase for ever. Amen, always."
+        },
+        {
+          "label": "Postscript: look after the bearer · T-S 10J5.6, letter verso 1–10",
+          "original": "מוצל הדא אלכתאב מ ור הז צדקה בן הזקן החכם החסיד סעדיה אלמערוף\nבאלשיך אבו עמר אלטחאן רח אל והו מן ארבאב אלסתר ואלציאנה ואלכיר ואלדיאנה\nולה פי גמאעתנא סעי גמיל וכביר מרוה וליס לה חאל והו קליל דאת אליד לאן\nנפסה תטאלבה במא חאלה תקצר ענה והו פי אלאכתר ואקף קד[אם] ג[מאע]תנא\nפי מהמאתהם ופי אלתטואף ללמחקוקין ופי וגוה מתובאת וקד סהל עלי נפסה\nתרך שגלה ואלתוגה פי הדא אלמקצד ונחן נגדד אלסואל פי אלאשתמאל עליה\nואלמבאדרה באנגאזה ומסאעדתה ומעאצדתה במא אמכן פעלה פאלגמיל\nמעה מנשור משהור ואלקליל מן אלכראמה יעתרף בהא פצלא ען אלכתיר\nוראיהם אדאם אללה נעמאהם פי אלוקוף עלי מא כתבנא בה פי מענאה ואל\nתעגיל באנגאז מא תוגה לאגלה אלמדכור חרסה אללה",
+          "he": "מוסר המכתב הזה הוא מורנו ורבנו הזקן צדקה, בן הזקן החכם והחסיד סעדיה, המכונה השיח׳ אבו עמר הטוחן, ירחם עליו האל. צדקה איש צנוע וישר, טוב לב וירא שמים. הוא פועל למען קהילתנו במסירות ובאצילות נפש רבה. אין לו רכוש רב וידו אינה משגת, שכן לבו דורש ממנו יותר מכפי שאמצעיו מאפשרים לו. הוא נוהג להתייצב לפני קהילתנו בעניינים הדחופים לה, לעבור בין הבתים למען הנזקקים ולעסוק במעשים המזכים בשכר. הוא הסכים ברצון להניח את מלאכתו ולצאת בשליחות הזאת. אנו שבים ומבקשים שתאמצו אותו אליכם, תמהרו לטפל בעניינו ותעזרו לו ותתמכו בו ככל האפשר. הטובה שתיעשה עמו תיוודע ברבים; הוא יכיר טובה אפילו על מעט כבוד, קל וחומר על הרבה. אנו בוטחים בשיקול דעתכם, יתמיד האל בטובו אליכם, שתשימו לב למה שכתבנו עליו ותמהרו להשלים את המשימה שלשמה יצא, ישמרהו האל.",
+          "en": "The bearer of this letter is our master and teacher, the elder Ṣedaqa, son of the learned and pious elder Saʿadya called the shaykh Abū ʿUmar the miller, God have mercy on him. Ṣedaqa is a man of modesty, integrity, goodness and devotion. His service to our community is fine and his generosity of spirit great. He has no fortune and scant means: his heart asks more of him than his resources allow. He constantly stands before our community on its pressing business, making the rounds on behalf of the needy and doing other deeds that merit reward. He readily set aside his work to go on this mission. We ask again that you look after him, attend to his errand promptly and give him whatever help and support you can. A kindness to him will become widely known; he acknowledges even a little honor, let alone a great deal. We leave it to your judgment, may God continue his blessings to you, to heed what we have written about him and to see promptly to the business for which he set out, may God guard him."
+        },
+        {
+          "label": "Samuel and Musallam · T-S 10J5.6, letter verso, lower right",
+          "original": "שמואל בן חלפון הרופא\nיכץ חצרתהם באתם אלסלאם\nמסלם בן ברכאת אסחק בן עזרה (?) יכץ חצרת (مسلم بن بركات بن اسحق يخص حضرتهم)\nאלגלילה באגל אלסלאם (الجليلة باجل السلام)",
+          "he": "שמואל בן חלפון הרופא שולח לכבודכם ברכת שלום שלמה. מֻסַלַּם בן ברכאת [בן] אסחק בן עזרה (?) שולח להדרת כבודכם ברכת שלום נעלה. [בערבית שבסוגריים אצל המהדיר: מֻסַלַּם בן ברכאת בן אסחק שולח להדרת כבודכם ברכת שלום נעלה.]",
+          "en": "Samuel b. Ḥalfon the physician sends you his fullest greeting. Musallam b. Barakāt [b.] Isḥāq b. Ezra (?) offers your honored selves his most respectful greeting. [The Arabic in the editor’s parentheses reads: Musallam b. Barakāt b. Isḥāq offers your honored selves his most respectful greeting.]"
+        },
+        {
+          "label": "Shela’s greeting · T-S 10J5.6, letter verso, lower left",
+          "original": "ישאו כלל הקהל הקדוש הנסגל ישמ[רם]\nצורם ויעזרם גואלם בתהלה חכמיהם\nוחסידיהם שלום רב ממני שלה\nהכהן ביר צדוק ביר מצליח בר זיט[א]\nתנצבה וידעו כי נפשי למאוד נכספת\nאלהם (!) ואלהינו בחסדו יקבצנו במהרה\n[. . . . . . . . . . . .] ויעמוד",
+          "he": "כל הקהל הקדוש והנבחר, ישמ[ור עליו] צורו ויעזור לו גואלו, ובראש ובראשונה חכמיו וחסידיו, יקבלו שלום רב ממני, שלה הכוהן בן רבי צדוק בן רבי מצליח בן זיט[א], תהא נשמתו צרורה בצרור החיים. דעו שנפשי מתגעגעת אליכם מאוד. אלוהינו בחסדו יקבץ אותנו במהרה […], ויעמוד …",
+          "en": "May the whole holy and chosen congregation—may their Rock [guard them] and their Redeemer help them—and first of all their sages and their pious, receive abundant greetings from me, Shela ha-Kohen, son of R. Ṣadoq, son of R. Maṣliaḥ, son of Ziṭ[ā], may his soul be bound in the bond of life. Know that I long for you deeply. May our God in his kindness gather us together soon […] and may [he/it] stand …"
+        },
+        {
+          "label": "Ḥanina’s greeting · right margin, both script readings in Gil",
+          "original": "חנינא בן מנצור בן עזרה יכץ חצרת אלמואלי אלשיוך אלסאדה אדאם אללה עלאהם\nבאגל אלסלם ואפצל תחיה ואלסלאם ויצף שוקה אליהם ויסלהם פי מא יתצמנה הדא אלכתאב ואלסלם\n\n\nحنينا بن منصور بن عزرة يخدم حضرة الموالي الشيوخ السادة ادام الله علاهم\nباجل السلم وافضل تحية واكرام ويصف شوقه اليهم ويسلهم في ما يتضمنه هذا الكتاب والسلم",
+          "he": "בנוסח באותיות עבריות: חנינא בן מנצור בן עזרה שולח לרבותיו, הזקנים הנכבדים, יתמיד האל לרומם אותם, את ברכת השלום הנעלה ביותר ואת מיטב הברכות והשלום. הוא מוסר עד כמה הוא מתגעגע אליהם ומבקש מהם לתת דעתם על הכתוב במכתב הזה. ושלום. בנוסח באותיות ערביות: חנינא בן מנצור בן עזרה מכבד את רבותיו הזקנים הנכבדים, יתמיד האל לרומם אותם, בברכת השלום הנעלה ביותר ובמיטב הברכות והכבוד. הוא מוסר עד כמה הוא מתגעגע אליהם ומבקש מהם לתת דעתם על הכתוב במכתב הזה. ושלום.",
+          "en": "Hebrew-script reading: Ḥanina b. Manṣūr b. Ezra offers his lords, the honored elders, may God maintain their high standing, his most respectful greetings and finest salutations and peace. He expresses his longing for them and asks them to attend to what this letter contains. Peace. Arabic-script reading: Ḥanina b. Manṣūr b. Ezra pays homage to his lords, the honored elders, may God maintain their high standing, with his most respectful greetings and finest salutations and honors. He expresses his longing for them and asks them to attend to what this letter contains. Peace."
+        },
+        {
+          "label": "The scribe adds his own greeting · T-S 20.113, verso, right margin",
+          "original": "כאתבה הכאוב הדאוב היגון ישעיהו הכהן בן מצליח המל[מד]\nיכץ גמיע אלסאדה באפצל אלסלאם ויסלהם בסט עדרה\nפלא כפא במא נאלה ונאבה מן בעד מפארקתהם\nואלי גאיתה הדה וש יג א",
+          "he": "כותב המכתב, הכואב, הדואב והשרוי ביגון, ישעיהו הכוהן בן מצליח המל[מד], שולח לכל הנכבדים את מיטב ברכות השלום ומבקש שידונו אותו לכף זכות. הרי ידוע להם מה עבר עליו ומה פקד אותו מאז נפרד מהם ועד עתה. [ברכת סיום מקוצרת.]",
+          "en": "Its writer, the aching, sorrowing, grief-stricken Isaiah ha-Kohen, son of Maṣliaḥ the tea[cher], sends his best greetings to all the gentlemen and asks them to allow him every excuse. You know well what has happened to him and what he has endured since he took his leave of you down to this moment. [Abbreviated closing blessing.]"
+        },
+        {
+          "label": "Across the join · T-S 20.113 + T-S 10J5.6, verso, greeting",
+          "original": "דוד ביר שלמה ביר | דוד ביר יצחק ביר עלי ה\nיכץ חצרתהם אלגלי|לה באגל אלסלאם ואתמה\nויסלהם פי מראע|ה אלרסול ונגאזה לא עדמו\nאלפצל אב[דא",
+          "he": "דוד בן רבי שלמה בן רבי | דוד בן רבי יצחק בן רבי עלי ה… שולח להדרת כבודכם ברכת שלום נעלה ושלמה מאין כמותה, ומבקש שתדאגו לשליח ותטפלו בעניינו במהרה. הלוואי שלא תחסר לכם הטובה לעו[לם].",
+          "en": "David son of R. Solomon son of R. | David son of R. Isaac son of R. ʿEli, h… sends your honored selves his highest and fullest greeting, and asks you to look after the messenger and expedite his business. May you nev[er] lack favor."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Full digital edition and catalogue · PGP 1560",
+          "url": "https://geniza.princeton.edu/en/documents/1560/",
+          "note": "Joined manuscript, full original-language text, date, parties and two published English readings of varying coverage."
+        },
+        {
+          "label": "Full plain-text edition · Gil no. 577",
+          "url": "https://raw.githubusercontent.com/princetongenizalab/pgp-text/main/01000/1560/PGPID1560_s16_gil_transcription.txt",
+          "note": "PGP’s machine-readable text. Its section order is not the letter’s reading order."
+        },
+        {
+          "label": "Licensed edition data · PGP Datasets v1.3",
+          "url": "https://zenodo.org/records/24723829",
+          "note": "In data/footnotes.csv, filter document_id=1560, source=Gil, doc_relation=Digital Edition: the content field contains the transcription. Dataset published under CC BY-NC 4.0."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms of text reuse",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "note": "Attribution and noncommercial reuse; the Cambridge photographs are not part of this grant."
+        },
+        {
+          "label": "Amir Ashur and Benjamin M. Outhwaite · Posen Library",
+          "url": "https://www.posenlibrary.com/entry/letter-capture-jerusalem",
+          "note": "“Letter on the Capture of Jerusalem,” vol. 3 (2026). Introduction places the elders in Alexandria and the recipients in Fustat; English translation of a section of the recto."
+        },
+        {
+          "label": "S. D. Goitein · earlier study and translation",
+          "url": "https://doi.org/10.18647/97/JJS-1952",
+          "note": "“Contemporary Letters on the Capture of Jerusalem by the Crusaders,” Journal of Jewish Studies 3 (1952), 162–77. Readings differ from Gil and from Ashur and Outhwaite, especially at T-S 20.113 recto 17–21."
+        },
+        {
+          "label": "Gesta Francorum · independent Latin witness",
+          "url": "https://sourcebooks.web.fordham.edu/source/cde-jlem.asp#gesta2",
+          "note": "Book X, ch. 39; Krey, pp. 256–57. Context for the capture and taking of prisoners, not for individual rescues."
+        },
+        {
+          "label": "Register of the two fragments · Cambridge",
+          "url": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00020-00113",
+          "note": "Catalogue describes the Ascalon leaders as already in Egypt; names Isaiah ha-Kohen as scribe. Institutional attribution statement distinguishes images from CC0 metadata."
+        }
+      ]
+    }
+  ]
+}

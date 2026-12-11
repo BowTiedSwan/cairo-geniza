@@ -1,0 +1,155 @@
+{
+  "id": "02",
+  "title": "David writes to his brother",
+  "kicker": "Family correspondence · The Maimonides household",
+  "description": "At the Red Sea port of ʿAydhāb, David walks through the market so preoccupied with the people at home that he forgets what he went out for. His letter lets us hear him telling his brother Moses which news to pass on, and whom to reassure.",
+  "records": [
+    {
+      "id": "david-to-moses",
+      "title": "“Steady the little one’s heart”: David to Moses",
+      "shelfmark": "CUL Or.1081 J1",
+      "pgpid": 9675,
+      "date": {
+        "label": "22 Iyyar, about 1170 CE",
+        "start": 1169,
+        "end": 1171,
+        "basis": "David supplies the Hebrew day and month, but no year. He expects to sail in mid-Ramadan. PGP places the letter around 1170; comparison of the two calendars has suggested 1169–1171."
+      },
+      "language": "Judaeo-Arabic in Hebrew script, with Hebrew quotations",
+      "genre": "Private family letter",
+      "summary": "Writing from ʿAydhāb, David imagines Moses hearing that a caravan was robbed and thinking he was with it. He names the men who will travel with him by sea, asks his brother to calm two sisters at home, and explains why he took the risk: he wants the family to be provided for. David later drowned at sea. Whether this was the voyage on which he died is disputed; the letter itself ends with his departure still ahead.",
+      "topics": ["Brothers", "Care across distance", "Family news", "Travel", "Hebrew quotations"],
+      "people": [
+        {"name": "David Maimonides", "role": "Sender; signs himself “David, your brother.”"},
+        {"name": "Moses Maimonides", "role": "Recipient in Fustat; David asks him to reassure the household."},
+        {"name": "Maimon", "role": "Father named in the damaged opening address; corroborated by a separate genealogy."},
+        {"name": "Abū ʿAlī", "role": "Named at the close; another Geniza greetings list calls him Moses’s brother-in-law."},
+        {"name": "Abū Manṣūr", "role": "Elder named across the last line and the margin; PGP identifies him as another brother-in-law of Moses."},
+        {"name": "ʿAṭā Allāh ibn al-Rashīdī", "role": "Man whose reported robbery, David fears, may alarm Moses."},
+        {"name": "Manṣūr", "role": "David’s chosen traveling companion; not identified here with the elder Abū Manṣūr."},
+        {"name": "The little one", "role": "One of two sisters whom David asks Moses to comfort; not named."},
+        {"name": "Her sister", "role": "The other person included in David’s plea for reassurance; not named."}
+      ],
+      "places": [
+        {"name": "ʿAydhāb", "lat": 22.33056, "lon": 36.49028, "role": "Port from which David writes."},
+        {"name": "Fustat", "lat": 30.00472, "lon": 31.2375, "role": "Destination according to PGP; Miṣr in the account of the outward journey."},
+        {"name": "Qūṣ", "lat": 25.92972, "lon": 32.77, "role": "David reports reaching this Upper Egyptian town."},
+        {"name": "Luxor", "lat": 25.68667, "lon": 32.63778, "role": "Named in the damaged account; the sequence of movements is unclear."},
+        {"name": "Dahlak", "lat": 15.83, "lon": 40.2, "role": "Where Abū l-ʿAlā stayed after his vessel split open nearby; not a stop David claims for himself."}
+      ],
+      "relationships": [
+        {"from": "David Maimonides", "to": "Moses Maimonides", "type": "brother of", "basis": "Letter itself", "evidence": "Recto 1–2: the address says “to my brother,” and the writer introduces himself as “David, your brother.”"},
+        {"from": "Maimon", "to": "Moses Maimonides", "type": "father of", "basis": "Separate genealogy", "sources": [{"label":"Or.1080 J149 · genealogy","url":"https://geniza.princeton.edu/en/documents/8904/"}], "evidence": "Recto 1 gives Moses’s damaged patronymic. The genealogy CUL Or.1080 J149 also lists Maymūn, Moshe and David."},
+        {"from": "Maimon", "to": "David Maimonides", "type": "father of", "basis": "Genealogy and authority", "sources": [{"label":"Or.1080 J149 · genealogy","url":"https://geniza.princeton.edu/en/documents/8904/"},{"label":"David’s PGP authority","url":"https://geniza.princeton.edu/en/people/david-maimonides/"}], "evidence": "PGP’s authority record gives David’s other name as David b. Maymūn; see also the family genealogy CUL Or.1080 J149."},
+        {"from": "Abū ʿAlī", "to": "Moses Maimonides", "type": "brother-in-law of", "basis": "Separate greetings list", "sources": [{"label":"T-S NS J352 · greetings list","url":"https://geniza.princeton.edu/en/documents/26435/"}], "evidence": "David mentions Abū ʿAlī in verso 24. A separate list, T-S NS J352, explicitly greets Moses and his brother-in-law Abū ʿAlī."},
+        {"from": "Abū Manṣūr", "to": "Moses Maimonides", "type": "brother-in-law of", "basis": "Authority identification", "sources": [{"label":"PGP’s person relationship entry","url":"https://geniza.princeton.edu/en/people/abu-mansur-brother-in-law-of-maimonides/people/"}], "evidence": "PGP’s person authority identifies this relationship. The letter itself gives the elder’s name at verso 24–margin 1, but does not state the kinship."},
+        {"from": "The little one", "to": "Her sister", "type": "sister of", "basis": "Letter itself", "evidence": "Verso 15–16 calls them “the little one and her sister.” David does not specify their names or whose daughters they are."}
+      ],
+      "events": [
+        {"name": "News at the gate", "detail": "As David’s party handles its baggage at ʿAydhāb, people from the caravans arrive wounded and robbed. David imagines how the news will sound to Moses, back in Fustat.", "sources": [{"label": "David’s account", "url": "https://geniza.princeton.edu/en/documents/9675/", "note": "Recto 15–20 and right margin 1–8."}]},
+        {"name": "A message for two sisters", "detail": "David asks Moses to steady the little one and her sister. To explain why frightening them will do no good, he quotes a rule about praying over what has already happened.", "sources": [{"label": "The request in context", "url": "https://geniza.princeton.edu/en/documents/9675/", "note": "Verso 15–17."}, {"label": "Mishnah Berakhot 9:3", "url": "https://www.sefaria.org/Mishnah_Berakhot.9.3", "note": "Source of the Hebrew saying embedded in the Judaeo-Arabic letter."}]},
+        {"name": "A departure still in the future", "detail": "On 22 Iyyar David expects to leave around the middle of Ramadan. He hopes he will have covered most of his journey before the letter arrives.", "sources": [{"label": "Date and projected sailing", "url": "https://geniza.princeton.edu/en/documents/9675/", "note": "Verso 21–23; closing margin 7–9."}]}
+      ],
+      "edition": {
+        "citation": "Cambridge University Library, Or.1081 J1. Alan Elbaum, digital edition (2022), Princeton Geniza Project, PGPID 9675, v4.32.0.",
+        "url": "https://geniza.princeton.edu/en/documents/9675/",
+        "rights": "Alan Elbaum and the Princeton Geniza Project. The edition is included in the PGP footnotes dataset, licensed CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). The two translations and reading divisions were made for this chapter. The license does not cover Cambridge photographs.",
+        "scope": "Entire surviving letter as edited: recto (20 lines), right margin (18), upper margin (11), verso (24) and verso margin (9). The paper has holes; a full edition is not an undamaged text.",
+        "note": "Original wording, line breaks, bracketed readings, dots and correction marks follow Elbaum’s digital text. Passages sometimes divide an edition line at a sentence boundary. In translation […] marks lost or unintelligible wording; brackets mark a supplied or uncertain reading. Recto and verso follow the edition: its opening is attached to Cambridge image 1v, its continuation to image 1r."
+      },
+      "images": [
+        {"label": "Opening side and its margins · Cambridge image 1v", "url": "https://cudl.lib.cam.ac.uk/view/MS-OR-01081-J-00001/2", "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-OR-01081-J-00001", "credit": "Cambridge University Library, Or.1081 J1, image 1v. The item permits fair use/fair dealing including teaching and research; for reproduction on the public web or in publications Cambridge requests contact at genizah@lib.cam.ac.uk. External viewer."},
+        {"label": "Continuation and date · Cambridge image 1r", "url": "https://cudl.lib.cam.ac.uk/view/MS-OR-01081-J-00001/1", "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-OR-01081-J-00001", "credit": "Cambridge University Library, Or.1081 J1, image 1r. Same item-specific image terms; the CC0 dedication in the manifest is for metadata. External viewer."}
+      ],
+      "passages": [
+        {
+          "label": "Recto 1–2 · To my brother",
+          "original": "אלי אכי ואלעזיז עלי ר מש[ה ביר] מימון זצל\nדוד אכיך אלשאיק אליך גמע אללה בך עלי אסר חאל במנה",
+          "he": "לאחי היקר לי, ר׳ מש[ה בן ר׳] מימון, זכר צדיק לברכה. מאת דוד אחיך, המתגעגע אליך. הלוואי שבחסדו יפגיש אותי אלוהים איתך בנסיבות המשמחות ביותר.",
+          "en": "To my brother, dear to me, R. Mos[es, son of R.] Maimon, of blessed memory. From David, your brother, who longs for you. May God in his kindness let me see you again in the happiest of circumstances."
+        },
+        {
+          "label": "Recto 3–6a · In the market",
+          "original": "כתבת אליך הדא אלכתאב מן עידאב ואנא עלי גמלה אלסלאמה\nבל באלי שגיל [גד]א חתי וחק אלשריעה נמשי פי אלסוק ולא נעלם\nאין אנ[א . . . . . . . .] ולא פי אי חאגה כרגת פיהא מן תכילי איש\nאנתו פיה מן [. . .]ל[. . . . . . . . .] .",
+          "he": "אני כותב לך מעיד׳אב, ובסך הכול שלומי טוב. אבל אני [כל כך] מוטרד, שחיי התורה, אני הולך בשוק ולא יודע איפה אנ[י …] ואפילו לשם מה יצאתי. כל הזמן אני מדמיין מה עובר עליכם בגלל […].",
+          "en": "I write to you from ʿAydhāb. On the whole I am well. But I am [so] distracted that, I swear by the Law, I walk through the market without knowing where I [am …] or what errand brought me out. I keep imagining what you are all going through because of […]."
+        },
+        {
+          "label": "Recto 6b–14 · Across the desert",
+          "original": "ודלך אנני דכלת קוץ ואכרינא\nבעד אלפסח לעידאב ס . . ל . . . רחלנא ללכיר ל . . צ .\n. . . . . אלאקצור [. . . . . . . . . . . . . .] . . . אל . . ל בעד אל\nפסח . ראר . [. . . . . . . . . . . . . . . . . אלא]קצור . . ק . . . [\nפאטאקהם(?) . . [. . . . . . . . . . . . . . . . . . . .]א שי פי אלסחרה\nכופא מן אלמ[. . . . . . . . . . . . . . . . . . . . . . . . .] . . . . . . . . .\nכפיה מנה ולם יגסר [אחד . . . . . . . . . . . . . . .]ע לי הדה אלטאמה\nאלכברה(?) אלא אנא בגהלי . [. . . . . . . . .] . . בעד רועאת כתירה\nיטול שרחהא ונדמנא פי אלסחרה וכרג אלאמר מן תחת ידינא",
+          "he": "וכך היה: הגעתי לקוּץ, ואחרי פסח שכרנו [הסעה] לעיד׳אב. […] הציוד שלנו […] לוקסור […] אחרי פסח […] [לוק]סור […] משהו במדבר […] מפחד […] בלי שיֵדע. [איש] לא העז […] צרה [גדולה?] כזאת, ורק אני בבורותי […]. אחרי בהלות רבות, שיידרש זמן רב לספר עליהן, התחרטנו שם במדבר, אבל העניין כבר יצא מידינו.",
+          "en": "This is what happened. I reached Qūṣ, and after Passover we hired [transport] to ʿAydhāb. […] our baggage […] Luxor […] after Passover […] [Lu]xor […] something in the desert […] for fear of […] without his knowledge. [No one] dared […] such a [great?] calamity, except me in my ignorance […]. After any number of scares that would take a long time to describe, we regretted it there in the desert. By then it was out of our hands."
+        },
+        {
+          "label": "Recto 15–20 · The caravans come in",
+          "original": "פאראד אללה בסלאמתנא ווצלנא עידאב סאלמין בגמיע\nרחלנא נחן נשילו קמאשנה מן עלי אלבאב ואלקואפל וצלת\nמנהובין מגרחין ואלבעץ [. . . . . . .] אלעטש ופיהם בן אלרשידי\nלכנה סלם לה . . [. . . . . . . . . . . . . . . .]וק פקדמנאה וכאן ביננא\nובין אלנאס אלתי נהב[ת . . . . . . . . . . . .] ולם יכלצנא אללה\nאלא עלי ברכות מא קאצינא [. . . . . .] . . ת מן אלרועאת",
+          "he": "אלוהים רצה שנצא בשלום. הגענו לעיד׳אב בריאים ושלמים, עם כל המטען. עוד הרמנו את החפצים שלנו ליד השער, וכבר הגיעו השיירות. האנשים נשדדו ונפצעו; אחדים […] צמא. גם אבן אלרשידי היה ביניהם, אבל […] שלו נשאר שלם. הקדמנו אותו, ובינינו לבין הנשדדים היה […]. אלוהים חילץ אותנו רק בזכות מה שעבר עלינו […] מאותן הבהלות.",
+          "en": "God willed our safety. We reached ʿAydhāb unharmed with all our baggage. We were lifting our belongings at the gate when the caravans came in. The people had been robbed and wounded; some […] thirst. Ibn al-Rashīdī was among them, but he came through with […] intact. We had gone ahead of him. Between us and the people who were rob[bed …]. It was only by virtue of what we had borne […] of those terrors that God delivered us."
+        },
+        {
+          "label": "Recto, right margin 1–18 · What will Moses hear?",
+          "original": "פנתכיל נהאר\nכלה כיף תסמע\nען עטא אללה\nבן אלרשידי\nאנה אוכל\nותחסב אנני\nמעה ויחול אללה\nביני ובין עקלי\nלכן גמלה\nאלחדית אנני\nוצלת לעידאב\nולם יצל להא\n. . . . . . גלב(?) וג[\nולא(?) כרי(?)\nאצלא פלם\nאגד מא\nאשתרי סוי\nאלניל",
+          "he": "כל היום אני מדמיין איך תשמע שעַטא אללה אבן אלרשידי נשדד ותחשוב שהייתי איתו. אז אלוהים מפריד ביני לבין בינתי. בקיצור: הגעתי לעיד׳אב ולא הגיעו אליה […] [סירות?] ו[…] כלל. לא מצאתי לקנות שם שום דבר מלבד אינדיגו.",
+          "en": "All day I picture you hearing that ʿAṭā Allāh ibn al-Rashīdī was robbed and thinking I was with him. Then God parts me from my wits. To cut my story short: I got to ʿAydhāb, and no […] [boats?] or […] had reached it at all. The only thing I could find to buy was indigo."
+        },
+        {
+          "label": "Recto, upper margin 1–11 · A traveling companion",
+          "original": "פא/פ/כרת מא\nקאציתה\n. . .\n. . .\n. . . \nמנהא\nפהאן\nעלי דכול\nאלבחר פראפקת\nמנצור ולם\nאראפק מעאני",
+          "he": "חשבתי על מה שעבר עליי […] ממנה. אחרי זה כבר לא נראה לי קשה לצאת לים. לקחתי לי את מנצור לחבר למסע, ולא את מעאני,",
+          "en": "I thought over what I had gone through […] from it. After that, putting out to sea seemed easy to me. I chose Manṣūr for company and did not go with Maʿānī,"
+        },
+        {
+          "label": "Verso 1–4a · Who will be on board",
+          "original": "לאן מא תקאצאת לי כלה [. . . . . . . ידע]ת את האיש ואת שיחו\nוסא נעלמכם אן שא [אללה . . . . . . . . . . .] מן מצר לעידאב\nורפקת/י/ פי אלבחר אלמאלי[בארי(?) . . . . . . .] וסאלם בן אלדלאלה\nובן אכיה ומכארם אלחרירי וא[כיה] ואכו סת גזאל",
+          "he": "כי כל מה שקרה לי […]. ״[ידע]ת את האיש ואת שיחו״. אם ירצה [אלוהים], עוד אספר לכם […] מפוסטאט לעיד׳אב. חבריי בים של מַלַ[בָּר?] הם […], סאלם בן המתווכת ובן אחיו, מכארם אלחרירי ו[אחיו], ואחיה של סִת גזאל.",
+          "en": "because everything that happened to me […]. “[You know] the man and his talk.” God willing, I shall tell you all […] from Fustat to ʿAydhāb. Traveling with me on the sea of Mala[bar?] are […], Sālim, whose mother is a broker, and his brother’s son; Makārim al-Ḥarīrī and his [brother]; and Sitt Ghazāl’s brother."
+        },
+        {
+          "label": "Verso 4b–8a · Word of other boats",
+          "original": "ומעאני\nטלע מע בן אלכויס פי מרכב אכרי ובו אלעלא מתוה פי דהלך\nאן אנפתחת מרכבה קריב מנהא לכנה סאלם לם יציע לה שי\nבאתה בל בן עטיה כאן גלבה אכרי מע בן אלמקדסי אנפתחת\nגלבתה/ם/ ולם יבקי להם אלא דנ[אנירה]ם",
+          "he": "מעאני עלה עם אבן אלכֻּוַיִּס על ספינה אחרת. אבו אלעַלַא נשאר בדהלכּ, כי ספינתו נבקעה בקרבת מקום. הוא עצמו שלם ולא איבד דבר. אבן עטיה, לעומתו, היה בסירה אחרת עם אבן אלמקדסי. הסירה שלהם נבקעה ולא נשארו להם אלא הדי[נרים] שלהם.",
+          "en": "Maʿānī boarded a different ship with Ibn al-Kuwayyis. Abū l-ʿAlā is stuck in Dahlak: his ship split open nearby. He is safe, though, and hasn’t lost a thing. Ibn ʿAṭiyya was in a different boat with Ibn al-Maqdisī. Their boat split open, and all they have left are their di[nars]."
+        },
+        {
+          "label": "Verso 8b–15a · Reassurance through the torn lines",
+          "original": "ומע גמיע הדא לא\nיהילך ואלדי(?) הדא כלה ל[. . . . . . . . . .] ולכם אלדי כלצני מן\nאלסחרה ואלנ[הב(?) . . . . . . . . . . . . . .] יכלצני פי אלבחר\nואללה אלעטים מא [. . . . . . . . . . . . . . . . .] פי קלבי מן אל\nסחרה ושי איצא [. . . . . . . . . . . . . . . . . . . .] מא פיה אל . . .\nואמא חדי[ת . . . . . . . . . . . . . . . . . . . .] ואלבחר פלם [\nעלא . בחר אל[. . . . . . . . . . . . . . . . . . .] ובחק(?) אללה(?) עליך אן\nתחכמת עלי בלא[. . . . . .] . . גמלה [. . . . . . ס]לאמה",
+          "he": "למרות כל זה, אל תיבהל […] כל זה […]. מי שהציל אותי מן המדבר ומן ה[שוד? …] יציל אותי בים. אני נשבע באלוהים הגדול, […] בליבי מן המדבר, וגם דבר […] מה שיש בו […]. ואשר לעניין […] והים, לא […] ים ה[…]. אני משביע [אותך באלוהים?] […] עליי בלי […] בסך הכול […] שלום.",
+          "en": "For all that, don’t let it frighten you […] all this […]. He who rescued me from the desert and from [plunder? …] will rescue me at sea. By almighty God, […] in my heart from the desert, and something else […] what is in it […]. As for the matter of […] and the sea, not […] the sea of […]. [For God’s sake?] […] over me without […] altogether […] safe."
+        },
+        {
+          "label": "Verso 15b–20 · The two sisters",
+          "original": "והדי קלב אלצגירה\nואכתהא ולא תכופהם ולא [ת] . . ע יאסהם לאן הצועק לשעבר\nהרי זו תפלה שו [. . . . . . . . . . .] מא כליתך פיה לכן לה בסויה רוחי\nועסי ילט[ף אללה . . . . .]ל אן יכון תעב קלבכם בתעב קלבי וגסמי\nומכאטרת בד[ני] ואלדי //אנמא הו// אראדתי לסתרתכם ועלי אן לם תכלפני שי\nמן הדא כלה פאצבר ואללה יעוצך ויגמע עליך ומא פאת פאת",
+          "he": "הרגע את הקטנה ואת אחותה. אל תפחיד אותן ואל […] את ייאושן, שהרי ״הצועק לשעבר הרי זו תפילת שווא״. […] מה שהשארתי אותך בו […] נפשי. הלוואי ש[אלוהים] יחוס […]. […] צער לבכם בגלל יגיעת ליבי וגופי ובגלל הסכנה שאני מסכן בה את עצמי. כל רצוני הוא שיהיה לכם ממה לחיות, אף שאתה לא הטלת עליי דבר מכל זה. התאזר בסבלנות. אלוהים ישיב לך את חסרונך ויחזיר [אותי] אליך. מה שעבר, עבר.",
+          "en": "Steady the little one’s heart, and her sister’s. Don’t frighten them or […] their despair, for “to cry out over what has already happened is to pray in vain.” […] what I left you in […] my life. May [God] show kindness […]. […] the distress of your hearts at what I suffer in mind and body, and at my risking my life. All I want is for you all to have enough to live on, though you yourself never charged me with any of this. Have patience. May God make it up to you and bring [me] back to you. What’s past is past."
+        },
+        {
+          "label": "Verso 21–24 · How far I expect to be",
+          "original": "ואנא אעלם אן ליס תצל הדה אלכתאב אלא ואנא אן שא אללה קד\nקטעת מעטם אלטריק ועצת ייי היא תקום ובאלחרי יתפק ספרנא\nנצף רמצאן ואנא מ . . . . . . . [. . . . . . . . .] לעמה בדלך ואנה בכיר\nואבראהם בכיר ו[. . . . . . . . . . . . . . . . . .] בי עלי ואכיה ואלשיך בו",
+          "he": "אני יודע שעד שיגיע המכתב הזה, כבר אעבור, אם ירצה אלוהים, את רוב הדרך. ״ועצת ה׳ היא תקום״. ככל הנראה נצא למסע באמצע חודש רמדאן. ואני […] לדודו על כך ועל כך ששלומו טוב. גם אברהם בטוב. ו[…] אבו עלי ואחיו והזקן אבו",
+          "en": "I know that by the time this letter gets to you, God willing, I’ll have traveled most of the way. “It is the Lord’s purpose that will stand.” We shall most likely leave in the middle of Ramadan. I […] to his uncle about this and about his being well. Abraham is well too. And […] Abū ʿAlī and his brother, and the elder Abū"
+        },
+        {
+          "label": "Verso, margin 1–9 · People at home; the date",
+          "original": "מנצור ואכויה\nוכואתי\nואלצביאן\nוגמיע אצחאבנ[א\nואלעתיק\nומחאסן\nכתבת כב אייר\nואלכגאר(?)\nכארג",
+          "he": "מנצור ואחיו, ואחיותיי, והילדים, וכל חברי[נו], והעבד המשוחרר, ומחאסן. כתבתי בכ״ב באייר, בשעה ש[שיירת הדואר?] יוצאת.",
+          "en": "Manṣūr and his brothers, my sisters, the children, all [our] friends, the freedman, and Maḥāsin. I wrote this on the twenty-second of Iyyar, as the [courier caravan?] is leaving."
+        }
+      ],
+      "sources": [
+        {"label": "PGP 9675 · catalogue and digital edition", "url": "https://geniza.princeton.edu/en/documents/9675/", "note": "Edition by Alan Elbaum (2022); catalogue date, origin, destination and related people. Provenance is catalogued as probably Geniza."},
+        {"label": "Elbaum’s transcription · fixed text export", "url": "https://github.com/princetongenizalab/pgp-text/blob/ed1daa627382110b6a2f918ad5fe97b18ef45ebc/09000/9675/PGPID9675_s890_elbaum_transcription.txt", "note": "Exact text used here, including corrections and losses. The two translations are new renderings of this text."},
+        {"label": "Cambridge University Library · manuscript record", "url": "https://cudl.lib.cam.ac.uk/view/MS-OR-01081-J-00001/1", "note": "Two images of one torn, perforated paper leaf, 24.4 × 16 cm. Cambridge identifies the letter as David’s to his brother."},
+        {"label": "Cambridge IIIF manifest · image permissions", "url": "https://cudl.lib.cam.ac.uk/iiif/MS-OR-01081-J-00001", "note": "Cambridge’s attribution and image-reproduction statement; CC0 applies only to catalogue metadata."},
+        {"label": "PGP · citing and reusing editions", "url": "https://geniza.princeton.edu/en/how-to/how-to-cite/", "note": "The project expressly welcomes reuse of its transcriptions and asks users to cite the editor and shelfmark."},
+        {"label": "PGP dataset · text and reuse terms", "url": "https://github.com/princetongenizalab/pgp-metadata/blob/9ae0d99440bd01ca8271d65c37dcbcb12fc1dbce/README.md", "note": "CC BY-NC 4.0. The edition is in data/footnotes.csv, document_id 9675, source_slug elbaum-alan-unpublished-editions-2022, Digital Edition."},
+        {"label": "A genealogy of the two brothers", "url": "https://geniza.princeton.edu/en/documents/8904/", "note": "CUL Or.1080 J149, recto: the family list includes Maymūn, Moshe and David."},
+        {"label": "Another letter addressed to a brother", "url": "https://geniza.princeton.edu/en/documents/19917/", "note": "T-S 12.203 is attributed to Moses and addresses an unnamed brother, probably David. The possible signature is disputed. It is not demonstrably an answer to Or.1081 J1."},
+        {"label": "David b. Maymūn · person authority", "url": "https://geniza.princeton.edu/en/people/david-maimonides/", "note": "PGP explicitly records the patronymic for David."},
+        {"label": "A second greeting to Abū ʿAlī", "url": "https://geniza.princeton.edu/en/documents/26435/", "note": "T-S NS J352, recto: the greetings list pairs Moses with his brother-in-law Abū ʿAlī."},
+        {"label": "Abū Manṣūr · kinship authority", "url": "https://geniza.princeton.edu/en/people/abu-mansur-brother-in-law-of-maimonides/people/", "note": "PGP records the relationship to Moses as sibling-in-law."},
+        {"label": "Two reconstructions of the voyage", "url": "https://jewishlink.news/a-letter-from-rambam-about-the-death-of-his-brother-david/", "note": "Mitchell First reports Joel Kraemer’s and Yitzhak Shailat’s differing interpretations. The written day and month, not the year, are certain."},
+        {"label": "PGP bibliography · previous English translation", "url": "https://geniza.princeton.edu/en/documents/9675/scholarship/", "note": "S. D. Goitein, Letters of Medieval Jewish Traders (1973), no. 42; a point of comparison for damaged wording. Goitein’s English is not reproduced here."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+.research-cache/
+.git/
+.cache/
+.venv/
+.env
+.env.*
+dist/
+node_modules/
+**/__pycache__/
+**/.DS_Store
+artifacts/
+research_notes/
+*.command
+scripts/*.py

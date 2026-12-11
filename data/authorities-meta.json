@@ -1,0 +1,35 @@
+{
+  "title": "Princeton Geniza Project authority snapshot",
+  "snapshot": {
+    "repository": "https://github.com/princetongenizalab/pgp-metadata",
+    "commit": "9ae0d99440bd01ca8271d65c37dcbcb12fc1dbce",
+    "commitUrl": "https://github.com/princetongenizalab/pgp-metadata/commit/9ae0d99440bd01ca8271d65c37dcbcb12fc1dbce",
+    "generatedFrom": [
+      "data/people.csv",
+      "data/places.csv"
+    ]
+  },
+  "license": {
+    "name": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "Noncommercial use; provide attribution. See upstream dataset README and license."
+  },
+  "counts": {
+    "people": 2127,
+    "places": 594,
+    "peopleWithPublicId": 2127,
+    "placesWithPublicId": 594,
+    "placesWithParsedCoordinates": 563
+  },
+  "files": {
+    "people": "authorities-people.json",
+    "places": "authorities-places.json"
+  },
+  "relationshipCoverage": {
+    "documentToPerson": "Not exported in bulk; entity pages link to related documents.",
+    "documentToPlace": "Not exported in bulk; entity pages link to related documents.",
+    "personToPerson": "Only relatedPeopleCount is exported; the linked individuals and relation types are not.",
+    "personToPlace": "Only summary fields/counts are exported; explicit edges and roles are not."
+  },
+  "coordinateConvention": "coordinates is [latitude, longitude] only when the upstream string contains exactly two valid numeric values; coordinatesSourceText preserves the supplied text."
+}

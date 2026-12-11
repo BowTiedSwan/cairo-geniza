@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Friedberg Genizah Project",
+    "kind": "cross-collection discovery, images, catalogue and transcripts",
+    "url": "https://fjms.genizah.org/",
+    "coverage": "Cross-library portal; Princeton describes 739,868 digital images from 60 libraries; scope and counts are project-reported and may change.",
+    "access": "Free registration required; images/metadata subject to portal terms."
+  },
+  {
+    "name": "Ktiv: NLI International Collection of Digitized Hebrew Manuscripts",
+    "kind": "cross-collection discovery and digitized manuscript images",
+    "url": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts",
+    "coverage": "Aggregates digitized Hebrew manuscripts from partner collections, including Genizah materials; not a Genizah-only census.",
+    "access": "Public web access; image reuse rights vary by item/holding institution."
+  },
+  {
+    "name": "Cambridge Digital Library: Cairo Genizah",
+    "kind": "holder catalogue and images",
+    "url": "https://cudl.lib.cam.ac.uk/collections/genizah",
+    "coverage": "Official IIIF collection currently lists 142,271 manifest locators; a pinned compact locator index is stored at data/cambridge-genizah-index.json.gz (timestamp/count/hash in index metadata).",
+    "access": "Open browsing and IIIF collection manifest; generated index contains locators only, not image bytes; reuse subject to item rights."
+  },
+  {
+    "name": "Cambridge Taylor-Schechter Genizah Research Unit",
+    "kind": "holder collection guide and research",
+    "url": "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/taylor-schechter-genizah-collection-and-research-unit",
+    "coverage": "Cambridge’s Taylor-Schechter collection, collection context, curation and digitization.",
+    "access": "Public information; linked collection images via Cambridge Digital Library."
+  },
+  {
+    "name": "Oxford Bodleian Genizah catalogue",
+    "kind": "holder catalogue and images",
+    "url": "https://genizah.bodleian.ox.ac.uk/",
+    "coverage": "Bodleian Cairo Genizah manuscripts; consult item records for extent and digitization status.",
+    "access": "Public catalogue; item images and reuse subject to Bodleian terms."
+  },
+  {
+    "name": "Bodleian official TEI catalogue repository",
+    "kind": "downloadable catalogue data",
+    "url": "https://github.com/bodleian/genizah-mss",
+    "coverage": "Pinned repository snapshot contains 234 TEI XML records in collections/ (commit 48ff4d6ee3bdf2584b195461b026c5497b7aadbe); repository records are not a physical-fragment count and include broader manuscript descriptions.",
+    "access": "Public GitHub source; parsed holder index and reproducible importer are stored at data/oxford-bodleian-genizah-tei-inventory.json and scripts/import_oxford.py."
+  },
+  {
+    "name": "John Rylands Library Cairo Genizah collection",
+    "kind": "holder collection guide and images",
+    "url": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876726601631",
+    "coverage": "Manchester’s Rylands Genizah holdings (library guide says over 11,000 fragments); additional online images through portal projects.",
+    "access": "Public guide; online item access varies by digitization and platform."
+  },
+  {
+    "name": "Princeton University Library: Cairo Geniza Collections",
+    "kind": "collection discovery and images",
+    "url": "https://dpul.princeton.edu/cairo_geniza",
+    "coverage": "Includes the JTS Elkan Nathan Adler collection and related Princeton/JTS digitized materials; not a census of all Genizah holdings.",
+    "access": "Public digital collections; image download/reuse governed by item rights."
+  },
+  {
+    "name": "Princeton Geniza Project",
+    "kind": "documentary text catalogue, transcriptions and images",
+    "url": "https://geniza.princeton.edu/en/",
+    "coverage": "Documentary Geniza texts with metadata, editions/transcriptions and links to manuscript witnesses; complementary to object-level collection catalogues.",
+    "access": "Public web access; platform data and image rights may differ."
+  },
+  {
+    "name": "Jewish Theological Seminary Library Special Collections",
+    "kind": "holder collections and digitized items",
+    "url": "https://www.jtsa.edu/library-special-collections/",
+    "coverage": "JTS special collections include Elkan Nathan Adler and smaller Genizah collections; search ENA and transferred shelfmarks across catalogues.",
+    "access": "Public catalog/digital access where available; account or rights restrictions may apply."
+  },
+  {
+    "name": "Jacques Mosseri Genizah Archive, Endangered Archives Programme",
+    "kind": "digitized archive subset",
+    "url": "https://eap.bl.uk/collection/EAP025-1",
+    "coverage": "Selection of Mosseri Genizah Archive images; the archive itself contains more than 7,000 fragments.",
+    "access": "Open online images where present; check item-level rights."
+  },
+  {
+    "name": "University of Pennsylvania Cairo Genizah Collections",
+    "kind": "holder guide and digital collection",
+    "url": "https://www.library.upenn.edu/collections/notable/cairo-genizah-collections-penn",
+    "coverage": "Penn’s own collection of more than 600 medieval fragments, acquired from two sources.",
+    "access": "Public discovery; image access and reuse terms vary."
+  },
+  {
+    "name": "Geniza Lab practical guide to collections and resources",
+    "kind": "scholarly cross-collection guide",
+    "url": "https://genizalab.princeton.edu/document/716",
+    "coverage": "Researcher guide to locating Geniza material across libraries, shelfmarks, catalogues and image platforms.",
+    "access": "Open scholarly resource."
+  }
+]
