@@ -516,6 +516,30 @@ body[data-page="read"] #main {
   }
 }
 
+/* Keep the reference desks compact and continuous across layout breakpoints. */
+:root {
+  --index-title: clamp(2.25rem, 1.875rem + 1.6vw, 3.375rem);
+  --index-section: clamp(1.75rem, 1.625rem + .45vw, 2.125rem);
+  --index-entry: clamp(1.375rem, 1.3125rem + .25vw, 1.5625rem);
+  --index-copy: 1.0625rem;
+}
+body:is([data-page="entities"],[data-page="authorities"],[data-page="holdings"],[data-page="catalogue"],[data-page="sources"]) #main {
+  .intro {
+    gap: 10px var(--gap);
+    padding-block: clamp(28px, 3vw, 44px) clamp(24px, 2.5vw, 36px);
+  }
+  .intro h1 { font-size: var(--index-title); line-height: 1.08; letter-spacing: -.024em; }
+  .intro p, .annotation p, .source-card p, .desk-row p { font-size: var(--index-copy); }
+  .section-head { margin: 32px 0 14px; }
+  .section-head h2 { font-size: var(--index-section); }
+  .annotation h3, .pair b, .directory-item h3, .desk-row h2 {
+    font-size: var(--index-entry);
+    line-height: 1.2;
+  }
+  .tab-btn { font-size: .9375rem; padding-block: 14px; }
+  .pager { padding-block: 12px; }
+}
+
 /* Concordance and institutional indexes */
 body:is([data-page="entities"],[data-page="authorities"],[data-page="holdings"]) #main {
   .directory-grid {
@@ -523,12 +547,12 @@ body:is([data-page="entities"],[data-page="authorities"],[data-page="holdings"])
     gap: 0 var(--gap);
   }
   .entry-link, .directory-item {
-    padding: 24px 0;
+    padding: 17px 0;
     border-color: var(--rule);
   }
   .entry-link {
     gap: 12px;
-    font: 400 clamp(24px, 2vw, 32px)/1.2 var(--serif);
+    font: 400 var(--index-entry)/1.25 var(--serif);
     letter-spacing: -.012em;
   }
   .entry-link:hover { background: transparent; }
@@ -543,14 +567,13 @@ body:is([data-page="entities"],[data-page="authorities"],[data-page="holdings"])
   }
   @media(max-width: 730px) {
     .directory-grid { grid-template-columns: 1fr; }
-    .entry-link { padding: 16px 0; font-size: 26px; }
-    .directory-item { padding: 20px 0; }
+    .entry-link { padding: 14px 0; }
   }
 }
 body[data-page="entities"] #main {
   .intro + div.guide-links {
     justify-content: flex-end;
-    margin: -20px 0 26px;
+    margin: -10px 0 20px;
   }
   .back-link + .intro { padding-block: 24px 36px; border-bottom: 1px solid var(--ink); }
   .back-link + .intro p { justify-self: end; }
@@ -584,10 +607,10 @@ body[data-page="catalogue"] #main {
   .desk-query .field-label { color: var(--red); }
   .desk-query input {
     width: 100%;
-    background-position: 16px center;
-    background-size: 25px;
-    font: clamp(20px, 1.65vw, 28px)/1.4 var(--body);
-    padding: 13px 15px 13px 56px;
+    background-position: 14px center;
+    background-size: 19px;
+    font: 1rem/1.4 var(--sans);
+    padding: 11px 14px 11px 44px;
   }
   .desk-facets {
     display: grid;
@@ -607,7 +630,7 @@ body[data-page="catalogue"] #main {
   .pager { border-top: 0; }
   .desk-row {
     border-bottom: 1px solid var(--rule);
-    padding: 28px 0;
+    padding: 22px 0;
     grid-template-columns: minmax(135px,16%) minmax(0,1fr);
     gap: var(--gap);
   }
@@ -643,8 +666,8 @@ body[data-page="catalogue"] #main {
     border-left: 2px solid var(--red);
   }
   .desk-evidence p, .desk-evidence ul { font: 15px/1.65 var(--sans); max-width: 92ch; }
-  .desk-evidence p:first-child { font: 18px/1.6 var(--body); max-width: 78ch; }
-  .desk-evidence h3 { font-size: 28px; margin: 24px 0 8px; }
+  .desk-evidence p:first-child { font: var(--index-copy)/1.55 var(--body); max-width: 76ch; }
+  .desk-evidence h3 { font-size: var(--index-entry); margin: 20px 0 8px; }
   .desk-evidence a { color: var(--red); text-decoration-thickness: 1px; }
   .desk-evidence .guide-links { gap: 10px 24px; }
   @media (max-width: 1200px) {
@@ -663,7 +686,6 @@ body[data-page="catalogue"] #main {
     .desk-facets { gap: 12px 9px; }
     .desk-facets label { font-size: 13px; }
     .desk-facets :is(select,input) { padding-left: 9px; }
-    .desk-query input { font: 16px/1.5 var(--sans); }
   }
 }
 
@@ -675,7 +697,7 @@ body[data-page="sources"] #main {
     grid-column: 2;
     grid-row: 1 / span 3;
     width: 100%;
-    height: clamp(170px, 17vw, 260px);
+    height: clamp(140px, 12vw, 186px);
     object-fit: contain;
   }
   .guide-links {
@@ -684,7 +706,7 @@ body[data-page="sources"] #main {
     justify-content: space-between;
     border-block: 1px solid var(--rule);
   }
-  .guide-links a { font-size: 16px; }
+  .guide-links a { font-size: 15px; }
   .source-grid {
     gap: 0 clamp(32px,5vw,86px);
     border-top: 1px solid var(--ink);
@@ -693,24 +715,24 @@ body[data-page="sources"] #main {
   }
   .source-card {
     position: relative;
-    padding: 28px 0 32px 48px;
+    padding: 22px 0 24px 40px;
     border-color: var(--rule);
     counter-increment: source;
   }
   .source-card::before {
     content: counter(source,decimal-leading-zero);
     position: absolute;
-    top: 24px;
+    top: 22px;
     left: 0;
-    font: italic 28px/1.1 var(--serif);
+    font: italic var(--index-entry)/1.1 var(--serif);
     color: var(--red);
   }
   .source-card h3 {
-    margin: 10px 0 12px;
-    font: 400 clamp(28px,2.4vw,40px)/1.12 var(--serif);
+    margin: 7px 0 9px;
+    font: 400 var(--index-entry)/1.2 var(--serif);
     letter-spacing: -.018em;
   }
-  .source-card h3 span { color: var(--red); font: 20px/1 var(--sans); }
+  .source-card h3 span { color: var(--red); font: 16px/1 var(--sans); }
   .source-card .micro { color: var(--red); }
   .source-card .small-note { margin-top: 10px; font: 14px/1.55 var(--sans); }
   .source-card p a { color: var(--red); }
@@ -719,7 +741,6 @@ body[data-page="sources"] #main {
   @media(max-width: 780px) {
     .source-grid { grid-template-columns: 1fr; }
     .source-card { padding-left: 36px; }
-    .source-card::before { font-size: 24px; }
     .guide-links { flex-direction: column; align-items: start; }
     .folio-vignette { height: 135px; }
   }
@@ -728,7 +749,7 @@ body[data-page="sources"] #main {
 /* reports/guide.html is a separate document with an inline legacy sheet. */
 main.shell > article:has(> .contents) {
   max-width: 1200px;
-  margin: clamp(32px,5vw,80px) auto 90px;
+  margin: clamp(28px,3vw,44px) auto 90px;
   display: grid;
   grid-template-columns: minmax(210px,1fr) minmax(0,2.35fr);
   column-gap: clamp(36px,6vw,100px);
@@ -736,7 +757,7 @@ main.shell > article:has(> .contents) {
   counter-reset: section;
 
   > .eyebrow, > h1 { grid-column: 1 / -1; }
-  > h1 { margin: 10px 0 40px; font: 400 clamp(45px,6.6vw,96px)/1.07 var(--serif); letter-spacing: -.03em; }
+  > h1 { margin: 10px 0 32px; font: 400 var(--index-title)/1.08 var(--serif); letter-spacing: -.024em; }
   > .contents {
     grid-column: 1;
     grid-row: 3;
@@ -765,11 +786,11 @@ main.shell > article:has(> .contents) {
   > .contents a::before { content: counter(list,decimal-leading-zero); font: 12px/1.9 var(--mono); color: var(--red); }
   > .contents a:hover { color: var(--red); }
   > p, > h2 { grid-column: 2; }
-  > p { font: clamp(18px,1.42vw,21px)/1.68 var(--body); margin: 0 0 1.1em; }
-  > p:first-of-type::first-letter { float: left; font: 4.4em/.83 var(--serif); color: var(--red); margin: .06em .1em 0 0; }
+  > p { font: 1.125rem/1.65 var(--body); margin: 0 0 1.1em; }
+  > p:first-of-type::first-letter { float: left; font: 3em/.9 var(--serif); color: var(--red); margin: .06em .1em 0 0; }
   > h2 {
     counter-increment: section;
-    font: 400 clamp(34px,3.3vw,54px)/1.09 var(--serif);
+    font: 400 var(--index-section)/1.15 var(--serif);
     letter-spacing: -.022em;
     text-wrap: balance;
     margin: 32px 0 24px;
