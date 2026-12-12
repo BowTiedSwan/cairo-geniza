@@ -111,7 +111,7 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
   ];
 
   const root = document.createElement("section");
-  root.className = "geniza-map";
+  root.className = targetsOnly?"geniza-map is-corpus":"geniza-map";
   root.setAttribute("aria-label", "Interactive map of document place mentions");
   const svgEl = svg("svg", {
     viewBox: `${box.x} ${box.y} ${box.w} ${box.h}`,
@@ -162,6 +162,10 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
     root.classList.add("geniza-map--geography-error");
   }
   svgEl.append(geography);
+  if(targetsOnly){
+    const [x,y]=project(-67.5,82);
+    svgEl.append(svg('image',{href:'assets/world.webp',x,y,width:247.5*cosLat,height:147,preserveAspectRatio:'none','pointer-events':'none'}));
+  }
 
   try{
     const rivers=await (riverPromise??=fetch(new URL("./assets/geography-rivers.geojson",import.meta.url)).then(r=>r.json()));
@@ -229,7 +233,10 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
   svgEl.append(regionLabels);
   const occupied = [];
   const markerScale = screenUnit;
-  [...grouped.values()].forEach((items, index) => {
+  const groups=[...grouped.values()];
+  if(targetsOnly)groups.sort((a,b)=>a[0].record.count-b[0].record.count);
+  const anchors=[];
+  groups.forEach((items, index) => {
     const [x, y] = project(items[0].lon, items[0].lat);
     const sx = (x - box.x) / box.w * (rect.width || 900);
     const sy = (y - box.y) / box.h * (rect.height || 400);
@@ -262,21 +269,34 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
       role: "button",
       "aria-label": targetsOnly?`Browse documents at ${items[0].place.name}`:`${index + 1}. ${items[0].place.name}; ${items.length} ${items.length === 1 ? "document" : "documents"}`,
     });
-    group.append(svg("circle", { class: "geniza-map__halo", r: 9 }));
-    group.append(svg("circle", { class: "geniza-map__dot", r: 6.2 }));
+    const count=items[0].record.count||1;
+    const radius=targetsOnly?1.8+Math.log10(count)*1.25:6.2;
+    group.append(svg("circle", { class: "geniza-map__halo", r: targetsOnly?radius+1:9 }));
+    group.append(svg("circle", { class: "geniza-map__dot", r: radius }));
     const text = svg("text", { x: 0, y: 3, "text-anchor": "middle", class: "geniza-map__number", "font-size": 8 });
     text.textContent = String(index + 1);
-    group.append(text);
-    const select = () => targetsOnly&&items.length===1?onSelect?.(items[0].record.id):showPlaceChoice(container, items, onSelect);
+    if(!targetsOnly)group.append(text);
+    const select = () => {
+      if(!targetsOnly||items.length!==1)return showPlaceChoice(container,items,onSelect);
+      marks.querySelector('.is-selected')?.classList.remove('is-selected');
+      group.classList.add('is-selected');marks.append(marker);onSelect?.(items[0].record.id);
+    };
     group.addEventListener("click", select);
     group.addEventListener("keydown", (event) => {
       if (event.key === "Enter" || event.key === " ") { event.preventDefault(); select(); }
     });
     const title = svg("title");
-    title.textContent = targetsOnly?`Browse ${items[0].place.name}`:`${items[0].place.name} · ${items.length} ${items.length === 1 ? "record" : "records"}`;
+    title.textContent = targetsOnly?`${label} · ${count} documents`:`${items[0].place.name} · ${items.length} ${items.length === 1 ? "record" : "records"}`;
     group.append(title);
     marker.append(group);
-    if (chosen) {
+    if(targetsOnly){
+      anchors.push({marker,group,x,y,id:items[0].record.id});
+      const tip=svg('text',{class:'corpus-tip',y:-12,'text-anchor':'middle','font-size':13});
+      tip.textContent=`${label} · ${count}`;
+      marker.append(tip);
+      group.addEventListener('pointerenter',()=>{if(marks.lastElementChild!==marker)marks.append(marker)});
+    }
+    if (chosen&&!targetsOnly) {
       const tx = x + chosen.dx * markerScale, ty = y + chosen.dy * markerScale;
       marks.append(svg("path", {
         d: `M${x + Math.sign(chosen.dx) * 7 * markerScale} ${y}L${tx} ${ty}`,
@@ -292,6 +312,22 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
     marks.append(marker);
   });
   svgEl.append(marks);
+  if(targetsOnly){
+    const updateScale=()=>{
+      const width=Number(svgEl.getAttribute('viewBox').split(' ')[2]);
+      for(const a of anchors)a.marker.setAttribute('transform',`translate(${a.x} ${a.y}) scale(${screenUnit*width/box.w})`);
+    };
+    new MutationObserver(updateScale).observe(svgEl,{attributes:true,attributeFilter:['viewBox']});
+    const selectAnchor=(id,focus)=>{
+      const a=anchors.find(a=>a.id===id);
+      marks.querySelector('.is-selected')?.classList.remove('is-selected');
+      if(!a)return;
+      a.group.classList.add('is-selected');marks.append(a.marker);
+      if(focus)svgEl.setAttribute('viewBox',`${a.x-box.w/12} ${a.y-box.h/12} ${box.w/6} ${box.h/6}`);
+    };
+    root.selectAnchor=selectAnchor;
+    selectAnchor(selectedId,false);
+  }
   root.append(svgEl);
 
   const tools = document.createElement("div");
@@ -300,7 +336,7 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
   const resetView = () => svgEl.setAttribute("viewBox", `${box.x} ${box.y} ${box.w} ${box.h}`);
   const zoom = (factor) => {
     const [x, y, w, h] = svgEl.getAttribute("viewBox").split(/\s+/).map(Number);
-    const nw = Math.max(box.w * 0.45, Math.min(box.w * 5, w * factor));
+    const nw = Math.max(box.w * (targetsOnly?.009:0.45), Math.min(box.w * (targetsOnly?1.25:5), w * factor));
     const nh = nw * box.h / box.w;
     svgEl.setAttribute("viewBox", `${x + (w - nw) / 2} ${y + (h - nh) / 2} ${nw} ${nh}`);
   };
@@ -316,14 +352,14 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
   });
   let drag=null;
   svgEl.addEventListener("pointerdown",ev=>{
-    if(ev.pointerType!=="mouse"||ev.button!==0||ev.target.closest(".geniza-map__marker,.geniza-map__place-label"))return;
+    if((ev.pointerType!=="mouse"&&!targetsOnly)||ev.button!==0||ev.target.closest(".geniza-map__marker,.geniza-map__place-label"))return;
     drag=[ev.clientX,ev.clientY];svgEl.setPointerCapture(ev.pointerId);
   });
   svgEl.addEventListener("pointermove",ev=>{if(!drag)return;const b=svgEl.getBoundingClientRect();pan((drag[0]-ev.clientX)/b.width,(drag[1]-ev.clientY)/b.height);drag=[ev.clientX,ev.clientY]});
   svgEl.addEventListener("lostpointercapture",()=>{drag=null});
   for (const [label, name, action] of [
-    ["+", "Zoom in", () => zoom(0.78)],
-    ["−", "Zoom out", () => zoom(1.28)],
+    ["+", "Zoom in", () => zoom(targetsOnly?.62:.78)],
+    ["−", "Zoom out", () => zoom(targetsOnly?1.62:1.28)],
     ["↺", "Reset map view", resetView],
   ]) {
     const button = document.createElement("button");
@@ -349,7 +385,7 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
       button.type = "button";
       button.textContent = `${items[0].place.name || "Unspecified place"}${items.length > 1 ? ` · ${items.length} records` : ""}`;
       button.setAttribute("aria-label", `Location ${i + 1}: ${button.textContent}`);
-      button.addEventListener("click", () => {if(targetsOnly&&items.length===1){index.open=false;onSelect?.(items[0].record.id)}else showPlaceChoice(container,items,onSelect)});
+      button.addEventListener("click", () => {if(targetsOnly&&items.length===1){index.open=false;root.selectAnchor(items[0].record.id,true);onSelect?.(items[0].record.id)}else showPlaceChoice(container,items,onSelect)});
       li.value = i + 1;
       li.append(button);
       list.append(li);
@@ -359,7 +395,7 @@ export async function renderMap(container, records, { onSelect, selectedId, targ
   }
   const attribution = document.createElement("p");
   attribution.className = "geniza-map__attribution";
-  attribution.innerHTML = `Coastlines &amp; land · <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a> · public domain`;
+  attribution.innerHTML = `${targetsOnly?'<a href="#sources">Mapzen terrain</a> · ':'Coastlines &amp; land · '}<a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a>`;
   root.append(attribution);
   const note = document.createElement("p");
   note.className = "geniza-map__note";

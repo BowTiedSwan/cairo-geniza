@@ -54,6 +54,36 @@
 .archive-map__pagination button:disabled { opacity: .4; cursor: default; }
 .archive-map :focus-visible { outline: 2px solid #a34a37; outline-offset: 2px; }
 .archive-map__error { margin: 1rem; color: #8e3024; }
+.archive-map{font-family:var(--sans);--archive-ink:var(--ink);--archive-rule:#2a3c302e}
+.archive-map__intro{max-width:none;margin:32px 0}
+.archive-map__intro h2{font:400 clamp(46px,6vw,88px)/1.07 var(--serif);letter-spacing:-.04em}
+.archive-map__intro p{font:18px/1.5 var(--body);max-width:70ch}
+.archive-map__filters{padding:18px;border-inline:0;background:#ebe6d954;gap:14px}
+.archive-map__filters select,.archive-map__date-inputs input,.archive-map__place-picker select{border-radius:8px;min-width:0;font:14px var(--sans);border:1px solid #495a4e40}
+.archive-map__role-field,.archive-map__date-field{border:0;padding:4px 0}
+.archive-map__metrics{font-size:14px}.archive-map__metrics strong,.archive-map__eyebrow{color:var(--red)}
+.archive-map__place-picker{margin-block:20px}
+.archive-map__layout{border-radius:16px;overflow:hidden}
+.archive-map__list-head h3{font:400 32px/1.12 var(--serif);letter-spacing:-.03em}
+.archive-map__list-head,.archive-map__pagination{background:var(--paper)}
+.archive-map__document-title{font:400 22px/1.2 var(--body)}
+.archive-map__pagination button{border-radius:24px;padding:8px 12px}
+.archive-map .archive-map__honesty{position:static;background:none;font:12px/1.6 var(--sans);margin-top:12px}
+.is-corpus{border:0;box-shadow:none;background:#539495}
+.is-corpus .geniza-map__canvas{touch-action:none;cursor:grab}
+.is-corpus .geniza-map__canvas:active{cursor:grabbing}
+.is-corpus .geniza-map__marker .geniza-map__halo{fill:transparent;stroke:#fff8e4;stroke-width:.7;opacity:.7}
+.is-corpus .geniza-map__dot{fill:#953218;stroke:none}
+.is-corpus .geniza-map__marker:is(:hover,:focus,.is-selected) .geniza-map__halo{r:9;fill:#fff6c4;opacity:1;stroke:#76371a}
+.is-corpus .geniza-map__marker:is(:hover,:focus,.is-selected) .geniza-map__dot{fill:#183c3a;r:5}
+.corpus-tip{display:none;pointer-events:none;fill:#192f2c;font-weight:650;font-family:var(--sans);stroke:#fff6df;stroke-width:4px;stroke-linejoin:round;paint-order:stroke}
+.is-corpus .geniza-map__marker:is(:hover,:focus,.is-selected)+.corpus-tip{display:block}
+.is-corpus .geniza-map__marks:has(:hover) .geniza-map__marker:not(:hover)+.corpus-tip{display:none}
+.is-corpus .geniza-map__control,.is-corpus .geniza-map__index,.is-corpus .geniza-map__attribution{background:#fffcf0dd;backdrop-filter:blur(10px);border:1px solid #fff9;border-radius:20px;font-family:var(--sans)}
+.is-corpus .geniza-map__index{border-radius:13px;font-size:13px}
+.is-corpus .geniza-map__index button{font:13px var(--sans)}
+.is-corpus .geniza-map__attribution{padding:4px 10px}
+.is-corpus .geniza-map__sea-labels,.is-corpus .geniza-map__region-labels,.is-corpus .geniza-map__compass,.is-corpus .geniza-map__scale{display:none}
 @media (max-width: 920px) {
   .archive-map__filters { grid-template-columns: 1fr 1fr; }
   .archive-map__layout { grid-template-columns: 1fr; }

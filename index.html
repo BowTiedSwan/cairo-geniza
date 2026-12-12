@@ -7,9 +7,14 @@
   <meta name="description" content="Read the Cairo Geniza through manuscript images, original texts, modern Hebrew and English. An interactive historical atlas and catalogue.">
   <title>The Geniza Atlas</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="map.css">
   <link rel="stylesheet" href="facsimile.css">
+  <link rel="stylesheet" href="atlas.css">
+  <link rel="stylesheet" href="interiors.css">
+  <link rel="stylesheet" href="search.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -18,14 +23,15 @@
       <a class="wordmark" href="#atlas" aria-label="The Geniza Atlas, home">
         <img alt="" width="34" height="38" src="assets/mark.svg"><span>Geniza Atlas</span>
       </a>
-      <nav aria-label="Main navigation">
+      <nav id="navigation" aria-label="Main navigation">
         <a href="#atlas" data-nav="atlas">Atlas</a>
         <a href="#chapters" data-nav="chapters">Chapters</a>
         <a href="#entities" data-nav="entities">People &amp; places</a>
         <a href="#catalogue" data-nav="catalogue">Catalogue</a>
         <a href="#sources" data-nav="sources">Sources</a>
       </nav>
-      <span class="hebrew-brand" dir="rtl" lang="he">אטלס הגניזה</span>
+      <button id="find" aria-label="Search the archive" aria-keyshortcuts="Meta+k Control+k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg><span>Search</span><kbd>⌘ K</kbd></button>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
     </div>
   </header>
   <main id="main" class="shell" tabindex="-1"><p class="loading">Opening the atlas…</p></main>

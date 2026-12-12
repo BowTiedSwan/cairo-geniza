@@ -316,7 +316,8 @@ export async function renderArchiveMap(container, { records } = {}) {
   shell.append(metrics, placePickerLabel, mapLayout);
   container.replaceChildren(shell);
 
-  let activePlaceId = null;
+  const placeQuery = new URLSearchParams(location.hash.split('?')[1]).get('place');
+  let activePlaceId = [...matchedByPlace].find(([,group])=>group.place.name===(placeQuery||'Fustat'))?.[0]??null;
   let renderToken = 0;
   let page = 1;
   let filteredPlaces = [];
@@ -444,6 +445,7 @@ export async function renderArchiveMap(container, { records } = {}) {
     mapHost.replaceChildren();
     const mapRecords = filteredPlaces.map(place => ({
       id: `authority:${place.id}`,
+      count: filteredDocs.get(place.id)?.length||0,
       title: `Browse documents at ${place.name}`,
       places: [{ name: place.name, lat: validCoordinates(place)[0], lon: validCoordinates(place)[1] }],
     }));
@@ -458,6 +460,7 @@ export async function renderArchiveMap(container, { records } = {}) {
           placePicker.value = activePlaceId;
           page = 1;
           renderSelectedList();
+          if(innerWidth<=920) listPanel.scrollIntoView({block:'start'});
         },
       });
     } catch (error) {
@@ -467,15 +470,18 @@ export async function renderArchiveMap(container, { records } = {}) {
     if (token !== renderToken) return;
     renderSelectedList();
     const note = el("p", "archive-map__honesty", `${roleEvidenceCount.toLocaleString()} role-labelled place mentions scanned · ${ambiguousMentionCount.toLocaleString()} ambiguous canonical authority-name matches withheld · unmatched or unlocated names are not mapped. Every dot is one gazetteer target.`);
-    mapHost.append(note);
+    mapLayout.after(note);
+    shell.querySelectorAll('.archive-map__honesty').forEach(n=>{if(n!==note)n.remove()});
   }
 
   filterForm.addEventListener("change", update);
   placePicker.addEventListener("change", () => {
     activePlaceId = placePicker.value || null;
+    mapHost.querySelector('.geniza-map')?.selectAnchor?.(`authority:${activePlaceId}`,true);
     page = 1;
     renderSelectedList();
   });
   await update();
+  if(placeQuery&&activePlaceId)mapHost.querySelector('.geniza-map')?.selectAnchor?.(`authority:${activePlaceId}`,true);
   return shell;
 }

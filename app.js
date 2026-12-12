@@ -1,5 +1,8 @@
 import {renderMap} from './map.js';
 import {mountFacsimiles} from './facsimile.js';
+import {mountSearch} from './search.js';
+import {mountPlate} from './plate.js';
+import {enhanceInterior} from './interior.js';
 
 const main = document.querySelector('#main');
 const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -12,11 +15,6 @@ const norm = v => String(v ?? '').normalize('NFKD').replace(/\p{M}+/gu,'').repla
 const safeURL = value => {try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
 const external = (label,url,cls='') => safeURL(url)?`<a class="${esc(cls)}" href="${esc(safeURL(url))}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>`:esc(label);
 async function json(url){const r=await fetch(url);if(!r.ok)throw new Error(`${url}: ${r.status}`);return r.json()}
-const svgPath = {
-  map:'<path d="m2 3 4 2 4-2 4 2v9l-4-2-4 2-4-2zM6 5v9m4-11v9"/>',
-  time:'<path d="M1 8h14M3 5v6m4-9v12m5-9v6"/>',
-};
-const icon=n=>`<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">${svgPath[n]}</svg>`;
 const glyphs=[
   '<path d="M2 32h53M4 28h47M8 27V14h4V9h5v5h5v-4h5v4h5V9h5v5h4V7h5v7h3v14M24 28v-6a4 4 0 0 1 8 0v6M13 18v4m27-4v4M2 35h46"/>',
   '<path d="m8 16 27-9 13 13-27 11zM8 16l22 4 5-13m-5 13 18 0M3 29l15 5 31-10M4 34l13 3 31-9"/><circle cx="31" cy="21" r="3"/>',
@@ -42,30 +40,17 @@ function chapterCard(c,i){
 }
 function readings(rs){return rs.length?`<div class="reading-list">${rs.map(r=>`<a href="${readURL(r)}"><span><small>${esc(r.shelfmark)} · ${esc(r.date.label)}</small><strong>${esc(r.title)}</strong></span><span aria-hidden="true">→</span></a>`).join('')}</div>`:'<p class="empty">No readings match this selection.</p>'}
 function register(rs){return rs.map((r,i)=>`<a class="record-line" href="${readURL(r)}"><span class="num">${pad(i+1)}</span><span><small>${esc(r.date.label)}</small><strong>${esc(r.title)}</strong><small>${esc(r.shelfmark)}</small></span><span class="angle" aria-hidden="true">↗</span></a>`).join('')}
-function timeline(rs){
-  const context=rs.flatMap(r=>r.events.filter(e=>e.dateCE).map(e=>({r,e,year:Number(e.dateCE.slice(0,4))}))).sort((a,b)=>a.year-b.year);
-  const dated=rs.filter(r=>Number.isFinite(r.date.start)&&Number.isFinite(r.date.end));
-  const lo=dated.length?Math.floor(Math.min(...dated.map(r=>r.date.start),...context.map(e=>e.year))/25)*25:0;
-  const hi=dated.length?Math.max(lo+25,Math.ceil(Math.max(...dated.map(r=>r.date.end))/25)*25):0;
-  const x=y=>100*(y-lo)/(hi-lo);
-  return `<div class="timeline"><span class="micro section-label">Chronology / CE</span><h3>When the records were written</h3>${dated.length?`<div class="time-axis"><span>${lo}</span><span>${Math.round((hi+lo)/2)}</span><span>${hi}</span></div>`:''}${context.map(({e,r,year})=>`<a class="time-row context-event" href="${readURL(r)}?tab=evidence"><span class="time-label"><small>EVENT · ${esc(e.place)}</small> ${esc(e.name)}</span><span class="time-track" style="display:block"><i style="left:${Math.min(99,x(year))}%"></i></span></a>`).join('')}${rs.map(r=>`<a class="time-row" href="${readURL(r)}"><span class="time-label">${esc(r.title)} <small>${esc(r.date.label)}</small></span>${dated.includes(r)?`<span class="time-track" style="display:block"><i style="left:${Math.min(99,x(r.date.start))}%;width:${Math.max(.5,x(r.date.end)-x(r.date.start))}%"></i></span>`:''}</a>`).join('')}<p class="small-note">${rs.length?'Bars show possible writing dates. A diamond marks a separately dated historical event. Select either for its evidence.':'No documents match these filters.'}</p></div>`;
-}
+let disposePlate;
 function atlas(params){
   const mode=params.get('view')==='time'?'time':'map',chapter=params.get('chapter')||'',topic=params.get('topic')||'',period=params.get('period')||'';
   const isDated=r=>Number.isFinite(r.date.start)&&Number.isFinite(r.date.end);
   const cs=uniq(records.flatMap(r=>{if(!isDated(r))return ['undated'];const c=[];for(let i=Math.ceil(r.date.start/100);i<=Math.ceil(r.date.end/100);i++)c.push(String(i));return c})).sort((a,b)=>(a==='undated'?1:b==='undated'?-1:Number(a)-Number(b)));
   const rs=records.filter(r=>(!chapter||r.chapterId===chapter)&&(!topic||r.topics.includes(topic))&&(!period||(period==='undated'?!isDated(r):isDated(r)&&r.date.end>=(Number(period)-1)*100+1&&r.date.start<=Number(period)*100))).sort(sortDate);
-  const mapped=rs.filter(r=>r.places.some(p=>Number.isFinite(p.lat)&&Number.isFinite(p.lon))).length;
-  main.innerHTML=`<section class="hero"><div><span class="eyebrow">Cairo Geniza &nbsp;/&nbsp; Digital field atlas</span><h1>A world in fragments.</h1><p>Explore the lives recorded in the Cairo Geniza. Follow a place on the map, then read the document in its original language, modern Hebrew and English.</p></div><div class="edition-stamp"><a href="#chapters"><strong>${pad(chapters.length)}</strong><small class="micro">Chapters</small></a><a href="#catalogue"><strong>${Number(catalogueMeta.documentCount).toLocaleString('en')}</strong><small class="micro">Catalogue records ↗</small></a></div></section>
-  <section class="plate" aria-label="Interactive historical atlas"><div class="plate-bar"><span class="plate-label"><i class="red-dot"></i>Plate 01 <span class="desktop-extra">/ Field atlas</span></span><div class="mode-group" aria-label="Atlas view"><button data-mode="map" aria-pressed="${mode==='map'}">${icon('map')} Map</button><button data-mode="time" aria-pressed="${mode==='time'}">${icon('time')} Timeline</button></div></div>
-  <div class="atlas-grid"><div class="map-zone">${mode==='time'?timeline(rs):`<div class="map-slot" id="map-slot"><p class="loading">Drawing the map…</p></div>`}<div class="plate-caption"><span>${mode==='time'?'Document dates':'Historical places · approximate positions'}</span><span>${mode==='time'?'Common Era':`${mapped} of ${rs.length} documents mapped`}</span></div></div>
-  <aside class="register"><div class="register-head"><span class="micro">Document register</span><h2>On this plate</h2><p>Select a document to open its reading.</p></div><div class="record-list">${rs.length?register(rs):'<p class="empty">No matching records.</p>'}</div><div class="register-foot"><a class="btn-link" href="#archive-map">Map the wider catalogue ↗</a></div></aside></div>
-  <div class="filterline"><span class="field-label">Filter plate</span><select id="f-chapter" aria-label="Filter by chapter">${opt('','All chapters',chapter)}${chapters.map(c=>opt(c.id,`${chNum(c)} · ${c.title}`,chapter)).join('')}</select><select id="f-topic" aria-label="Filter by topic">${opt('','All topics',topic)}${alpha(uniq(records.flatMap(r=>r.topics))).map(t=>opt(t,t,topic)).join('')}</select><select id="f-period" aria-label="Filter by date">${opt('','All writing dates',period)}${cs.map(c=>opt(c,c==='undated'?'Undated':`${(Number(c)-1)*100+1}–${Number(c)*100} CE`,period)).join('')}</select>${chapter||topic||period?'<button id="clear" class="plain-btn">Clear</button>':''}<span class="filter-status">Curated edition · ${rs.length} / ${records.length}</span></div></section>
-  <section><div class="section-head"><div><span class="eyebrow">Reading room</span><h2>The opening chapters</h2></div><a class="btn-link" href="#chapters">View all →</a></div><div class="chapter-grid">${chapters.map(chapterCard).join('')}</div></section>`;
+  const filters=`<select id="f-chapter" aria-label="Filter by chapter">${opt('','All chapters',chapter)}${chapters.map(c=>opt(c.id,`${chNum(c)} · ${c.title}`,chapter)).join('')}</select><select id="f-topic" aria-label="Filter by topic">${opt('','All topics',topic)}${alpha(uniq(records.flatMap(r=>r.topics))).map(t=>opt(t,t,topic)).join('')}</select><select id="f-period" aria-label="Filter by date">${opt('','All writing dates',period)}${cs.map(c=>opt(c,c==='undated'?'Undated':`${(Number(c)-1)*100+1}–${Number(c)*100} CE`,period)).join('')}</select>`;
+  disposePlate=mountPlate(main,{rs,mode,filters,filtered:!!(chapter||topic||period),register,esc,readURL,params});
   main.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setAtlas('view',b.dataset.mode==='map'?'':'time'));
   for(const key of ['chapter','period','topic'])main.querySelector('#f-'+key).onchange=e=>setAtlas(key,e.target.value);
   main.querySelector('#clear')?.addEventListener('click',()=>location.hash=mode==='map'?'atlas':'atlas?view=time');
-  if(mode==='map'){const el=main.querySelector('#map-slot');renderMap(el,rs,{onSelect:navTo}).catch(()=>el.innerHTML='<p class="empty">The map could not load. All records remain available in the register.</p>')}
 }
 function chapterPage(c){
   if(!c){main.innerHTML=intro('Reading room','The opening chapters','These chapters are editorial groupings of surviving documents. Each reading identifies the physical shelfmark and the edition behind it.')+`<div class="chapter-grid">${chapters.map(chapterCard).join('')}</div>`;return}
@@ -102,8 +87,20 @@ function reader(r,params){
   if(tab==='evidence'){panel.innerHTML=evidence(r);return}
   if(tab==='sources'){panel.innerHTML=`<div class="section-head"><h2>Edition &amp; sources</h2></div><div class="citation">${esc(r.edition.citation)}<br>${external('Consult the edition',r.edition.url)}</div><div class="annotation"><h3>What is reproduced</h3><p>${esc(r.edition.scope)} ${esc(r.edition.note)}</p><p>${esc(r.edition.rights)}</p></div>${sourcesList(r.sources)}`;return}
   let mode='all';try{const stored=localStorage.getItem('geniza-reading-view');if(Object.hasOwn(modes,stored))mode=stored}catch{}
+  const passage=Number(params.get('passage')),layer=params.get('layer');
+  if(passage&&!modes[mode].includes(layer))mode='all';
   panel.innerHTML=`<div class="reader-tools"><h2>Parallel reading</h2><label><span class="field-label">Show </span><select id="read-mode" aria-label="Reading columns">${Object.entries({all:'All three texts',translations:'Hebrew + English',original:'Source text only',he:'Modern Hebrew only',en:'English only'}).map(([k,v])=>opt(k,v,mode)).join('')}</select></label></div><p class="reading-note"><strong>${esc(r.edition.scope)}</strong> · ${esc(r.edition.note)} Hebrew and English are AI-assisted project translations, pending scholarly review.</p><div id="passages">${paragraphs(r,mode)}</div><div class="citation">${esc(r.edition.citation)} · ${external('Edition and full source',r.edition.url)}</div>`;
   main.querySelector('#read-mode').onchange=e=>{main.querySelector('#passages').innerHTML=paragraphs(r,e.target.value);try{localStorage.setItem('geniza-reading-view',e.target.value)}catch{}};
+  if(Number.isInteger(passage)&&passage>0&&passage<=r.passages.length){
+    const section=panel.querySelectorAll('.parallel-group')[passage-1];
+    const column=section.querySelectorAll('.reading-col')[modes[mode].indexOf(layer)]||section;
+    column.classList.add('matched-text');
+    requestAnimationFrame(()=>{
+      if(!section.isConnected)return;
+      const jump=panel.querySelector('.folio-jump');if(jump)jump.value=String(passage-1);
+      column.tabIndex=-1;column.focus({preventScroll:true});column.scrollIntoView({block:'start',behavior:'instant'});
+    });
+  }
 }
 const entityKinds={people:'People',places:'Places',topics:'Topics',events:'Events'};
 function groupEntities(kind){
@@ -127,11 +124,15 @@ function sourcesPage(){
   <article class="source-card"><h3>Script is not language</h3><p>Hebrew letters can carry Hebrew, Judeo-Arabic or another language. The source layer follows a named edition. Modern Hebrew and English are translations, not letter-by-letter substitutions. The two translations are editorial drafts.</p></article>
   <article class="source-card"><h3>Evidence has a scope</h3><p>A letter’s writing date may differ from the date of the event it recalls. The map includes a place only with a documented role. Independent chronicles can support the wider event without confirming private details such as kinship or a payment.</p></article>
   <article class="source-card"><h3>Fragments stay fragmentary</h3><p>Brackets, gaps and uncertain readings belong to the cited edition. Reading coverage states whether a witness, a side or a selected passage is presented. A source link leads to the full available edition.</p></article>
-  <article class="source-card"><h3>Credits travel with the source</h3><p>Image, catalogue and edition rights can differ even on the same record. Consult the holding library and the item credits before reusing a scan. Map outlines: ${external('Natural Earth','https://www.naturalearthdata.com/')} (public domain); type: Fraunces and Frank Ruhl Libre (SIL OFL).</p></article></div>`;
+  <article class="source-card"><h3>Credits travel with the source</h3><p>Image, catalogue and edition rights can differ even on the same record. Consult the holding library and the item credits before reusing a scan. Type: Instrument Serif, DM Sans, Fraunces and Frank Ruhl Libre (SIL OFL).</p></article>
+  <article class="source-card"><h3>Reading the terrain</h3><p>Relief: ${external('Mapzen terrain tiles','https://github.com/tilezen/joerd/blob/master/docs/attribution.md')} via AWS Open Data; outlines: ${external('Natural Earth','https://www.naturalearthdata.com/')}. Modern geography and exaggerated heights provide orientation. The illustrated cities are symbolic. Dotted lines connect places in the same documents, not verified routes.</p></article></div>`;
 }
 function notFound(){setTitle('Not found');main.innerHTML=intro('Index','Record not found','This link does not identify a record in the local edition.')+'<a class="btn-link" href="#atlas">Back to the atlas →</a>'}
 async function route(){
   const token=++run,{parts:[part,id,name],params}=routeParts();
+  disposePlate?.();disposePlate=null;
+  document.body.dataset.page=part;
+  menu.setAttribute('aria-expanded','false');
   const active=({read:'chapters',chapter:'chapters',holdings:'sources',authorities:'entities','archive-map':'atlas'}[part]||part);
   for(const a of document.querySelectorAll('[data-nav]')){if(a.dataset.nav===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
   setTitle(({atlas:'',chapters:'Reading room',entities:'People & places',catalogue:'Catalogue',sources:'Sources',authorities:'Authority index',holdings:'Holding inventories'})[part]);
@@ -149,13 +150,19 @@ async function route(){
     }
     else if(['catalogue','holdings','authorities'].includes(part)){const holder=document.createElement('section');main.replaceChildren(holder);holder.innerHTML='<p class="loading">Opening the index…</p>';if(part==='catalogue'){const m=await import('./document-desk.js');if(token===run)await m.renderCatalogue(holder,{records,query:params.get('q')||''})}else{const m=await import('./discovery.js');if(token===run)await m.discovery(holder,part,params,{records,renderMap,esc,enc,norm,intro,external,readURL})}}
     else notFound();
+    if(token===run&&part!=='atlas')enhanceInterior(main,part,records,chapters);
   }catch(e){if(token!==run)return;console.error(e);main.innerHTML=`<p class="warn">This view could not be opened. ${esc(e.message)}</p><a href="#atlas">Return to atlas</a>`}
 }
 let last='';
 function navigate(){const {parts}=routeParts(),page=parts.join('/');if(last!==page){window.scrollTo({top:0,behavior:'instant'});if(last)main.focus({preventScroll:true})}last=page;route()}
 document.querySelector('.skip').onclick=e=>{e.preventDefault();main.focus()};
+const menu=document.querySelector('#menu');
+menu.onclick=()=>menu.setAttribute('aria-expanded',menu.getAttribute('aria-expanded')!=='true');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.setAttribute('aria-expanded','false')});
+document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.setAttribute('aria-expanded','false')});
 try{
   const [ch,ss,meta]=await Promise.all([json('data/chapters/index.json').then(files=>Promise.all(files.map(f=>json('data/chapters/'+f)))),json('data/sources.json'),json('data/catalog-meta.json')]);chapters=ch;sources=ss;catalogueMeta=meta;
   for(const c of chapters){for(const r of c.records){r.chapterId=c.id;records.push(r)}}
+  mountSearch(document.querySelector('#find'),{records,chapters});
   window.addEventListener('hashchange',navigate);navigate();
 }catch(e){console.error(e);main.innerHTML='<p class="warn">The edition could not be loaded. Reload the page, or consult the <a href="https://github.com/BowTiedSwan/cairo-geniza">project repository</a> for offline access.</p>'}

@@ -24,7 +24,9 @@ Requires Python 3.9+ and a current browser; the web interface has no build step,
 
 These are complete presentations of the **surviving text in the cited editions**, not reconstructed complete originals. The 36 aligned passage groups contain new, AI-assisted modern Hebrew and English renderings. Source-language text, line breaks, gaps, uncertain names and editorial interventions remain visible. A [second editorial check](research_notes/Cairo%20Geniza%20archive%20guide/editorial-review.md) is documented; a specialist has not signed off on these translations.
 
-The [historical atlas](https://cairo-geniza.vercel.app/#atlas) plots places associated with the edited documents. Click a numbered place to see each record and **why** it appears there; a findspot, a destination, and a reported event are different claims. Switch to **Timeline** or filter by chapter, topic or possible writing date. In a reading, select **Historical evidence** to follow a relationship to its source. [People & places](https://cairo-geniza.vercel.app/#entities) links recurring individuals across the readings without treating every shared name as a match.
+The [historical atlas](https://cairo-geniza.vercel.app/#atlas) plots places associated with the edited documents. Click an illustrated city to see each record and **why** it appears there; a findspot, a destination, and a reported event are different claims. Drag, pinch or use the arrow and +/− keys to explore. Use the layers control to change perspective, the framing control to see all nine places and the compass to reset. Dotted lines indicate places in a shared text, not proven itineraries. The relief uses modern [Mapzen elevation and Natural Earth geography](assets/geography-README.txt), with exaggerated heights and symbolic illustrations.
+
+**⌘K / Ctrl+K** searches the edited texts in three languages, names, subjects, shelfmarks and wider catalogue metadata. In the [timeline](https://cairo-geniza.vercel.app/#atlas?view=time), move between scenes with the arrows or swipe. Open **All centuries** to explore the 7,046 records with standardized date bounds. In a reading, select **Historical evidence** to follow a relationship to its source. [People & places](https://cairo-geniza.vercel.app/#entities) links recurring individuals across the readings without treating every shared name as a match.
 
 ## How much of the archive is here?
 
@@ -44,6 +46,9 @@ There is **no verified single download of every Cairo Geniza fragment, image and
 
 ```sh
 python3 scripts/validate.py              # cross-check metadata, text layers, image inventory and catalogue
+node scripts/build_public.mjs            # assemble only the browser-facing files in dist/
+python3 scripts/prepare_relief.py        # optional terrain rebuild; requires numpy, scipy, Pillow
+python3 scripts/build_cities.py          # regenerate the six illustrated city symbols
 python3 scripts/build_catalog.py         # public pinned PGP metadata + matching text-file locators
 python3 scripts/build_authorities.py     # people/place authority snapshots
 python3 scripts/import_cambridge.py      # refresh the Cambridge collection locator index, not its images

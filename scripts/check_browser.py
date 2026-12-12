@@ -18,16 +18,47 @@ def main():
         errors=[]
         p.on("pageerror",lambda e: errors.append(str(e)))
         p.goto(args.url)
-        expect(p.locator(".geniza-map__marker")).to_have_count(9)
-        expect(p.locator(".record-line")).to_have_count(4)
-        # All pilot markers must be in the actual visible frame.
-        assert p.locator(".geniza-map__canvas").evaluate("""svg=>{
-          const box=svg.getBoundingClientRect();return [...svg.querySelectorAll('.geniza-map__marker')].every(m=>{
-            const r=m.getBoundingClientRect();return r.left>=box.left&&r.right<=box.right&&r.top>=box.top&&r.bottom<=box.bottom});
-        }""")
+        expect(p.locator(".city")).to_have_count(9)
+        p.evaluate("document.fonts.ready")
+        p.evaluate("Promise.all(Array.from(document.querySelectorAll('.field img'),im=>im.decode()))")
+        p.evaluate("Promise.allSettled(document.getAnimations().filter(a=>a.effect.getTiming().iterations!==Infinity).map(a=>a.finished))")
         if args.screenshots:p.screenshot(path=args.screenshots/"atlas-desktop.png",full_page=True)
+        p.locator(".city.jerusalem").click()
+        expect(p.locator(".folio-item")).to_contain_text("Home of the captives")
+        p.get_by_role("button",name="Close documents").click()
+        p.emulate_media(reduced_motion="reduce")
+        p.get_by_role("button",name="Show all places").click()
+        def all_places_in_frame():
+            return p.locator(".field").evaluate("""el=>{
+              const box=el.getBoundingClientRect();return [...el.querySelectorAll('.city span')].every(m=>{
+                const r=m.getBoundingClientRect();return r.width>0&&r.left>=box.left&&r.right<=box.right&&r.top>=box.top&&r.bottom<=box.bottom});
+            }""")
+        assert all_places_in_frame()
+        p.locator('[data-tool=tilt]').click()
+        expect(p.locator('[data-tool=tilt]')).to_have_attribute("aria-pressed","false")
+        p.get_by_role("button",name="Reset map").click()
+        p.keyboard.press("Meta+k")
+        search=p.locator('dialog[open] [role=combobox]')
+        search.fill("סירופ ורדים")
+        expect(p.locator('#gs-results')).to_contain_text("Rose syrup")
+        search.press("Enter")
+        expect(p.locator('.matched-text')).to_contain_text('סירופ ורדים')
+        p.keyboard.press("Control+k")
+        search.fill("PGPID 444")
+        expect(p.locator("#gs-results [role=option]").first).to_be_visible(timeout=25000)
+        search.press("Enter")
+        expect(p.locator(".desk-row").first.locator(".desk-id")).to_contain_text("PGP 444",timeout=20000)
+        p.goto(args.url+"#atlas")
         p.get_by_role("button",name="Timeline",exact=True).click()
         expect(p.locator(".context-event")).to_contain_text("1099")
+        p.keyboard.press("ArrowRight")
+        expect(p.locator(".exhibit h1")).to_contain_text("1100")
+        p.get_by_role("button",name="All centuries").click()
+        expect(p.locator(".histogram button")).to_have_count(12)
+        p.locator(".era-result a").click()
+        expect(p.locator('input[name=from]')).to_have_value('1101')
+        expect(p.locator('.pager').first).to_contain_text('2,846')
+        p.goto(args.url+"#atlas?view=time")
         p.locator(".context-event").click()
         expect(p.locator("#reader-panel")).to_contain_text("Gesta Francorum")
         p.get_by_role("button",name="Read the text").click()
@@ -35,11 +66,11 @@ def main():
         p.get_by_label("Reading columns").select_option("he")
         expect(p.locator("#passages [lang=he][dir=rtl]")).to_have_count(20)
         p.goto(args.url+"#atlas?chapter=03")
-        expect(p.locator(".record-line")).to_have_count(2)
-        p.locator(".geniza-map__marker").first.focus()
+        expect(p.locator(".city")).to_have_count(1)
+        p.locator(".city").first.focus()
         p.keyboard.press("Enter")
-        expect(p.locator(".geniza-map__choice .geniza-map__record")).to_have_count(2)
-        p.locator(".geniza-map__record").first.click()
+        expect(p.locator(".folio-item")).to_have_count(2)
+        p.locator(".folio-item").first.click()
         p.get_by_role("button",name="Manuscript images").click()
         expect(p.locator(".facsimile-image")).to_be_visible()
         assert p.locator(".facsimile-image").evaluate("img=>img.naturalWidth>100")
@@ -58,8 +89,9 @@ def main():
         p.get_by_role("button",name="Reset",exact=True).click()
         p.locator("select[name=available]").select_option("local")
         expect(p.locator(".desk-row")).to_have_count(4)
-        p.goto(args.url+"#archive-map")
+        p.goto(args.url+"#archive-map?place=Jerusalem")
         expect(p.locator(".archive-map__metrics")).to_contain_text("5,909",timeout=20000)
+        expect(p.locator(".archive-map__list-head")).to_contain_text("Jerusalem")
         expect(p.locator(".geniza-map__marker")).not_to_have_count(0)
         p.get_by_label("Writing date from year CE").fill("2500")
         p.get_by_label("Writing date from year CE").press("Tab")
@@ -67,9 +99,16 @@ def main():
         for width in [390,320]:
             p.set_viewport_size({"width":width,"height":844})
             p.goto(args.url+"#atlas")
-            expect(p.locator(".geniza-map__marker")).to_have_count(9)
+            expect(p.locator(".city")).to_have_count(9)
             assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"),f"horizontal overflow: {width}"
             if args.screenshots and width==390:p.screenshot(path=args.screenshots/"atlas-mobile.png",full_page=True)
+            p.get_by_role("button",name="Show all places").click()
+            assert all_places_in_frame(),f"offscreen city label at {width}"
+            p.get_by_role("button",name="Timeline",exact=True).click()
+            expect(p.locator(".exhibit .folio-art svg")).to_be_visible()
+            p.get_by_role("button",name="Next moment").click()
+            expect(p.locator(".exhibit h1")).to_contain_text("1100")
+            assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
         p.goto(args.url+"#read/david-to-moses")
         p.get_by_label("Reading columns").select_option("all")
         expect(p.locator(".parallel-group")).to_have_count(12)
@@ -77,7 +116,7 @@ def main():
         assert p.request.get(args.url+".research-cache/facsimiles/inventory.json").status==404
         assert not errors,errors
         browser.close()
-    print("Passed: atlas geometry/filters, timeline evidence, parallel texts, local facsimile, shared person, both holding indexes, authorities, catalogue link, broader map, mobile layout and cache isolation.")
+    print("Passed: atlas geometry, city selection, perspective, keyboard search, timeline and century filters, parallel texts, facsimile, shared person, inventories, authorities, catalogue, wider map, mobile and cache isolation.")
 
 
 if __name__=="__main__":

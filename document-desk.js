@@ -57,6 +57,8 @@ export async function renderCatalogue(container,{records=[],query=''}={}){
   foot.innerHTML=`Metadata: ${link('Princeton Geniza Project',meta.snapshot.commitUrl)} · ${link('CC BY-NC 4.0',meta.license.url)}. ${nf.format(meta.documentsWithTextFiles)} catalogue IDs link to files in the ${link('pinned text repository',meta.textRepository.commitUrl)}. Topic and language coverage varies. Name search matches descriptions; it does not establish identity.`;
   container.append(foot);
   const q=form.querySelector('#desk-q'),ctrl=k=>form.elements.namedItem(k);let matched=[],page=0,timer;
+  const dates=new URLSearchParams(location.hash.split('?')[1]);
+  for(const key of ['from','to'])ctrl(key).value=dates.get(key)||'';
   function filter(){
     const raw=q.value.trim(), terms=fold(raw).split(/\s+/).filter(Boolean),sch=compact(raw);
     const id=/^(?:pgp(?:id)?[\s:#-]*)?(\d+)$/i.exec(raw)?.[1];
@@ -97,7 +99,11 @@ export async function renderCatalogue(container,{records=[],query=''}={}){
     });
   }
   form.onsubmit=e=>{e.preventDefault();filter()};
-  form.oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{if(container.isConnected){const value=q.value.trim();history.replaceState(null,'','#catalogue'+(value?'?q='+encodeURIComponent(value):''));filter()}},120)};
+  form.oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{if(container.isConnected){
+    const params=new URLSearchParams();
+    for(const [key,value] of [['q',q.value.trim()],['from',ctrl('from').value],['to',ctrl('to').value]])if(value)params.set(key,value);
+    history.replaceState(null,'','#catalogue'+(params.size?'?'+params:''));filter()
+  }},120)};
   form.onreset=e=>{e.preventDefault();for(const el of form.querySelectorAll('select,input'))el.value='';history.replaceState(null,'','#catalogue');filter()};
   filter();
 }
