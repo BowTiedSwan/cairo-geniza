@@ -39,8 +39,9 @@ export function mountPlate(main,{rs,mode,filters,filtered,register,esc,readURL,p
       <div class="mist"></div><div class="cities"></div></div>
       <div class="invitation"><span class="rubric">The Cairo Geniza</span>
       <h1>A world in<br><em>fragments.</em></h1>
-      <p>Explore the letters, lives and journeys of the medieval Mediterranean through the documents of the Cairo Geniza.</p>
+      <p>${filtered?`${rs.length} matching ${rs.length===1?'document':'documents'} · ${places.size?`${places.size} mapped ${places.size===1?'place':'places'}`:'No recorded location. Open the documents or switch to Timeline.'}`:'Explore the letters, lives and journeys of the medieval Mediterranean through the documents of the Cairo Geniza.'}</p>
       <button class="ink-btn" id="browse">Explore documents ${icon('arrow')}</button></div>
+      <button class="map-register glass">${icon('book')} Documents · ${rs.length}</button>
       <button class="north" title="Reset map" aria-label="Reset map">${rose}</button>
       <div class="tools"><div class="glass">${button('in','Zoom in','plus')}${button('out','Zoom out','minus')}</div>
       <div class="glass">${button('tilt','Toggle perspective','layers')}${button('fit','Show all places','expand')}</div></div>
@@ -71,9 +72,8 @@ export function mountPlate(main,{rs,mode,filters,filtered,register,esc,readURL,p
     const docs=place?place.items.map(({record,role})=>`<a class="folio-item" href="${readURL(record)}"><small>${esc(record.date.label)}</small><strong>${esc(record.title)} ${icon('up')}</strong><p>${esc(role)}</p></a>`).join(''):register(rs);
     drawer.innerHTML=`<div class="drawer-top"><span class="rubric">${place?'Place index':'Reading room'}</span>${button('dismiss','Close documents','close')}</div>
       <h2>${esc(place?.name||'The documents')}</h2>
-      ${place?`<span class="folio-meta">${place.lat.toFixed(2)}° N &nbsp; ${place.lon.toFixed(2)}° E · ${place.items.length} reading${place.items.length===1?'':'s'}</span>`:
-      `<div class="city-index">${[...places.keys()].sort().map(n=>`<button>${esc(n)}</button>`).join('')}</div>`}
-      <div class="folio-scroll">${docs||'No readings match these filters.'}</div>
+      ${place?`<span class="folio-meta">${place.lat.toFixed(2)}° N &nbsp; ${place.lon.toFixed(2)}° E · ${place.items.length} reading${place.items.length===1?'':'s'}</span>`:''}
+      <div class="folio-scroll">${place?'':`<div class="city-index">${[...places.keys()].sort().map(n=>`<button>${esc(n)}</button>`).join('')}</div>`}${docs||'No readings match these filters.'}</div>
       <a class="folio-more" href="${place?'#archive-map?place='+encodeURIComponent(place.name):'#chapters'}">${place?'See this place in the wider atlas':'Explore all chapters'} ${icon('arrow')}</a>`;
     drawer.hidden=false;frame.classList.add('has-folio');
     drawer.querySelectorAll('.city-index button').forEach(b=>b.onclick=()=>show(places.get(b.textContent)));
@@ -89,10 +89,11 @@ export function mountPlate(main,{rs,mode,filters,filtered,register,esc,readURL,p
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&(!options.hidden||!drawer.hidden))close(true)},{signal});
   frame.addEventListener('pointerdown',e=>{if(!e.target.closest('.folio,.options,.cockpit,.city'))close()});
   if(map){
-    $('#browse').onclick=()=>show();
+    $('#browse').onclick=$('.map-register').onclick=()=>show();
     ({focusPlace,reset}=landscape(frame,places,show,signal));
     $('.north').onclick=$('.return').onclick=()=>{close();reset()};
     if(params.get('place')&&places.has(params.get('place')))show(places.get(params.get('place')));
+    else if(filtered&&places.size)$('[data-tool=fit]').click();
   }else chronology($('.chronicle'),{rs,esc,readURL,icon,signal});
   return ()=>lifecycle.abort();
 }
@@ -112,15 +113,20 @@ function landscape(frame,places,show,signal){
     const el=document.createElement('span');el.className=style;el.textContent=text;sea.append(el);
     return {el,x,y:merc(y)};
   });
-  const links=[['Alexandria','Ascalon',-.22],['Fustat','Ascalon',.10],['Jerusalem','Antioch',.13],['Fustat','Alexandria',-.1],['Fustat','Qūṣ',.16],['Qūṣ','ʿAydhāb',-.13],['ʿAydhāb','Dahlak',-.1]].filter(([a,b])=>places.has(a)&&places.has(b));
+  const links=[['Alexandria','Ascalon',-.22],['Fustat','Ascalon',.10],['Jerusalem','Antioch',.13],['Fustat','Alexandria',-.1],['Fustat','Qūṣ',.16],['Qūṣ','ʿAydhāb',-.13],['ʿAydhāb','Dahlak',-.1],['al-Mahdiyya','Alexandria',-.1],['Sfax','Alexandria',.11]].filter(([a,b])=>places.get(a)?.items.some(i=>places.get(b)?.items.some(j=>j.record===i.record)));
   $('.connections').innerHTML=links.map(()=>'<path/>').join('');
   const paths=[...frame.querySelectorAll('.connections path')];
-  for(const p of places.values()){
+  // Give the illustrated landmarks first choice of space; smaller labels
+  // fan out around the densely documented towns of the Nile Delta.
+  const landmarks=new Set([...Object.keys(art),'Luxor','Qūṣ']);
+  const ordered=[...places.values()].sort((a,b)=>Number(landmarks.has(b.name))-Number(landmarks.has(a.name)));
+  for(const p of ordered){
     const b=document.createElement('button');p.node=b;
-    b.className=`city ${art[p.name]||'town'}`;
+    p.minor=!landmarks.has(p.name);
+    b.className=`city ${art[p.name]||'town'}${p.minor?' minor':''}`;
     b.setAttribute('aria-label',`${p.name} · ${p.items.length} document${p.items.length>1?'s':''}`);
     b.innerHTML=`<img draggable="false" src="assets/cities/${art[p.name]||'town'}.svg" alt=""><span></span><i></i>`;
-    b.querySelector('span').textContent=p.name;b.onclick=()=>show(p);
+    b.querySelector('span').textContent=p.name==='Madīnat al-Fayyūm'?'Fayyūm':p.name;b.onclick=()=>show(p);
     b.onfocus=()=>{if(b.matches(':focus-visible')&&(p.x<60||p.x>w-55||p.y<65||p.y>h-65||home&&p.x<w*.4))focusPlace(p,false)};
     cities.append(b);
   }
@@ -152,7 +158,8 @@ function landscape(frame,places,show,signal){
     for(const {el,x,y} of labels){
       const [px,py]=project(x,y);el.style.left=px+'px';el.style.top=py+'px';
     }
-    for(const p of places.values()){
+    const occupied=[];
+    for(const p of ordered){
       const [x,y]=project(p.lon,merc(p.lat));
       p.x=x;p.y=y;
       const pair=p.name==='Ascalon'&&places.has('Jerusalem')?-1:p.name==='Jerusalem'&&places.has('Ascalon')?1:0;
@@ -160,10 +167,32 @@ function landscape(frame,places,show,signal){
       const dx=pair?pair*Math.max(0,Math.min(68,Math.max(fitted&&small?23:39,w*.043))-sx*.27):south*Math.max(0,Math.min(52,Math.max(34,w*.04))-sx*.06);
       const dy=pair===1?-Math.min(35,Math.max(26,w*.024)):pair===-1?Math.min(30,w*.05):0;
       const west=p.name==='Alexandria'&&places.has('Fustat')?clamp((small?76:Math.min(165,w*.13))-sx*1.35,0,small?12:42) : 0;
-      p.node.style.transform=`translate(${x+dx-west}px,${y+dy}px)`;
-      p.node.hidden=home && y>h;
+      p.node.hidden=home && (p.minor||y>h);
+      let u=x+dx-west,v=y+dy;
+      if(!home){
+        const compact=fitted&&small;
+        const half=p.node.querySelector('span').textContent.length*(small?2.9:3.6)+(small?8:15);
+        const above=p.minor||compact?4:Math.max(28,size*60);
+        const right=w-(small?58:115)-half;
+        if(compact){u=x;v=y}
+        if(fitted||p.minor&&x>0&&x<w&&y>0&&y<h){
+          u=clamp(u,half+5,right);
+          v=clamp(v,above+73,h-135);
+          let score=Infinity,bx=u,by=v;
+          for(let row=-8;row<=8;row++)for(let col=-5;col<=5;col++){
+            const X=u+col*24,Y=v+row*(compact?27:30),cost=col*col+row*row*1.6;
+            if(cost>=score||X<half+4||X>right||Y<above+70||Y>h-125)continue;
+            const below=compact?21:27;
+            if(occupied.some(o=>Math.abs(X-o.x)<half+o.half+2&&Y-above<o.y+below&&Y+below>o.y-o.above))continue;
+            score=cost;bx=X;by=Y;
+          }
+          u=bx;v=by;
+        }
+        occupied.push({x:u,y:v,half,above});
+      }
+      p.node.style.transform=`translate(${u}px,${v}px)`;
       const leader=p.node.querySelector('i');
-      leader.style.width=Math.hypot(dx-west,dy)+'px';leader.style.transform=`rotate(${Math.atan2(-dy,west-dx)}rad)`;
+      leader.style.width=Math.hypot(u-x,v-y)+'px';leader.style.transform=`rotate(${Math.atan2(y-v,x-u)}rad)`;
     }
     links.forEach(([a,b,bend],i)=>{
       const {x,y}=places.get(a),{x:X,y:Y}=places.get(b);
@@ -198,8 +227,12 @@ function landscape(frame,places,show,signal){
     move({...cam,sx:cam.sx*scale,sy:cam.sy*scale,cx:cam.cx+(x-w/2)*(1-1/scale)/cam.sx,cy:cam.cy+(y-h/2)*(1-1/scale)/cam.sy},false,animate);
   }
   function allPlaces(){
-    const sx=Math.min((w-145)/10.5,(h-170)/15),sy=(h-235)/23.1;
-    return {sx:Math.max(w/55,sx),sy,cx:35.05+(small?10/sx:0),cy:merc(26.65)+22/sy,tilt:1};
+    if(!ordered.length)return start();
+    const xs=ordered.map(p=>p.lon),ys=ordered.map(p=>merc(p.lat));
+    const left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
+    const sx=clamp((w-180)/Math.max(1,right-left),w/55,135);
+    const sy=clamp((h-270)/Math.max(1,bottom-top),h/51,Math.max(h/51,sx*(small?1.5:.75)));
+    return {sx,sy,cx:(left+right)/2+22/sx,cy:(top+bottom)/2+14/sy,tilt:1};
   }
   tool('fit').onclick=()=>{
     move(allPlaces());fitted=true;frame.classList.add('fitted');if(reduced.matches)draw();

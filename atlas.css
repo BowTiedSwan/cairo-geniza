@@ -183,8 +183,8 @@ body[data-page=atlas] main{width:100%;margin:0}
 .distant-view .city.fustat img{width:44px}
 .is-time{background:var(--paper)}
 .chronicle{--sky:#f0d7b4;height:100%;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) 132px;padding-bottom:calc(var(--pad) + 86px)}
-.chronicle[data-chapter="02"]{--sky:#dbe4d9}
-.chronicle[data-chapter="03"]{--sky:#efe1b9}
+.chronicle:is([data-chapter="02"],[data-chapter="06"],[data-chapter="08"]){--sky:#dbe4d9}
+.chronicle:is([data-chapter="03"],[data-chapter="05"]){--sky:#efe1b9}
 .exhibit{position:relative;overflow:hidden;background:var(--sky);display:flex;align-items:center;isolation:isolate}
 .exhibit .folio-art{position:absolute;bottom:0;right:0;width:76%;height:100%;z-index:-2;animation:folio-in .4s ease-out;mask-image:linear-gradient(90deg,transparent 0%,black 36%)}
 .exhibit .folio-art svg{position:absolute;right:0;bottom:0;width:100%;height:auto;max-height:100%;display:block}
@@ -197,8 +197,8 @@ body[data-page=atlas] main{width:100%;margin:0}
 .exhibit h2{font-size:clamp(35px,3.8vw,78px);letter-spacing:-.03em;line-height:1.04}
 .exhibit p{font:16px/1.53 var(--sans);max-width:410px;margin:12px 0 22px;text-wrap:pretty}
 .ribbon{display:flex;justify-content:space-between;align-items:center;gap:4vw;padding:0 5.5vw}
-.ticks{display:flex;position:relative;flex:1;overflow-x:auto;scrollbar-width:none;background:linear-gradient(#81705588,#81705588) 0 44%/100% 1px no-repeat}
-.ticks button{min-width:120px;flex:1;display:grid;justify-items:center;gap:10px;position:relative;padding:6px 0 18px;font:500 13px var(--sans);color:var(--muted)}
+.ticks{display:flex;position:relative;flex:1;overflow-x:auto;scrollbar-width:none;background:linear-gradient(#81705588,#81705588) 0 50px/100% 1px no-repeat}
+.ticks button{min-width:175px;flex:1;display:grid;align-content:start;justify-items:center;gap:10px;position:relative;padding:6px 7px;font:500 13px var(--sans);color:var(--muted);text-wrap:balance}
 .ticks button:before{content:"";width:9px;height:9px;border-radius:20px;box-shadow:0 0 0 4px var(--paper);background:#ab9e85}
 .ticks strong{font:400 30px/1 var(--serif);order:-1}
 .ticks button[aria-pressed=true],.ticks button:hover{color:var(--red)}
@@ -237,8 +237,8 @@ body[data-page=atlas] main{width:100%;margin:0}
   .exhibit h1{font-size:clamp(68px,10svh,97px);margin:6px 0}
   .exhibit h2{font-size:36px}.exhibit p{font-size:14px;line-height:1.4;margin:8px 0 15px}
   .exhibit .ink-btn{font-size:13px;padding:10px 16px}
-  .ticks button{font-size:11px;min-width:110px}.ticks strong{font-size:24px}
-  .ticks{background-position-y:42%}
+  .ticks button{font-size:11px;min-width:134px}.ticks strong{font-size:24px}
+  .ticks{background-position-y:44px}
   .playback{gap:4px}.playback button{width:34px;height:34px}
   .long-view{bottom:88px;font-size:12px}
   .histogram button{font-size:9px;min-width:0}.histogram span{writing-mode:vertical-rl}
@@ -273,3 +273,29 @@ body[data-page=atlas] main{width:100%;margin:0}
 }
 @keyframes tide{from{translate:-3px 1px;rotate:-2deg}to{translate:4px -3px;rotate:1deg}}
 @keyframes unfold{from{stroke-dashoffset:65;opacity:0}to{stroke-dashoffset:0;opacity:.85}}
+.exhibit h1.date-range{font-size:min(8vw,13vh);white-space:nowrap}
+.map-register{display:none}
+.navigating:not(.has-folio) .map-register{position:absolute;display:flex;align-items:center;gap:7px;top:var(--pad);left:calc(var(--pad) + 145px);height:44px;padding:0 16px;font:550 14px var(--sans);border-radius:24px;z-index:3}
+.city-index{margin-bottom:14px}
+.city.minor img{display:none}
+.city.minor span,.fitted .city span{font-size:11px;padding:4px 7px;transform:translateX(-50%)}
+.fitted .city img{max-width:60px}
+.fitted .labels{display:none}
+.city.minor i{background:#713e2994}
+.city.minor span{top:13px}
+@media(max-width:740px){
+  .exhibit h1.date-range{font-size:min(17vw,9svh)}
+  .navigating:not(.has-folio) .map-register{left:135px;font-size:12px;padding:0 10px;height:38px}
+  .theatre.navigating .return{padding:0 12px;font-size:12px;height:38px}
+  .navigating .north{width:53px;top:12px}
+  .fitted .city span,.city.minor span{font-size:10px;padding-inline:5px}
+  .fitted .city img{display:none}
+  .fitted .field .city span{top:12px;transform:translateX(-50%)}
+  .fitted .field .city i:after{display:none}
+  .fitted .city i,.city.minor i{z-index:-1}
+  .fitted .city span{z-index:2}
+}
+@media(max-width:355px){
+  .navigating:not(.has-folio) .map-register{left:129px}
+  .map-register svg{display:none}
+}

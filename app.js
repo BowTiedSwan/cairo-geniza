@@ -10,7 +10,7 @@ const enc = encodeURIComponent;
 const pad = n => String(n).padStart(2,'0');
 const uniq = xs => [...new Set(xs.filter(Boolean))];
 const alpha = xs => xs.sort((a,b)=>a.localeCompare(b));
-const sortDate = (a,b) => (a.date.start ?? Infinity)-(b.date.start ?? Infinity) || a.title.localeCompare(b.title);
+const sortDate = (a,b) => (a.date.start ?? Infinity)-(b.date.start ?? Infinity) || (a.date.end ?? Infinity)-(b.date.end ?? Infinity);
 const norm = v => String(v ?? '').normalize('NFKD').replace(/\p{M}+/gu,'').replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/g,'').toLowerCase().trim();
 const safeURL = value => {try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
 const external = (label,url,cls='') => safeURL(url)?`<a class="${esc(cls)}" href="${esc(safeURL(url))}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>`:esc(label);
@@ -53,9 +53,10 @@ function atlas(params){
   main.querySelector('#clear')?.addEventListener('click',()=>location.hash=mode==='map'?'atlas':'atlas?view=time');
 }
 function chapterPage(c){
-  if(!c){main.innerHTML=intro('Reading room','The opening chapters','These chapters are editorial groupings of surviving documents. Each reading identifies the physical shelfmark and the edition behind it.')+`<div class="chapter-grid">${chapters.map(chapterCard).join('')}</div>`;return}
+  if(!c){main.innerHTML=intro('Reading room','The edited chapters',`${records.length} documents in ${chapters.length} chapters. Read each scholarly transcription alongside modern Hebrew and English, with links to the manuscript and evidence.`)+`<div class="chapter-grid">${chapters.map(chapterCard).join('')}</div>`;return}
   setTitle(c.title);
-  main.innerHTML=`<a class="back-link" href="#chapters">← Reading room</a>${intro(`Chapter ${chNum(c)}${c.kicker?' / '+c.kicker:''}`,c.title,c.description)}${readings(c.records)}<a class="btn-link mini-atlas" href="#atlas?chapter=${enc(c.id)}">Locate this chapter on the map →</a>`;
+  const mapped=c.records.some(r=>r.places.some(p=>Number.isFinite(p.lat)&&Number.isFinite(p.lon)));
+  main.innerHTML=`<a class="back-link" href="#chapters">← Reading room</a>${intro(`Chapter ${chNum(c)}${c.kicker?' / '+c.kicker:''}`,c.title,c.description)}${readings(c.records)}<a class="btn-link mini-atlas" href="#atlas?chapter=${enc(c.id)}${mapped?'':'&view=time'}">${mapped?'Locate this chapter on the map':'See this chapter on the timeline'} →</a>`;
 }
 const personRef=(r,name)=>r.people.some(p=>p.name===name)?`<a href="${entityURL('people',name)}">${esc(name)}</a>`:esc(name);
 function edgeReading(r,x){

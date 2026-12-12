@@ -48,6 +48,7 @@ def main():
     ids, pgpids, chapter_ids = set(), set(), set()
     chapters = load("chapters/index.json")
     totals = [0,0]
+    translations = {}
     for file in chapters:
         ch = load("chapters/"+file)
         check(ch["id"] not in chapter_ids, file, "duplicate chapter id")
@@ -62,22 +63,45 @@ def main():
                 pgpids.add(r["pgpid"])
             start,end = r["date"]["start"],r["date"]["end"]
             check((start is None and end is None) or (isinstance(start,int) and isinstance(end,int) and start<=end), key, "invalid date envelope")
-            for f in ("shelfmark","language","genre","summary"):
+            for f in ("title","shelfmark","language","genre","summary"):
                 check(r[f],key,"missing "+f)
+            check(r["date"]["label"] and r["date"]["basis"],key,"date needs a label and evidence")
             ed = r["edition"]
             check(all(ed.get(f) for f in ["scope","citation","rights","note"]) and url(ed["url"]),key,"incomplete edition provenance")
+            row = by_id.get(r["pgpid"])
+            if row:
+                files = {t["url"].split("/")[-1] for t in row["texts"] if t["kind"]=="transcription" and t["format"]=="txt"}
+                check(ed.get("file") in files,key,"missing or mismatched transcription file")
+            if ch["id"] not in ("01","02","03"):
+                check(all(r.get("timeline",{}).get(k) for k in ("year","title","place","copy")),key,"incomplete timeline caption")
+                check(row and r["images"] and all(im.get("manifest") in row["iiif"] for im in r["images"]),key,"unmatched image manifest")
+                if row and row["dateRange"]:
+                    check(row["dateRange"]=={"start":start,"end":end},key,"review departure from catalogue date bounds")
             check(bool(r["passages"]),key,"empty reading")
             for p in r["passages"]:
                 totals[0]+=1
                 check(all(isinstance(p.get(f),str) and p[f].strip() for f in ("label","original","he","en")),key,"incomplete aligned passage")
                 check(re.search(r"[\u05d0-\u05ea]",p["he"]),key,"no Hebrew-script modern rendering")
                 check(re.search(r"[a-zA-Z]",p["en"]),key,"no English rendering")
+                for lang in ("he","en"):
+                    text = " ".join(p[lang].split())
+                    original = " ".join(p["original"].split())
+                    if len(text) > 60:
+                        previous = translations.setdefault((lang,text),original)
+                        check(previous == original,key,f"same lengthy {lang} rendering for different source texts; check for boilerplate")
             for node in r["places"]:
-                lat,lon = node["lat"],node["lon"]
+                lat,lon = node.get("lat"),node.get("lon")
                 check(node["role"] and ((lat is None and lon is None) or (isinstance(lat,(int,float)) and isinstance(lon,(int,float)) and -90<=lat<=90 and -180<=lon<=180)),key,"invalid place role or coordinates")
+            names = {p["name"] for p in r["people"]}
+            check(len(names)==len(r["people"]),key,"duplicate person")
+            check(len({p["name"] for p in r["places"]})==len(r["places"]),key,"combine multiple roles for the same place")
             for rel in r["relationships"]:
                 check(all(rel.get(f) for f in ("from","to","type","evidence")),key,"relationship missing evidence")
-            for s in r["sources"]+[s for event in r["events"] for s in event["sources"]]:
+                if ch["id"] not in ("01","02","03"):
+                    check({rel["from"],rel["to"]} <= names,key,"relationship endpoint missing from people")
+            for event in r["events"]:
+                check(event.get("name") and event.get("detail") and event.get("sources"),key,"event without context or sources")
+            for s in r["sources"]+[s for item in r["events"]+r["relationships"] for s in item.get("sources",[])]:
                 check(url(s.get("url")) and s.get("label"),key,"invalid supporting source")
             for im in r["images"]:
                 check(url(im.get("url")) and im.get("credit"),key,"missing image source/credit")

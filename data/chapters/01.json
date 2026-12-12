@@ -108,6 +108,10 @@
         {
           "name": "15 July 1099 · Jerusalem captured",
           "dateCE": "1099-07-15",
+          "timeline": {
+            "title": "Jerusalem falls",
+            "copy": "On 15 July, crusaders captured Jerusalem. A Latin eyewitness records the taking of captives. A letter written the following summer tells of efforts to free them."
+          },
           "place": "Jerusalem",
           "detail": "Independent context: a Latin crusader narrative, the anonymous Gesta Francorum, reports that the victors killed inhabitants and took men and women captive. It does not name these Jewish captives or document their ransom. For those details the witness is the elders’ letter.",
           "sources": [
@@ -136,6 +140,7 @@
         }
       ],
       "edition": {
+        "file": "PGPID1560_s16_gil_transcription.txt",
         "citation": "Moshe Gil, Palestine During the First Muslim Period (634–1099), vol. III (Tel Aviv University, 1983), no. 577; Princeton Geniza Project, PGPID 1560, digital edition. Source text from Princeton Geniza Project Datasets v1.3, data/footnotes.csv, document_id 1560, Gil, Digital Edition.",
         "url": "https://geniza.princeton.edu/en/documents/1560/",
         "rights": "PGP Datasets v1.3, CC BY-NC 4.0 (https://doi.org/10.5281/zenodo.24723829; https://creativecommons.org/licenses/by-nc/4.0/). Transcription credited to Gil and PGP; section order and divisions adapted for reading, modern Hebrew and English translations newly made for this guide. Manuscript photographs have separate terms.",

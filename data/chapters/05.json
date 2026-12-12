@@ -1,0 +1,475 @@
+{
+  "id": "05",
+  "title": "Families, money and public rights",
+  "kicker": "Marriage settlements · Market sales · Synagogue privilege",
+  "description": "A woman gives up part of her marriage gift. Two witnesses certify the sale of three garments. In Little Damīra, two women pay for a boy to read Esther in public.",
+  "records": [
+    {
+      "id": "05-gift",
+      "title": "“I leave myself only twenty dinars”",
+      "shelfmark": "T-S 18J1.20",
+      "pgpid": 3508,
+      "date": {
+        "label": "Nisan 1437 Seleucid (1126 CE)",
+        "start": 1126,
+        "end": 1126,
+        "basis": "The deed dates itself to the last tenth of Nisan 1437 Seleucid; PGP converts this to 1126 CE. The stated April 15–25 conversion is approximate."
+      },
+      "language": "Hebrew and Judaeo-Arabic",
+      "genre": "Legal deed",
+      "summary": "At her husband’s request, with her brother present, the wife agrees freely to release fifty of the seventy dinars owed as her delayed marriage gift, leaving twenty. She also relinquishes the title of trustworthiness granted to her in her ketubba.",
+      "topics": [
+        "Marriage",
+        "Women",
+        "Dower",
+        "Legal instruments"
+      ],
+      "people": [
+        {
+          "name": "Sar Shalom b. Yeshuʿa",
+          "role": "Husband; requested the witnesses’ attendance and is released from fifty dinars of the delayed marriage gift."
+        },
+        {
+          "name": "Unnamed wife of Sar Shalom",
+          "role": "Declared her consent and released fifty dinars and the ketubba title of trustworthiness granted to her; her name is partly lost."
+        },
+        {
+          "name": "Unnamed brother of the wife",
+          "role": "Present and identified her; the name is damaged."
+        },
+        {
+          "name": "Nathan ha-Kohen b. Solomon",
+          "role": "Witness and signer."
+        },
+        {
+          "name": "Ṣadōk b. Shemarya",
+          "role": "Witness and signer."
+        },
+        {
+          "name": "Elʿazar b. Evyatar",
+          "role": "Signer; his signature is accompanied by a quotation from Psalm 37:37."
+        }
+      ],
+      "places": [],
+      "relationships": [
+        {
+          "from": "Unnamed wife of Sar Shalom",
+          "to": "Sar Shalom b. Yeshuʿa",
+          "type": "Releases part of delayed marriage gift",
+          "evidence": "Lines 5–9: she says she released fifty of the seventy dinars stipulated in his ketubba and retains twenty."
+        }
+      ],
+      "events": [
+        {
+          "name": "Partial release of marriage gift",
+          "detail": "The wife states that she acts willingly, releases fifty dinars from the seventy owed, and relinquishes the title of trustworthiness granted to her in her ketubba.",
+          "sources": [
+            {
+              "label": "Zinger’s edition and discussion",
+              "url": "https://geniza.princeton.edu/en/documents/3508/",
+              "note": "The record’s legal wording and context; compare PGP transcription and Zinger translation."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1126",
+        "place": "Marriage deed",
+        "title": "A wife releases fifty dinars",
+        "copy": "She leaves twenty dinars of her seventy-dinar marriage gift and relinquishes a ketubba clause."
+      },
+      "edition": {
+        "citation": "Oded Zinger, \"Women, Gender and Law: Marital Disputes According to Documents of the Cairo Geniza\" (2014), p. 391. Princeton Geniza Project, PGPID 3508, Digital Edition of T-S 18J1.20.",
+        "file": "PGPID3508_s412_zinger_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/3508/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All 16 nonblank lines of the selected Zinger transcription, including damaged words and the signature quotation.",
+        "note": "The wife’s name and parts of the opening are lost; no name is supplied. The deed records a promise/release, not proof of actual payment. The document states no place of execution. Brackets, question marks, and doubled brackets in the original are retained."
+      },
+      "images": [
+        {
+          "label": "Marriage-gift deed",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00018-J-00001-00020/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00018-J-00001-00020",
+          "credit": "Cambridge University Library, Taylor-Schechter Genizah Collection, T-S 18J1.20.",
+          "reuseTerms": "Consult Cambridge University Library’s rights and reuse terms before reproducing."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · opening and identification, lines 1–3",
+          "original": "כאן סאלנא נחן אלשהוד אלמתבתון כטוטנא [...     כ֗] מ֗ ור֗ שר שלום ש[מרו\n\nצור בן כ֗ מ֗ ור֗ ישועה נ֗ע֗ אלחצור אלי דארה במחצר מן זוגתה [ס]ת אל[...\n\nבת כ֗ג֗ק֗ מ֗ ור֗ אברהם חמדת הישיבה נ֗ע֗ וחצר אכוהא ערף בהא ח[ין?",
+          "he": "כבוד מר שר שלום [ישמרהו] צורו, בן כבוד מר ישועה [נוחו עדן], ביקש מאיתנו, העדים החתומים [כאן…], לבוא לביתו בנוכחות אשתו [ס]ת אל[…], בת כבוד גדולת קדושת מר אברהם, חמדת הישיבה [נוחו עדן]. אחיה נכח וזיהה אותה.",
+          "en": "His Honor Sar Shalom, [may] his Rock [protect him], son of His Honor Yeshuʿa [may he rest in Eden], asked us, the witnesses signing [here …], to come to his house in the presence of his wife, [Si]tt al-[…], daughter of the honored, great and holy Abraham, beloved of the Yeshiva [may he rest in Eden]. Her brother was present and identified her."
+        },
+        {
+          "label": "Recto · wife’s declaration, lines 4–9",
+          "original": "אִדִןִ? קאלת לנא אקנו מני ואשהדו עליי מעכשיו בביט[ו]ל כל מדעין ותנאין\n\nברצון לא באונס אנני קד מחלת אעני סאמחת לזוגי שר שלום בן מר֗ ור֗\n\nישועה דנן מן גמלה אלסבעין דִיִנִאר אלדי אפרץ֗ לי עליה במוכרי אלמכתוב\n\nפי כתובתו סאמחתה מן גמלת[ה]אִ בכמסין דינאר טאבי מעליי ולם\n\nאבק לי מנהא גיר עשרין דינאר פקט ואסקטת איצ֗א [מצא]ף אלי [דלך]    \n\nאלנאמנות אלדי כאן אשרט לי עלי נפסה פי כתובתי סאמחתה בגמ[יע",
+          "he": "[אז?] אמרה לנו: ״קנו ממני והעידו עליי מעכשיו, בביט[ו]ל כל המודעות והתנאים. מרצון ולא באונס מחלתי, כלומר ויתרתי, לבעלי שר שלום בן מר ישועה הנזכר. מתוך שבעים הדינרים שהתחייב לשלם לי עבור החלק הדחוי של מתנת הנישואים הרשומה בכתובתו, מחלתי לו על חמישים דינרים טובים ומשובחים. השארתי לעצמי רק עשרים דינרים. [נוסף על כך] ויתרתי גם על הנאמנות שהעניק לי בכתובתי. מחלתי לו על [כל]",
+          "en": "[Then?] she told us: “Make the symbolic acquisition from me and bear witness for me as of now, cancelling all prior declarations and conditions. Of my own free will, under no compulsion, I have released, that is, forgiven, my husband, the aforementioned Sar Shalom son of Yeshuʿa. Of the seventy dinars he undertook to pay me as the deferred part of my marriage gift recorded in his ketubba, I have forgiven him fifty dinars of good quality. I have kept just twenty dinars for myself. [In addition] I have waived the presumption of trustworthiness he granted me in my ketubba. I have released him from [all]"
+        },
+        {
+          "label": "Recto · release, witnesses and date, lines 10–16",
+          "original": "דלך ומחלתי לו מחילה גמורה בפה ובלב בעולם הזה ובעולם הבא\n\nואקנינא מנהא אנן שהדי קנין גמור וחמור בכלי הכשר לקנות בו \n\nעל כל מה דכתיב ומפרש לעילא וכאן דלך פי אלעשר אלאכיר מן חדש\n\nניסן שנת א֗ת֗ל֗ז֗ לשטרות שריר וקיים\n\nנתן הכהן ביר֗ שלמה נ֗ע֗    צדוק ביר֗ שמריה נ֗ב֗ע֗\n\n ש        ת    ו       י כ  א ל    ש      \n\n אלעזר ביר֗ אביתר ס֗ט֗",
+          "he": "הדברים האלה, ומחלתי לו מחילה גמורה בפה ובלב, בעולם הזה ובעולם הבא.״ ואנו העדים עשינו ממנה קניין גמור וחמור בכלי הכשר לקניין, על כל מה שנכתב ופורט לעיל. והיה הדבר בעשרת הימים האחרונים של חודש ניסן, שנת אתל״ז לשטרות. שריר וקיים. נתן הכהן בן ר׳ שלמה [נוחו עדן]; צדוק בן ר׳ שמריה [נוחו בגן עדן]. [ראשי תיבות של תהלים לז, לז: ״שמר תם וראה ישר כי אחרית לאיש שלום״.] אלעזר בן ר׳ אביתר [ס״ט].",
+          "en": "this and have released him completely, by mouth and heart, in this world and the next.” We, the witnesses, effected from her a complete and binding symbolic acquisition by an instrument valid for acquisition, concerning all that is written and specified above. This was in the last ten days of Nisan, year 1437 of the era of documents. Valid and established. Nathan ha-Kohen son of Rabbi Solomon [may he rest in Eden]; Ṣadōk son of Shemarya [may he rest in the Garden of Eden]. [Initials of Psalm 37:37: “Watch the blameless, look to the upright, for the man of peace has a future.”] Elʿazar son of Evyatar [may he rest in peace]."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP record 3508",
+          "url": "https://geniza.princeton.edu/en/documents/3508/",
+          "note": "Record description, dating and links to editions."
+        },
+        {
+          "label": "Cambridge manuscript viewer",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00018-J-00001-00020/1",
+          "note": "Manuscript image and shelfmark."
+        },
+        {
+          "label": "PGP citation guidance",
+          "url": "https://geniza.princeton.edu/en/how-to/how-to-cite/",
+          "note": "Attribution and citation guidance."
+        },
+        {
+          "label": "Selected transcription · PGPID3508_s412_zinger_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/03000/3508/PGPID3508_s412_zinger_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 3508. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "05-auction",
+      "title": "An overcoat, a cloak and a white veil",
+      "shelfmark": "CUL Or.1080 J64",
+      "pgpid": 8866,
+      "date": {
+        "label": "Wednesday, 17 Adar 1536 Seleucid (26 February 1225 CE)",
+        "start": 1225,
+        "end": 1225,
+        "basis": "The record dates itself to Wednesday, 17 Adar 1536 Seleucid; PGP converts the date to 26 February 1225 CE."
+      },
+      "language": "Judaeo-Arabic in Hebrew script",
+      "genre": "Legal testimony",
+      "summary": "Two witnesses report that clothing was offered at Fustat’s drapers’ market through a broker. Three lots realized 40, 16 and 21 dirhams, totaling 77 after the broker’s fee was deducted; the document does not identify the owner.",
+      "topics": [
+        "Auction",
+        "Clothing",
+        "Market",
+        "Witnesses"
+      ],
+      "people": [
+        {
+          "name": "Eliyyahu b. Rabbi Zekhariah",
+          "role": "Judge and witness; signed the testimony."
+        },
+        {
+          "name": "Pinḥas ha-Kohen b. Sheʾerit ha-Kohen",
+          "role": "Witness; signed the testimony."
+        },
+        {
+          "name": "Unnamed broker",
+          "role": "Auctioneer/broker who handled the sales; the text describes him as one who does big business but does not name him."
+        },
+        {
+          "name": "Unnamed owner",
+          "role": "The clothes’ owner is not named; PGP notes they were likely from an orphan’s property, an inference rather than a statement in this text."
+        }
+      ],
+      "places": [
+        {
+          "name": "Fustat",
+          "lat": 30.004722222222224,
+          "lon": 31.2375,
+          "role": "The deed explicitly locates the drapers’ market in Fustat, Egypt, on the Nile; coordinates are the PGP gazetteer reference point."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Eliyyahu b. Rabbi Zekhariah",
+          "to": "Pinḥas ha-Kohen b. Sheʾerit ha-Kohen",
+          "type": "Co-witnesses an auction",
+          "evidence": "The final two lines state that the present witnesses signed on the date above."
+        }
+      ],
+      "events": [
+        {
+          "name": "Clothing sold at the drapers’ market",
+          "detail": "An overcoat, embroidered sleeved garment and white veil realized 40, 16 and 21 dirhams; the witnesses record a total of 77 dirhams after the broker’s fee was deducted.",
+          "sources": [
+            {
+              "label": "Motzkin translation and PGP record",
+              "url": "https://geniza.princeton.edu/en/documents/8866/",
+              "note": "Translation checked against the Judaeo-Arabic transcription; the original says the sale realized the sums."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1225",
+        "place": "Drapers’ market, Fustat",
+        "title": "Three garments bring 77 dirhams",
+        "copy": "Witnesses record an overcoat, embroidered cloak and white veil sold through a broker."
+      },
+      "edition": {
+        "citation": "S. D. Goitein, unpublished editions. (CUL). Princeton Geniza Project, PGPID 8866, Digital Edition of CUL Or.1080 J64.",
+        "file": "PGPID8866_s750_goitein_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/8866/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All 13 nonblank lines of the recto transcription, including the witness names and signatures.",
+        "note": "The transcription’s figures and total are retained. The inference that this was orphan property is catalog commentary, not stated by the witnesses. The verso contains unrelated later writing and is outside this transcription. Compared with the English translation by Motzkin in PGP."
+      },
+      "images": [
+        {
+          "label": "Auction testimony",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-OR-01080-J-00064/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-OR-01080-J-00064",
+          "credit": "Cambridge University Library, Oriental Manuscripts, Or.1080 J64.",
+          "reuseTerms": "Consult Cambridge University Library’s rights and reuse terms before reproducing."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · date and location, lines 1–4",
+          "original": "למא כאן פי יום אלארבעא אלסאבע עשר מן\nאדר משנת אלפא וחמש מאה ותלתין ושית\nשנין לשטרות בפסטאט מצרים דעל\nנילוס נהרא מותבה חצרנא אלי סוק אלבזאזין",
+          "he": "כאשר היה ביום רביעי, השבעה עשר באדר, בשנת אלף וחמש מאות ושלושים ושש לשטרות, בפסטאט מצרים היושבת על נהר הנילוס, באנו אל שוק הבזאזין [הבדים/הסוחרים בבגדים].",
+          "en": "On Wednesday, the seventeenth of Adar, year 1536 of the era of documents, in Fustat of Egypt, situated on the Nile, we went to the drapers’ market."
+        },
+        {
+          "label": "Recto · auction lots and prices, lines 5–9",
+          "original": "פאערצנא אלמכלף על יד סמסאר כביר\nפגאב ארבעין דרהם ואערצנא איצא מנדיל\nכם מטרז פגאב סתה עשר דרהמא ונקאב\nאביץ גאב אחד ועשרין דרהמא גמלה דלך\nסבעה וסבעין דרהמא באלדלאלה בעד אלאגתהאד ",
+          "he": "והצענו את המעיל למכירה באמצעות סמסאר [מתווך/כרוז] העושה עסקים גדולים; הוא הניב ארבעים דרהם. והצענו גם מנדיל [גלימה] רקום בשרוולים; הוא הניב שישה עשר דרהם, וכן נקאב [רעלה] לבנה שהניבה עשרים ואחד דרהם. סך הכול שבעים ושבעה דרהם, לאחר ניכוי דמי התיווך ולאחר השתדלות.",
+          "en": "We offered the overcoat for sale through a broker/auctioneer who does big business. It realized forty dirhams. We also offered an embroidered sleeved cloak; it realized sixteen dirhams, and a white veil realized twenty-one dirhams. Altogether, seventy-seven dirhams, with the broker’s fee deducted, after all due effort was made."
+        },
+        {
+          "label": "Recto · attestation and signatures, lines 10–13",
+          "original": "ובדלך כתבנא כטוטנא נחן אלשהוד אלחאצרין פי\nדלך פי אלתאריך אלמדכור אעלאהא\nאליהו ברבי זכריה תנצבה ופינחס הכהן בר שארית\nהכהן סט    ",
+          "he": "ועל כך כתבנו את חתימותינו, אנו העדים הנוכחים בדבר, בתאריך האמור לעיל. אליהו בן רבי זכריה [תהא נשמתו צרורה בצרור החיים], ופינחס הכהן בן שארית הכהן [ס״ט].",
+          "en": "To this we affix our signatures, we the witnesses present at the event, on the date stated above: Eliyyahu son of Rabbi Zekhariah [may his soul be bound in the bundle of life], and Pinḥas ha-Kohen son of Sheʾerit ha-Kohen [may he live]."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP record 8866",
+          "url": "https://geniza.princeton.edu/en/documents/8866/",
+          "note": "Date, description, setting, witnesses and related-document cluster."
+        },
+        {
+          "label": "Cambridge manuscript viewer",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-OR-01080-J-00064/1",
+          "note": "Manuscript image and shelfmark."
+        },
+        {
+          "label": "Fustat place authority",
+          "url": "https://geniza.princeton.edu/en/places/fustat/",
+          "note": "Gazetteer reference coordinates, not a precise market address."
+        },
+        {
+          "label": "Selected transcription · PGPID8866_s750_goitein_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/08000/8866/PGPID8866_s750_goitein_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 8866. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "05-esther",
+      "title": "Forty dirhams for a boy to read Esther",
+      "shelfmark": "T-S NS J2",
+      "pgpid": 1414,
+      "date": {
+        "label": "Adar 1555 Seleucid (February/March 1244 CE)",
+        "start": 1244,
+        "end": 1244,
+        "basis": "The deed dates itself to the second decade of Adar 1555 Seleucid; PGP dates it to February/March 1244 CE. No exact Gregorian day is established."
+      },
+      "language": "Judaeo-Arabic in Hebrew script, with Hebrew legal formulae",
+      "genre": "Legal deed",
+      "summary": "A public payment of forty silver dirhams by Umm Abu al-Surur and her daughter secured young Ibrahim’s privilege to read Esther. Abu al-Fakhr renounced interference; the community was to spend the money on synagogue needs as it agreed.",
+      "topics": [
+        "Family",
+        "Education",
+        "Purim",
+        "Synagogue",
+        "Public funds"
+      ],
+      "people": [
+        {
+          "name": "Umm Abu al-Surur",
+          "role": "Paid forty silver dirhams to the public chest with her daughter for Ibrahim’s Esther-reading privilege."
+        },
+        {
+          "name": "Umm ʿAmir (daughter of Umm Abu al-Surur)",
+          "role": "Co-payer; Goitein’s translation identifies her as the wife of Ben Umm ʿAmid."
+        },
+        {
+          "name": "Ibrahim b. Abu al-Fakhr",
+          "role": "Son of Abu al-Fakhr. PGP interprets this as a mother buying her son the privilege; the deed names two payers without spelling out their relationship to the boy."
+        },
+        {
+          "name": "Abu al-Fakhr b. Abu al-Faraj",
+          "role": "Elder who renounced interference with the specified communal expenditure and Ibrahim’s reading privilege."
+        },
+        {
+          "name": "Joshia, the nasi",
+          "role": "Prince whose travel to Ashmūm and al-Maḥalla required hired riding animals; mentioned in the deed."
+        },
+        {
+          "name": "Moses b. Meborakh",
+          "role": "Scribe/signatory named in the closing formula."
+        },
+        {
+          "name": "Meir b. Solomon",
+          "role": "Witness/signatory."
+        }
+      ],
+      "places": [
+        {
+          "name": "Damīra",
+          "lat": 31.10777777777778,
+          "lon": 31.361111111111114,
+          "role": "The deed explicitly locates its execution in Little Damīra on the Nile; coordinates are the PGP gazetteer reference point."
+        },
+        {
+          "name": "Ashmūn",
+          "role": "The destination written Ashmūm is indexed by PGP as Ashmūn. The point follows that catalogue identification.",
+          "lat": 31.09666667,
+          "lon": 31.66666667
+        },
+        {
+          "name": "al-Maḥalla",
+          "role": "Destination of the nasi Joshia’s travel, as named in the deed; not the deed’s findspot.",
+          "lat": 30.96972222,
+          "lon": 31.16
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Umm Abu al-Surur",
+          "to": "Ibrahim b. Abu al-Fakhr",
+          "type": "Pays for his Esther-reading privilege",
+          "evidence": "Lines 12–20 identify Umm Abu al-Surur and her daughter as the payers for Ibrahim’s reading of the Megillah."
+        },
+        {
+          "from": "Umm ʿAmir (daughter of Umm Abu al-Surur)",
+          "to": "Ibrahim b. Abu al-Fakhr",
+          "type": "Co-pays for his Esther-reading privilege",
+          "evidence": "Lines 12–20; Goitein’s translation identifies her as the wife of Ben Umm ʿAmid."
+        },
+        {
+          "from": "Abu al-Fakhr b. Abu al-Faraj",
+          "to": "Ibrahim b. Abu al-Fakhr",
+          "type": "Renounces objection to his reading privilege",
+          "evidence": "Lines 10–13 and 18–21 describe the payment and his renunciation of a claim concerning the boy’s reading."
+        },
+        {
+          "type": "father of",
+          "from": "Abu al-Fakhr b. Abu al-Faraj",
+          "to": "Ibrahim b. Abu al-Fakhr",
+          "evidence": "The deed refers to “his son Ibrahim” (lines 12–13) and names Ibrahim b. Abu al-Fakhr in line 19."
+        }
+      ],
+      "events": [
+        {
+          "name": "A communal privilege purchased",
+          "detail": "Umm Abu al-Surur and her daughter paid forty silver dirhams to the public chest in return for the community’s agreement that Ibrahim could read Esther; the deed specifies communal synagogue use of the funds.",
+          "sources": [
+            {
+              "label": "Goitein translation and PGP record",
+              "url": "https://geniza.princeton.edu/en/documents/1414/",
+              "note": "Translation checked against transcription; the public-fund conditions and relationship of payers are explicit."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1244",
+        "place": "Little Damīra",
+        "title": "Who may read Esther?",
+        "copy": "Two women pay forty silver dirhams so Ibrahim can read the scroll of Esther. The community will decide how to spend the money for the synagogue."
+      },
+      "edition": {
+        "citation": "S. D. Goitein, \"Side Lights on Jewish Education from the Cairo Geniza,\" in Gratz College Anniversary volume (1971), pp. 105-106. Princeton Geniza Project, PGPID 1414, Digital Edition of T-S NS J2.",
+        "file": "PGPID1414_s32_goitein_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/1414/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All 23 nonblank lines of the recto transcription, including the legal clauses and signatures.",
+        "note": "The second-decade date converts only to February/March 1244, not a precise Gregorian day. The document distinguishes a proposed public expense for the nasi’s travel from the forty-dirham payment for Ibrahim’s reading; the community retains discretion over synagogue use of that payment. Ashmūm and al-Maḥalla are destinations mentioned, not findspots."
+      },
+      "images": [
+        {
+          "label": "Esther-reading privilege deed",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-J-00002/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-NS-J-00002",
+          "credit": "Cambridge University Library, Taylor-Schechter Genizah Collection, T-S NS J2.",
+          "reuseTerms": "Consult Cambridge University Library’s rights and reuse terms before reproducing."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · date, place and legal undertaking, lines 1–8",
+          "original": "למא כאן פי אלעשר אלאוסט מן חודש אדר שנת\nאתקנה לשטרות בעיר דמירה הקטנה דעל\nנילוס נהרא מותבה חצר אלשיך אבו אלפכר\nבן אבו אלפרג נע ואקנא מנה קניין שלם קניין\nחמור גמור בלפץ מעכשו בכלי הכשר בלי\nאונס כלל בגיר קהר ולא גבר בכל (!) מדעין ותנאין\nברצונו לקנות בו מעכשו אנה לם יתערץ לשי\nמן מאל אלהקדש מן גהה אגרה אלדואב אלתי אכתראהם",
+          "he": "כאשר היה בעשירית האמצעית של חודש אדר, שנת אתקנ״ה לשטרות, בעיר דמירה הקטנה היושבת על נהר הנילוס, התייצב השייח׳ אבו אלפכר בן אבו אלפרג׳ [נוחו עדן]. ונעשה ממנו קניין שלם, חמור וגמור, בלשון מעכשיו ובכלי הכשר לכך, בלי אונס כלל, בלי כפייה או גבורת יד, בכל הודעות ותנאים, מרצונו, לקנות בו מעכשיו שלא יתערב בשום דבר מכספי ההקדש לתשלום שכר הבהמות ששכרו",
+          "en": "In the second decade of Adar, year 1555 of the era of documents, in Little Damīra situated on the Nile, the elder Abu al-Fakhr son of Abu al-Faraj [may he rest in Eden] appeared. A complete, binding symbolic acquisition was made from him, effective immediately and with a valid instrument, without coercion of any kind, freely, undertaking not to interfere in any matter involving the public chest’s funds for the hire of riding animals"
+        },
+        {
+          "label": "Recto · travel, payment and reading privilege, lines 9–17",
+          "original": "לסידנא אלנשיא יושיהו (!) אלתי אכתראהם אלי אש[מום\nואלי אלמחלה לא בוגה ולא בסבב ומתא תער[ץ\nלשי מן מאל אלהקדש כאן עליה דרכה ללהק[דש\nואנה נזל ען טלב דלך מן גהה קראה אלמג[לה\nען אבנה אברהים בעד אן וזנת אם אבו\nאלסרור ואבנתהא מן ענדהם ארבעין דרהם\nורק ללהקדש יצרפוהא אלגמאעה פי מנאפע\nאלכניסה פי מא יתפקו עליה אלגמאעה פי צרף\nאלארבעין דרהמא אלתי [ו]זנתהא אם בן",
+          "he": "לאדוננו הנשיא יושיהו [כך במקור], אשר שכרו אותם לנסיעה לאש[מום] ולאלמחלה, לא באופן זה ולא מכל סיבה. ואם יתערב בדבר מכספי ההקדש, תהיה עליו דרכה [חובת קנס?] להקדש. והוא נסוג מדרישתו בעניין קריאת המג[ילה] בידי בנו אברהים, לאחר שאם אבו אלסרור ובתה שילמו ארבעים דרהם כסף להקדש. הקהילה תוציא אותם לתועלת בית הכנסת, כפי מה שתסכים עליו הקהילה בנוגע להוצאת ארבעים הדרהם ששילמה אם בן [...].",
+          "en": "for our lord the nasi Joshia to travel to Ashmūm and al-Maḥalla—not by this means nor for any reason. If he interferes with anything from the public chest, he must pay a penalty to the chest. He withdrew his claim concerning his son Ibrahim’s reading of the Megillah, after Umm Abu al-Surur and her daughter paid forty silver dirhams to the public chest. The community is to spend them for the synagogue’s benefit, as the community agrees regarding the expenditure of the forty dirhams paid by Umm [...]."
+        },
+        {
+          "label": "Recto · identities, ratification and signatures, lines 18–23",
+          "original": "אבו אלסרור ואבנתה אם עמיר פי קראה\nאברהים בן אבו אלפכר אלמדכור אלמגלה\nובדלך כתבנא וחתמנא ועל הכל\nשריר ובריר וקים\nמשה בר מבורך תלי בין שטרא (!) אמרה\nקיומהון א מאיר בר שלמה סט",
+          "he": "אבו אלסרור ובתה אם עמיר [לפי הקריאה; גויטיין מזהה אותה כאשת בן אם עמיד], בעבור קריאת המגילה בידי אברהים בן אבו אלפכר הנזכר. ועל כך כתבנו וחתמנו, והכול שריר ובריר וקיים. משה בן מבורך, [...] [נוסחת חתימה לא ברורה], מאיר בן שלמה [ס״ט].",
+          "en": "Abu al-Surur and her daughter Umm ʿAmir [as read; Goitein identifies her as the wife of Ben Umm ʿAmid], for the reading of the Megillah by the aforementioned Ibrahim son of Abu al-Fakhr. We wrote and signed this, and everything is valid, confirmed and established. Moses son of Meborakh, [...] [signature formula uncertain]; Meir son of Solomon [may he live]."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP record 1414",
+          "url": "https://geniza.princeton.edu/en/documents/1414/",
+          "note": "Date, place, parties, public-fund stipulations and catalog description."
+        },
+        {
+          "label": "Cambridge manuscript viewer",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-J-00002/1",
+          "note": "Manuscript image and shelfmark."
+        },
+        {
+          "label": "Damīra place authority",
+          "url": "https://geniza.princeton.edu/en/places/damira/",
+          "note": "Gazetteer reference coordinates; document location, not findspot."
+        },
+        {
+          "label": "Selected transcription · PGPID1414_s32_goitein_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/01000/1414/PGPID1414_s32_goitein_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 1414. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "id": "07",
+  "title": "Petitions before the Fatimid court",
+  "kicker": "Power and petition · Three voices from the Fatimid chancery",
+  "description": "Three fragments address Fatimid rulers or a royal woman: one pleads poverty and charity, one asks for employment, and one preserves only the opening of a petition. Their dates span the 11th and early 12th centuries; the identities of the petitioners remain unknown.",
+  "records": [
+    {
+      "id": "07-21129",
+      "title": "A plea to a royal woman",
+      "shelfmark": "T-S Ar.42.194",
+      "pgpid": 21129,
+      "date": {
+        "label": "c. 1022 CE · inferred",
+        "start": 1022,
+        "end": 1022,
+        "basis": "The catalogue gives 413–414 AH as an inferred date and indexes it under 1022 CE. We use that index year for discovery, not as a precise conversion of the whole interval. No year is written here."
+      },
+      "language": "Arabic",
+      "genre": "Petition to a Fatimid noblewoman",
+      "summary": "A petitioner addresses an unnamed royal woman, recounts a delivery to a prosperous treasury or government storehouse, and pleads poverty and asks for charity. PGP suggests Sitt al-Mulk, but the addressee is not certain.",
+      "topics": [
+        "Petitions",
+        "Fatimid administration",
+        "Charity",
+        "Treasury"
+      ],
+      "people": [
+        {
+          "name": "Petitioner (PGP 21129)",
+          "role": "Self-identifies as the addressee’s servant; asks for charity."
+        },
+        {
+          "name": "Unnamed royal woman (possibly Sitt al-Mulk)",
+          "role": "Petition recipient. PGP suggests Sitt al-Mulk from the honorifics; the identification is uncertain."
+        },
+        {
+          "name": "Unnamed intermediary, “her servant”",
+          "role": "The petitioner says the delivery was made by her servant; whether this is the petitioner or another person is unclear."
+        }
+      ],
+      "places": [],
+      "relationships": [
+        {
+          "from": "Petitioner (PGP 21129)",
+          "to": "Unnamed royal woman (possibly Sitt al-Mulk)",
+          "type": "Petitions for charitable aid",
+          "evidence": "Recto, lines 10–18: the petitioner calls himself her servant, describes himself as weak and poor, and asks for al-ṣadaqa."
+        },
+        {
+          "from": "Petitioner (PGP 21129)",
+          "to": "Unnamed intermediary, “her servant”",
+          "type": "Reports delivery to a treasury/storehouse through",
+          "evidence": "Recto, lines 8–10; the syntax and the identity of the intermediary remain uncertain."
+        }
+      ],
+      "events": [
+        {
+          "name": "A petition invokes a royal treasury and charity",
+          "detail": "The writer reports bringing something to the flourishing treasury or government storehouse and appeals to the royal woman’s generosity. The commodity and parts of the transaction are lost or unread.",
+          "sources": [
+            {
+              "label": "Petition text",
+              "url": "https://geniza.princeton.edu/en/documents/21129/",
+              "note": "Recto, especially lines 8–18; PGP transcription and translation."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "c. 1022",
+        "place": "Fatimid court",
+        "title": "A plea to a royal woman",
+        "copy": "The writer describes a delivery to the treasury and asks for charity. The royal woman he addresses may be Sitt al-Mulk."
+      },
+      "edition": {
+        "citation": "Alan Elbaum, Marina Rustow and Yusuf Umrethwala, unpublished editions (2023). Princeton Geniza Project, PGPID 21129, Digital Edition of T-S Ar.42.194.",
+        "file": "PGPID21129_s961_elbaum-rustow-umrethwala_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/21129/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All nonblank original transcription lines in the selected PGP transcription file; editorial page headings and blank separators excluded.",
+        "note": "The honorifics suggest Sitt al-Mulk to PGP, but do not name her. The opening الخلف(؟) and the phrase after “her servant” are uncertain. The edition gives قصور as an alternative to قضية. The PGP English translation reads “three dinars”; the Arabic ثلث دينار can be read as a third of a dinar. We mark the amount uncertain. The faded Hebrew on the other side is outside this edition."
+      },
+      "images": [
+        {
+          "label": "T-S Ar.42.194 · Cambridge digitization",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-AR-00042-00194/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-AR-00042-00194",
+          "credit": "Cambridge University Library, T-S Ar.42.194.",
+          "reuseTerms": "Cambridge University Library. See the linked item for reproduction terms."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · opening and invocation",
+          "original": "مملوك مولاتنا خلد الله ملكها\nالخلف(؟)\nبسم الله الرحمن الرحيم",
+          "he": "עבד גבירתנו — יאריך אלוהים את מלכותה. אל-חַלַף (?), בשם אלוהים הרחמן והרחום.",
+          "en": "The slave of our mistress—may God make her reign eternal. Al-Khalaf (?). In the name of God, the Compassionate, the Merciful."
+        },
+        {
+          "label": "Recto · petition and account",
+          "original": "عبد مولاتنا السيدة الشـ[ـريفة]\nالملكة حرس الله ملكها وحرس عزها\nوادام ملكها وسلطانها\nينهي الى الحضرة الشريفة \\\\حرس الله عزها\\\\ قضية (alt:قصور) ",
+          "he": "עבדה של גבירתנו המלכה [הנכבדה], ישמור אלוהים על מלכותה ועל כבודה ויאריך את שלטונה ואת ימי סמכותה, מביא בפני הוד מעלתה — ישמור אלוהים על כבודה — את עניין [נוסח אחר: את דלות]",
+          "en": "The servant of our mistress, the [noble] queen, may God guard her reign, preserve her glory and prolong her rule and power, lays before her noble presence—may God preserve her glory—the matter [alternative: the inadequacy] of"
+        },
+        {
+          "label": "Recto · amount and plea",
+          "original": "حاله وضعفه وانه كان قد\nحمل الى الخزانة المعمورة بدائم العز\n على يد عبدها لاحق\n ……من و….الثمن ثلث دينار\n وعبدها ضعيف فقير\n [            ]ولمولاتنا",
+          "he": "מצבו וחולשתו. הוא הביא לאוצר המשגשג בכבוד מתמיד, באמצעות עבדה […] מן […] המחיר: שליש דינר [?]. עבדך חלש ועני. […] גבירתנו,",
+          "en": "his situation and weakness. He had brought to the treasury, flourishing in lasting glory, through her servant […] from […] the price: a third of a dinar [?]. Her servant is weak and poor. […] Our mistress,"
+        },
+        {
+          "label": "Recto · request and closing",
+          "original": " خلد الله ملكها\n صدقات ومعروف\n ومملوك مولاتنا خلد الله ملكها\n يتضرع الى مكانتها\n في الصدقة عليه بذلك\n ولمولاتنا خلد الله ملكها\n عالي الراي في\n [ذلك ان شا الله]",
+          "he": "יאריך אלוהים את מלכותה, נודעת בצדקתה ובחסדיה. עבדה של גבירתנו, יאריך אלוהים את מלכותה, מתחנן לפני הוד מעלתה שתעניק לו זאת כצדקה. בידי גבירתנו, יאריך אלוהים את מלכותה, ההכרעה העליונה ב[עניין זה, אם ירצה האל].",
+          "en": "may God perpetuate her reign, is known for charity and kindness. The servant of our mistress, may God perpetuate her reign, humbly begs her highness to grant him this as charity. To our mistress, may God perpetuate her reign, belongs the final decision in [this, God willing]."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP document record and scholarship",
+          "url": "https://geniza.princeton.edu/en/documents/21129/",
+          "note": "Catalogue description, dating, edition credit and document context."
+        },
+        {
+          "label": "Cambridge University Digital Library",
+          "url": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-AR-00042-00194",
+          "note": "IIIF manifest and digitized item."
+        },
+        {
+          "label": "Selected transcription · PGPID21129_s961_elbaum-rustow-umrethwala_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/21000/21129/PGPID21129_s961_elbaum-rustow-umrethwala_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 21129. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "07-16795",
+      "title": "A request for employment",
+      "shelfmark": "T-S Misc.28.169",
+      "pgpid": 16795,
+      "date": {
+        "label": "ca. 427–487 AH / 1036–1094 CE",
+        "start": 1036,
+        "end": 1094,
+        "basis": "PGP dates this opening ca. 427–487 AH; that range corresponds to al-Mustanṣir’s reign and is not an exact written date."
+      },
+      "language": "Arabic",
+      "genre": "Petition draft (opening only)",
+      "summary": "A petitioner asks al-Mustanṣir bi-Allāh to employ him. The fragment preserves only the formal opening, not the grounds for the request or any response.",
+      "topics": [
+        "Petitions",
+        "Employment",
+        "Fatimid court"
+      ],
+      "people": [
+        {
+          "name": "Petitioner (PGP 16795)",
+          "role": "Calls himself the caliph’s servant and requests employment; no personal name survives."
+        },
+        {
+          "name": "Al-Mustanṣir bi-Allāh",
+          "role": "Fatimid caliph and addressee; named in the petition."
+        }
+      ],
+      "places": [],
+      "relationships": [
+        {
+          "from": "Petitioner (PGP 16795)",
+          "to": "Al-Mustanṣir bi-Allāh",
+          "type": "Requests employment",
+          "evidence": "Verso, right-hand page, final line: “the slave of our master … humbly requests employment from him.”"
+        }
+      ],
+      "events": [
+        {
+          "name": "A petitioner seeks a place in the caliphal service",
+          "detail": "The surviving draft opens with blessings upon al-Mustanṣir and his ancestors and descendants, then asks the caliph to employ the petitioner. The fragment gives no outcome.",
+          "sources": [
+            {
+              "label": "Khan edition and translation, as catalogued by PGP",
+              "url": "https://geniza.princeton.edu/en/documents/16795/",
+              "note": "The extant opening and its employment request; dating ca. 427–487 AH."
+            },
+            {
+              "label": "Metropolitan Museum of Art · Fatimid rulers",
+              "url": "https://www.metmuseum.org/toah/hd/isru/hd_isru.htm",
+              "note": "Independent reign chronology, 1036–1094 CE. This does not date a particular petition within that reign."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1036–94",
+        "place": "Fatimid court",
+        "title": "A request for employment",
+        "copy": "A petitioner asks al-Mustanṣir bi-Allāh to employ him. The fragment preserves only the formal opening, not the grounds for the request or any response."
+      },
+      "edition": {
+        "citation": "Geoffrey Khan, Arabic Legal and Administrative Documents in the Cambridge Genizah Collections (1993), Doc. 76. Princeton Geniza Project, PGPID 16795, Digital Edition of T-S Misc.28.169.",
+        "file": "PGPID16795_s135_khan_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/16795/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All nonblank original transcription lines in the selected PGP transcription file; editorial page headings and blank separators excluded.",
+        "note": "Only the opening survives; the draft’s date range is broad. PGP’s description reports ca. 427–487 AH (1036–1094 CE), matching al-Mustanṣir’s reign, not an exact date written on this fragment. The verso’s other page contains a Masoretic treatise, not part of this petition."
+      },
+      "images": [
+        {
+          "label": "T-S Misc.28.169 · Cambridge digitization",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-MISC-00028-00169/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-MISC-00028-00169",
+          "credit": "Cambridge University Library, T-S Misc.28.169.",
+          "reuseTerms": "Cambridge University Library. See the linked item for reproduction terms."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Verso · right-hand page, lines 1–2",
+          "original": "الحمد لله وحده الحمد لله وحده وصلواته على خير خلق من الورى\nصلوات الله وبركاته ونوامي زكواته وافضل تحياته على مولانا وسيدنا",
+          "he": "השבח לאל לבדו, השבח לאל לבדו, וברכותיו על הטוב שבברואיו מבני האדם. ברכות אלוהים, ברכותיו, שפע חסדיו והברכות הנעלות ביותר על אדוננו ומולאנא.",
+          "en": "Praise belongs to God alone; praise belongs to God alone. May His blessings be upon the best of His creation among humankind. May God’s blessings, benedictions, increasing benefactions, and most excellent greetings be upon our master and lord,"
+        },
+        {
+          "label": "Verso · right-hand page, lines 3–4",
+          "original": "الامام المستنصر بالله امير المومنين وعلى ابائه الطاهرين وابنائه الاكرمين \nعبد مولانا صلوات الله عليه يقبل الارض ويضرع في استخدامه",
+          "he": "האימאם אל-מסתנציר באללה, מפקד המאמינים, ועל אבותיו הטהורים ובניו האצילים. עבד אדוננו — יברכהו אלוהים — מנשק את הארץ ומפציר בו שיעסיק אותו.",
+          "en": "the imām al-Mustanṣir bi-Allāh, commander of the faithful, and upon his pure ancestors and most noble sons. The slave of our master—may God’s blessings be upon him—kisses the ground and humbly requests employment from him."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP document record and scholarship",
+          "url": "https://geniza.princeton.edu/en/documents/16795/",
+          "note": "Catalogue description, dating, edition credit and document context."
+        },
+        {
+          "label": "Cambridge University Digital Library",
+          "url": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-MISC-00028-00169",
+          "note": "IIIF manifest and digitized item."
+        },
+        {
+          "label": "Metropolitan Museum of Art · Fatimid rulers",
+          "url": "https://www.metmuseum.org/toah/hd/isru/hd_isru.htm",
+          "note": "Independent reign chronology, 1036–1094 CE. This does not date a particular petition within that reign."
+        },
+        {
+          "label": "Selected transcription · PGPID16795_s135_khan_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/16000/16795/PGPID16795_s135_khan_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 16795. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "07-39055",
+      "title": "A petition to al-Āmir",
+      "shelfmark": "T-S NS 305.23",
+      "pgpid": 39055,
+      "date": {
+        "label": "1101–1130 CE (PGP catalogue range)",
+        "start": 1101,
+        "end": 1130,
+        "basis": "PGP assigns 1101–1130 CE; this overlaps al-Āmir’s reign, but the surviving fragment gives no narrower date."
+      },
+      "language": "Arabic",
+      "genre": "Petition or draft, surviving on the verso",
+      "summary": "A formal petition addresses al-Āmir bi-Aḥkām Allāh, offers courtly blessings, and begins a request concerning “reform” or good order. The text is fragmentary; the petitioner’s identity and the request’s substance are unknown.",
+      "topics": [
+        "Petitions",
+        "Fatimid chancery",
+        "Courtly formulae"
+      ],
+      "people": [
+        {
+          "name": "Petitioner (PGP 39055)",
+          "role": "The fragment calls the writer “the slave”; no name or personal circumstances survive."
+        },
+        {
+          "name": "Al-Āmir bi-Aḥkām Allāh",
+          "role": "Fatimid caliph named as addressee."
+        }
+      ],
+      "places": [],
+      "relationships": [
+        {
+          "from": "Petitioner (PGP 39055)",
+          "to": "Al-Āmir bi-Aḥkām Allāh",
+          "type": "Presents a petition",
+          "evidence": "Verso, lines 2–5: blessings name the imam and caliph; the petitioner then kisses the ground before the high presence and seeks [reform/good order]."
+        }
+      ],
+      "events": [
+        {
+          "name": "A fragmentary petition opens before al-Āmir",
+          "detail": "The surviving verso contains the invocation, blessings for al-Āmir and his ancestors and descendants, and the beginning of a request. The damaged ending does not reveal what was sought or whether this is a draft.",
+          "sources": [
+            {
+              "label": "PGP record and Yusuf Umrethwala edition",
+              "url": "https://geniza.princeton.edu/en/documents/39055/",
+              "note": "Verso transcription and translation; PGP describes the document as a petition or possibly draft."
+            },
+            {
+              "label": "Metropolitan Museum of Art · Fatimid rulers",
+              "url": "https://www.metmuseum.org/toah/hd/isru/hd_isru.htm",
+              "note": "Independent reign chronology, 1101–1130 CE. This does not date a particular petition within that reign."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1101–30",
+        "place": "Fatimid court",
+        "title": "A petition to al-Āmir",
+        "copy": "The formal blessings survive, but the writer’s request breaks off after a few words. It is unclear whether this petition was ever sent."
+      },
+      "edition": {
+        "citation": "Yusuf Umrethwala, unpublished editions (2023). Princeton Geniza Project, PGPID 39055, Digital Edition of T-S NS 305.23.",
+        "file": "PGPID39055_s959_umrethwala_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/39055/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All nonblank original transcription lines in the selected PGP transcription file; editorial page headings and blank separators excluded.",
+        "note": "PGP describes this as a petition, perhaps a draft; the surviving writing is on the verso, itself another chancery-form text, and PGP notes that it might be by the same scribe. The request ending صـ[ـلاح may be “reform” or “good order”; the following words are damaged. The catalogue assigns 1101–1130, corresponding to al-Āmir’s reign; no narrower date is asserted."
+      },
+      "images": [
+        {
+          "label": "T-S NS 305.23 · Cambridge digitization",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00305-00023/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-NS-00305-00023",
+          "credit": "Cambridge University Library, T-S NS 305.23.",
+          "reuseTerms": "Cambridge University Library. See the linked item for reproduction terms."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Verso · invocation",
+          "original": "بسـ]ـم الله الرحمن [الرحيم]",
+          "he": "[בשם] אלוהים, הרחמן [והרחום].",
+          "en": "[In the na]me of God, the compassionate, [the merciful]."
+        },
+        {
+          "label": "Verso · blessings and address",
+          "original": "صلوات الله وبركاته ونوامي زكواته [وافضل تحياته على سيدنا ومولانا\n[الامام] الامر باحكام الله امير المؤمنين وعلـ[ـى ابائه الطاهرين وابنائه\n[الاكر]مين المنتظرين      المملوك[يقبل الارض امام المجلس السامي",
+          "he": "ברכות אלוהים, ברכותיו, שפע חסדיו והברכות הנעלות ביותר [על אדוננו ומנהיגנו, האימאם] אל-אָאמִר בִּאַחְכּאם אללה, מפקד המאמינים, ועל [אבותיו הטהורים ובניו האצילים והמיוחלים]. העבד [משתחווה לפני המעמד הנשגב…].",
+          "en": "May God’s blessings, benedictions, increasing benefactions [and best greetings be upon our master and lord, the imām] al-Āmir bi-Aḥkām Allāh, commander of the faithful, and [upon his pure ancestors and noble, awaited descendants]. The slave [kisses the ground before the lofty presence…"
+        },
+        {
+          "label": "Verso · request fragment",
+          "original": "ساعده الله واعضده ويرغب في صـ[ـلاح\n وجر…ومحل[",
+          "he": "יסייע לו אלוהים ויחזקו. [המבקש] חפץ ב־[תיקון/סדר טוב…] ו… [המשך מקוטע].",
+          "en": "May God aid and strengthen him. He seeks [reform / good order…] and [fragmentary remainder]."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP document record and scholarship",
+          "url": "https://geniza.princeton.edu/en/documents/39055/",
+          "note": "Catalogue description, dating, edition credit and document context."
+        },
+        {
+          "label": "Cambridge University Digital Library",
+          "url": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-NS-00305-00023",
+          "note": "IIIF manifest and digitized item."
+        },
+        {
+          "label": "Metropolitan Museum of Art · Fatimid rulers",
+          "url": "https://www.metmuseum.org/toah/hd/isru/hd_isru.htm",
+          "note": "Independent reign chronology, 1101–1130 CE. This does not date a particular petition within that reign."
+        },
+        {
+          "label": "Selected transcription · PGPID39055_s959_umrethwala_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/39000/39055/PGPID39055_s959_umrethwala_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 39055. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    }
+  ]
+}

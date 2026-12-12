@@ -9,7 +9,6 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CACHE = ROOT / ".research-cache" / "facsimiles"
 OUT = CACHE / "reading-room.html"
-CHAPTERS = ("01", "02", "03")
 
 
 def esc(s):
@@ -47,8 +46,10 @@ def load_records():
     inv = json.loads((CACHE / "inventory.json").read_text())
     by_manifest = {x["manifest_url"]: x for x in inv["items"]}
     results = []
-    for chap in CHAPTERS:
-        source = json.loads((ROOT / "data" / "chapters" / f"{chap}.json").read_text())
+    directory = ROOT / "data" / "chapters"
+    for filename in json.loads((directory / "index.json").read_text()):
+        source = json.loads((directory / filename).read_text())
+        chap = source["id"]
         for rec in source.get("records", []):
             record = {
                 "id": rec["id"], "title": rec.get("title", rec["id"]),
@@ -168,6 +169,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 function renderRecord(id,scroll=true){
  current=records.find(r=>r.id===id)||records[0]; if(!current)return;
  select.value=current.id; faceIndex=0;
+ document.getElementById('record-kicker').textContent=`Chapter ${current.chapter} · ${current.chapter_title}`;
+ for(const control of document.querySelectorAll('.scan-nav button, #face-select'))control.disabled=current.images.length<2;
  document.getElementById('record-title').textContent=current.title;
  document.getElementById('record-meta').textContent=[current.shelfmark,current.pgpid?'PGP '+current.pgpid:null].filter(Boolean).join(' · ');
  const ed=current.edition||{};
@@ -181,7 +184,7 @@ function renderRecord(id,scroll=true){
 }
 function renderFace(){
  const im=current.images[faceIndex];
- if(!im){document.getElementById('scan-stage').innerHTML='<div class="empty">No cached scan is available for this record.</div>';return}
+ if(!im){document.getElementById('scan-caption').textContent='';document.getElementById('scan-stage').innerHTML='<div class="empty">No cached scan is available for this record.</div>';return}
  faceSelect.value=String(faceIndex);
  document.getElementById('scan-stage').innerHTML=`<a href="${esc(im.src)}" target="_blank" rel="noopener" title="Open reduced study image at full browser size"><img src="${esc(im.src)}" alt="${esc(im.display_label)}${im.canvas_label?' — '+esc(im.canvas_label):''}" id="scan-image"></a>`;
  document.getElementById('scan-caption').innerHTML=`<span><b>${esc(im.display_label)}</b> · ${im.canvas_label?'canvas '+esc(im.canvas_label):'canvas label not supplied by repository'} · ${im.width} × ${im.height} px</span><br><a href="${esc(im.src)}" target="_blank" rel="noopener">Open cached JPG</a><a href="${esc(im.viewer||im.manifest)}" target="_blank" rel="noopener">Institution record / viewer ↗</a><a href="${esc(im.manifest)}" target="_blank" rel="noopener">IIIF manifest ↗</a><br><span>${esc(im.institution)} ${esc(im.rights)}</span>`;
@@ -190,7 +193,7 @@ function renderPassage(){
  const p=current.passages[Number(passageSelect.value)||0]; if(!p)return;
  const linked=p.face_images||[];
  const selected=current.images[faceIndex];
- let notice=p.face ? `Text side: ${esc(p.face)}${linked.includes(selected?.src)?' · shown scan matches this passage':' · passage belongs to the other face; scan is not presented as its match'}` : 'No single face assigned by the edition label; consult the institution viewer.';
+ let notice=p.face ? `Text side: ${esc(p.face)}${!linked.length?' · scan correspondence unverified':linked.includes(selected?.src)?' · shown scan matches this passage':' · passage belongs to the other face; scan is not presented as its match'}` : 'No single face assigned by the edition label; consult the institution viewer.';
  document.getElementById('reading').innerHTML=`<h3>${esc(p.label)}</h3><p class="face-note">${notice}</p><div class="parallel">
  <section class="text-card original" dir="rtl"><h4>Original</h4><p>${esc(p.original||'—')}</p></section>
  <section class="text-card hebrew" dir="rtl"><h4>Modern Hebrew</h4><p>${esc(p.he||'—')}</p></section>
@@ -213,8 +216,8 @@ def main():
     if not (CACHE / "inventory.json").is_file():
         raise SystemExit("Missing private inventory. Run scripts/fetch_facsimiles.py first.")
     records = load_records()
-    if len(records) != 4:
-        raise SystemExit(f"Expected 4 pilot records; found {len(records)}")
+    if not records:
+        raise SystemExit("No indexed readings.")
     data = json.dumps(records, ensure_ascii=False).replace("</", "<\\/")
     options = "".join(f'<option value="{esc(r["id"])}">{esc(r["title"])} · {esc(r["shelfmark"])}</option>' for r in records)
     html_doc = f"""<!doctype html>

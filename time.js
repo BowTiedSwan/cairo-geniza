@@ -2,7 +2,7 @@ import {woodcut} from './interior.js';
 import {loadCatalog} from './corpus.js';
 
 const captions={
-  'ascalon-elders':['1100','Ascalon','A ransom appeal','In the summer after Jerusalem fell, the elders of Ascalon wrote to Alexandria. They needed money for captives, books and passage out of danger.'],
+  'ascalon-elders':['1100','Ascalon','A ransom appeal','In the summer after Jerusalem fell, the elders of Ascalon appealed to the community in Fustat. They needed money for captives, books and passage out of danger.'],
   '03-book':['12th c.','Fustat · Findspot','The price of a book','A commentary is on its way. The merchant divides the cost between himself and his correspondent. The note carries no date.'],
   '03-rose':['Mid-12th c.','Fustat · Findspot','Half a raṭl of rose syrup','An order for the bearer, on the other side of a book payment. The dating is an estimate; the place of handover is unknown.'],
   'david-to-moses':['c. 1170','ʿAydhāb','A letter home','On the Red Sea coast, David writes to his brother Moses. He has just seen wounded travelers arrive and knows the news will reach home.'],
@@ -12,13 +12,15 @@ export function chronology(host,{rs,esc,readURL,icon,signal}){
   const scenes=[];
   for(const r of rs){
     for(const ev of r.events.filter(v=>v.dateCE)){
-      scenes.push({r,event:true,year:ev.dateCE.slice(0,4),place:ev.place,title:'Jerusalem falls',copy:'On 15 July, crusaders captured Jerusalem. A Latin eyewitness records the taking of captives. A letter written the following summer tells of efforts to free them.'});
+      const year=ev.dateCE.slice(0,4);
+      scenes.push({r,event:true,year,start:Number(year),place:ev.place,title:ev.name,copy:ev.detail,...ev.timeline});
     }
-    const [year,place,title,copy]=captions[r.id]||[r.date.label,r.places[0]?.name,r.title,r.date.basis];
-    scenes.push({r,year,place,title,copy});
+    const [year,place,title,copy]=captions[r.id]||[r.date.label,r.places[0]?.name||r.genre,r.title,r.date.basis];
+    scenes.push({r,start:r.date.start??Infinity,year,place,title,copy,...r.timeline});
   }
+  scenes.sort((a,b)=>a.start-b.start);
   host.innerHTML=`<div class="exhibit"></div><div class="ribbon">
-    <div class="ticks" role="group" aria-label="Moments in the edited documents">${scenes.map((s,i)=>`<button data-index="${i}"><strong>${esc(s.year)}</strong><span>${esc(s.title)}</span></button>`).join('')}</div>
+    <div class="ticks" role="group" aria-label="Moments ordered by earliest possible year">${scenes.map((s,i)=>`<button data-index="${i}" data-record="${esc(s.r.id)}"><strong>${esc(s.year)}</strong><span>${esc(s.title)}</span></button>`).join('')}</div>
     <div class="playback"><button aria-label="Previous moment">${icon('back')}</button><span></span><button aria-label="Next moment">${icon('arrow')}</button></div>
     </div><button class="long-view">${icon('time')} All centuries ${icon('up')}</button>
     <dialog class="centuries glass"><div class="drawer-top"><span class="rubric">Princeton catalogue</span><button aria-label="Close chronology">${icon('close')}</button></div>
@@ -33,13 +35,13 @@ export function chronology(host,{rs,esc,readURL,icon,signal}){
     illustration.querySelector('svg').setAttribute('preserveAspectRatio','none');
     if(event)illustration.classList.add('event-art');
     exhibit.innerHTML=`<article><span class="rubric">${event?'Historical event':'Document'} · ${esc(place)}</span>
-      <h1>${esc(year)}${year.match(/\d$/)?'<small> CE</small>':''}</h1>
+      <h1 class="${year.length>6?'date-range':''}">${esc(year)}${year.match(/\d$/)?'<small> CE</small>':''}</h1>
       <h2>${esc(title)}</h2><p>${esc(copy)}</p>
-      <a class="ink-btn ${event?'context-event':''}" href="${readURL(r)}${event?'?tab=evidence':''}">${event?'Evidence for 1099':'Read the document'} ${icon('arrow')}</a></article>`;
+      <a class="ink-btn ${event?'context-event':''}" href="${readURL(r)}${event?'?tab=evidence':''}">${event?'Evidence for '+esc(year):'Read the document'} ${icon('arrow')}</a></article>`;
     exhibit.prepend(illustration);
     ticks.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));
     const track=ticks[0].parentNode;
-    track.scrollLeft=ticks[current].offsetLeft-track.offsetLeft-track.clientWidth/2+ticks[current].offsetWidth/2;
+    track.scrollLeft=ticks[current].offsetLeft-track.clientWidth/2+ticks[current].offsetWidth/2;
     host.querySelector('.playback span').textContent=`${String(current+1).padStart(2,'0')} / ${String(scenes.length).padStart(2,'0')}`;
   }
   ticks.forEach((b,i)=>b.onclick=()=>display(i));

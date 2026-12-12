@@ -51,6 +51,7 @@
         {"name": "A departure still in the future", "detail": "On 22 Iyyar David expects to leave around the middle of Ramadan. He hopes he will have covered most of his journey before the letter arrives.", "sources": [{"label": "Date and projected sailing", "url": "https://geniza.princeton.edu/en/documents/9675/", "note": "Verso 21–23; closing margin 7–9."}]}
       ],
       "edition": {
+        "file": "PGPID9675_s890_elbaum_transcription.txt",
         "citation": "Cambridge University Library, Or.1081 J1. Alan Elbaum, digital edition (2022), Princeton Geniza Project, PGPID 9675, v4.32.0.",
         "url": "https://geniza.princeton.edu/en/documents/9675/",
         "rights": "Alan Elbaum and the Princeton Geniza Project. The edition is included in the PGP footnotes dataset, licensed CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). The two translations and reading divisions were made for this chapter. The license does not cover Cambridge photographs.",

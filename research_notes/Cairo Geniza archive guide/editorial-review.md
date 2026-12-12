@@ -1,4 +1,27 @@
-# Editorial review of pilot chapters 01–03
+# Editorial review of chapters 01–08
+
+## 12 December 2026 · Expansion
+
+Five parallel GPT-6 Luna editorial assignments covered three PGPIDs each. Separate Luna reviewers compared drafts to the editions and comparative translations. Incomplete merchant drafts were rejected, the three readings were rewritten from the sources, and the replacement chapter received another independent AI review. The final integration included corrections to dates, passage boundaries, translations, attributions and entity links. This process is **AI-assisted and pending specialist review**.
+
+| Chapter | PGPIDs | Aligned passages | Nonblank edition lines |
+|---|---|---:|---:|
+| 04 · Maimonides | 1525, 23450, 40127 | 11 | 46 |
+| 05 · Legal records | 3508, 8866, 1414 | 9 | 52 |
+| 06 · Fayyūm | 16719, 29029, 29024 | 6 | 36 |
+| 07 · Petitions | 21129, 16795, 39055 | 9 | 31 |
+| 08 · Alexandria | 5969, 2059, 5826 | 21 | 82 |
+| **Added** | **15 records** | **56** | **247** |
+
+`scripts/editions.py check --release .research-cache/footnotes-v1.3.csv` matched all **496 source lines in 19 readings** (92 aligned passages) to the selected `pgp-text` files. It also checked those files against the **Digital Edition** fields in the [licensed v1.3 dataset](https://doi.org/10.5281/zenodo.24723829), ignoring whitespace. These are two exports of the same editions, not independent historical witnesses. For new chapters the check compares ordered nonblank lines after excluding known section headings and stripping outside whitespace. The two opening letters allow within-line passage breaks and use ordered tokens instead. See the [batch workflow](../../README.md#add-a-batch-of-readings).
+
+- **04.** [Miryam’s letter](https://geniza.princeton.edu/en/documents/1525/) contains a greeting to David, not a notice of his death. The indexed interval 1168–77 is inferred. Goitein’s comparison text is Hebrew, Melammed’s English. The wine letter switches from a Hebrew address to Judaeo-Arabic; the responsum covers the selected undertext, not all adjacent writing.
+- **05.** The marriage release is not a payment receipt. The auction amounts sum to 77 dirhams. In the [Esther deed](https://geniza.princeton.edu/en/documents/1414/) the boy’s father is explicit; identifying one payer as his mother depends on catalogue interpretation. Travel expenditure and the synagogue’s use of forty dirhams are distinct clauses.
+- **06.** The catalogue describes a levy on dyeing; Khan reads a guarantee on estates. The registration marks run together in plain text, so the translations use Khan’s division into columns. For [PGP 29029](https://geniza.princeton.edu/en/documents/29029/), compare the 21st, 25th and reported 26th; for [29024](https://geniza.princeton.edu/en/documents/29024/), compare the 3rd and 20th. The disagreement in the totals is unresolved.
+- **07.** [PGP 21129](https://geniza.princeton.edu/en/documents/21129/) does not name Sitt al-Mulk. Its Arabic amount may read one third of a dinar; the supplied translation has three dinars. The [Fatimid reign chronology](https://www.metmuseum.org/toah/hd/isru/hd_isru.htm) supports broad ranges for the other petitions, not the dates or success of individual requests.
+- **08.** Compare Gil’s Hebrew with Udovitch and Rustow where available. Textile readings, the custody of letters and variant addresses remain annotated. [Salama’s letter](https://geniza.princeton.edu/en/documents/5826/) includes the right margin once and the upper-margin request for prices. Its mention of Sicily does not establish a specific port.
+
+## Pilot chapters 01–03
 
 **11 December 2026 · Independent second AI reading, not scholarly sign-off.** All **36 passages** in the four PGP records were read against the cited editions in both modern Hebrew and English. All **249 nonblank edition lines** are represented. The principal chronology correction is that people left Jerusalem with the governor **after** the battle, not during it. No original text was changed. The evidence supports the family relationships as attributed and the commerce chapter’s 10/40 division of the bill.
 

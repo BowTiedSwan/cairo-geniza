@@ -1,0 +1,670 @@
+{
+  "id": "08",
+  "title": "The letters that came by sea",
+  "kicker": "Merchants writing to Nahray · 1040s–1059",
+  "description": "A passenger arrives without the bales. Five ships have sailed, yet the letters on board are still missing. In three dispatches from Alexandria, Marduk and Salama tell Nahray what they have received, what to sell and which letters to forward.",
+  "records": [
+    {
+      "id": "08-marduk-5969",
+      "title": "What neglect have you seen in me?",
+      "shelfmark": "T-S 8J25.14",
+      "pgpid": 5969,
+      "date": {
+        "label": "Mid-Kislev, c. 1040–50",
+        "start": 1040,
+        "end": 1050,
+        "basis": "PGP catalogue display 1040–50; Gil dates 5969 to around 1046. No year is written; bounds index the approximate decade range only."
+      },
+      "language": "Judaeo-Arabic in Hebrew script",
+      "genre": "Merchant letter",
+      "summary": "The bales are still at Rashīd. Marduk asks about a sale of cloth, requests news of the price and protests that Nahray has judged him unfairly. On the back he mentions six garments.",
+      "topics": [
+        "Letters",
+        "Trade",
+        "Shipping",
+        "Correspondence"
+      ],
+      "people": [
+        {
+          "name": "Marduk b. Musa",
+          "role": "Writer and correspondent; signs as Nahray’s loving correspondent."
+        },
+        {
+          "name": "Abū Yaḥyā Nahray b. Nissim",
+          "role": "Addressee in Fustat."
+        },
+        {
+          "name": "Abū l-Faḍl Zakariyā",
+          "role": "Arrives in Alexandria; the bales remain at Rashīd."
+        },
+        {
+          "name": "Abū Isḥaq Avraham b. Faraḥ",
+          "role": "A letter for him arrives with Zakariyā. Gil instead understands it to be from him."
+        },
+        {
+          "name": "Abū l-Ḥajjāj",
+          "role": "Marduk asks Nahray to greet him and request a purchase; whereabouts uncertain."
+        },
+        {
+          "name": "Abū l-Faḍl b. Khalaf al-Andalusī",
+          "role": "Six garments are said to be in his bundle."
+        },
+        {
+          "name": "Abū Sulaymān b. al-Duwayda",
+          "role": "Marduk asks Nahray to convey greetings if he has arrived."
+        },
+        {
+          "name": "Avraham al-Ṭarābulusī",
+          "role": "Recipient of greetings on the verso."
+        }
+      ],
+      "places": [
+        {
+          "name": "Alexandria",
+          "lat": 31.20444,
+          "lon": 29.88,
+          "role": "Writer’s stated location."
+        },
+        {
+          "name": "Fustat",
+          "lat": 30.00472,
+          "lon": 31.2375,
+          "role": "Address destination for Nahray."
+        },
+        {
+          "name": "Būṣīr",
+          "lat": 29.25,
+          "lon": 31.07972,
+          "role": "Abū l-Ḥajjāj may be there."
+        },
+        {
+          "name": "Rosetta",
+          "lat": 31.39944,
+          "lon": 30.41694,
+          "role": "Rashīd (Rosetta), where the bales were still waiting."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Marduk b. Musa",
+          "to": "Abū Yaḥyā Nahray b. Nissim",
+          "type": "Writes a commercial and personal letter",
+          "evidence": "Address and first-person body."
+        }
+      ],
+      "events": [
+        {
+          "name": "The bales are still at Rashīd",
+          "detail": "Zakariyā has arrived without the bales. Marduk also asks about a sale of cloth; the letter does not equate that cloth with the missing shipment.",
+          "sources": [
+            {
+              "label": "PGP document and scholarly edition",
+              "url": "https://geniza.princeton.edu/documents/5969/",
+              "note": "The letter itself; uncertainties and reported information are not treated as independently verified events."
+            }
+          ]
+        },
+        {
+          "name": "Garments sent for sale",
+          "detail": "Six garments with Ibn Khalaf are offered for collection and sale at a stated price of 13 dinars.",
+          "sources": [
+            {
+              "label": "PGP document and scholarly edition",
+              "url": "https://geniza.princeton.edu/documents/5969/",
+              "note": "The letter itself; uncertainties and reported information are not treated as independently verified events."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1040–50",
+        "place": "Alexandria",
+        "title": "Bales left behind",
+        "copy": "Zakariyā has reached Alexandria without the bales. Marduk wants news of a sale and asks why Nahray thinks he has neglected his business."
+      },
+      "edition": {
+        "citation": "Moshe Gil, In the Kingdom of Ishmael (in Hebrew) (1997), vol. 3, #527. Princeton Geniza Project, PGPID 5969, Digital Edition of T-S 8J25.14.",
+        "file": "PGPID5969_s13_gil_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/5969/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All surviving lines in Gil’s digital transcription, including the address. Section headings are given in the passage labels.",
+        "note": "Gil takes shīsh as linen; Udovitch and Rustow translate it as silk. The missing noun after “a pair” is uncertain: Gil reads the purpose as cleaning, the English translation suggests pillows for sleeping. The protest follows PGP’s interpretation of a broken line. On the back we follow Gil’s greeting to the addressee; the other English version names Abū Saʿīd. Compared with Gil’s Hebrew rendering and the English translation by A. L. Udovitch and Marina Rustow."
+      },
+      "images": [
+        {
+          "label": "Letter from Alexandria",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00008-J-00025-00014/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00008-J-00025-00014",
+          "credit": "Cambridge University Library, Genizah collection, T-S 8J25.14.",
+          "reuseTerms": "Consult Cambridge University Library rights and reuse terms before reproduction."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · Mid-Kislev, 1–2",
+          "original": "כתאבי יאסיידי ומולאי אטאל אללה בקאה ואדאם עזה ותאידה וסלאמתה\nוסעאדתה מן אלאסכנדריה אלנצף מן כסלו ערפך אללה ברכתה תם",
+          "en": "My lord and master, may God give you long life and sustain your honor, strength, health and happiness. I write from Alexandria halfway through Kislev. May God let you enjoy the blessings of this month. Now,",
+          "he": "אדוני ורבי, יאריך אלוהים את ימיך וישמור על כבודך, כוחך, בריאותך ואושרך. אני כותב לך מאלכסנדריה באמצע כסלו. יהי רצון שתזכה לברכת החודש הזה. ועתה,"
+        },
+        {
+          "label": "Recto · No reply, 3–6",
+          "original": "[אעל]מך אן כתבת לך עידה כתב ולם נרא לאחדהא גואב ארגו שגל\n[כ]יר אן שא אללה וקד וצל סיידי אבו אלפצל זכריא ולם תצל אלאעדאל\n[ו]אנהא ברשיד באקיה אללה יכתב סלאמתהא וקד סאלתה ען כתאבך\n[ולם] נגד מעה כתאב וערפני אן וצל מעה כתאב לסידי אבי סחק אברהם",
+          "en": "[I must tell] you that I have sent you several letters without seeing a reply to a single one. I hope that something [good] has kept you busy, God willing. My lord Abū l-Faḍl Zakariyā arrived, but not the bales. They are still in Rashīd. May God keep them safe. I asked him about a letter from you [but] found none with him. He told me he had brought a letter for my lord Abū Isḥaq Avraham",
+          "he": "[אודיע] לך שכתבתי לך כמה מכתבים, ולא ראיתי תשובה אפילו לאחד מהם. אני מקווה שדבר [טוב] מעסיק אותך, אם ירצה האל. אדוני אבו אלפצל זכריא הגיע, אבל חבילות הסחורה לא הגיעו. הן עדיין ברשיד. ישמור עליהן האל. שאלתי אותו על מכתב ממך, [אך] לא מצאתי אצלו מכתב. הוא סיפר לי שהביא מכתב לאדוני אבו אסחק אברהם"
+        },
+        {
+          "label": "Recto · Cloth for sale, 7–9",
+          "original": "[בן פ]ראח ונחב תעלמני חדית אלשיש אן כאן אנבאע ותעלמני אסעארה\n[   ] אלמסבוג וליס אתכאלי אלא עלי אללה ועליך פי ביעה ואן וצל סיידי\n[אלשיך אבו] סלימאן בן אלדוידה תקריה סלאמי ואן כאן סיידי אבו אלחגאג חאצר",
+          "en": "[b. F]araḥ. Please tell me what became of the shīsh cloth. Has it sold? Tell me the prices […] for the dyed kind. I have only God and you to rely on to sell it. If my lord [the elder Abū] Sulaymān b. al-Duwayda has arrived, greet him for me. If my lord Abū l-Ḥajjāj is there,",
+          "he": "[בן פ]ראח. אנא ספר לי מה עלה בגורל בד השיש. האם נמכר? כתוב לי מה המחירים […] של הבד הצבוע. במכירתו אין לי על מי לסמוך מלבד אלוהים ואתה. אם הגיע אדוני [השייח׳ אבו] סלימאן בן אלדוידה, מסור לו שלום בשמי. אם אדוני אבו אלחג׳אג׳ נמצא אצלך,"
+        },
+        {
+          "label": "Recto · A reproach, 10–13",
+          "original": "[תקריה סלא]מי ואן כאן פי בוציר ואן כתבת אליה תגעלה ישתרי לי זוג\n[ ] ללכנס לא יכון בד מן דלך וקד בקית יאכי מעתגב\n[ ] ללגיר פי קצא חואיגך אש אלתפריט אלדי ראית פיך\nושק עלי דלך עטים",
+          "en": "[give him my greetings]. And if he is in Būṣīr and you write to him, ask him to get me a pair of […] for cleaning [?]. I cannot do without them. Brother, I am still astonished […] [that you think I put] others first when attending to your business. What neglect have you seen in my dealings with you? This has hurt me deeply.",
+          "he": "[מסור לו את ברכתי]. ואם הוא בבוציר ואתה כותב אליו, בקש ממנו שיקנה לי זוג […] לניקוי [?]. איני יכול לוותר על כך. אחי, אני עדיין תמה […] [שנדמה לך שאני מקדים] אחרים לך כשאני מטפל בענייניך. במה ראית שהזנחתי את ענייניך? נפגעתי מכך מאוד."
+        },
+        {
+          "label": "Verso · Thirteen dinars, 1–5",
+          "original": "[קראת ע]ליך אתם אלסלם וקד כנת כתבת אליך פי כבר אלו אתואב\n[     ] והי צחבת סיידי אבי אלפצל בן כלף אלנדלסי פי וצט רזמה\n[ ]צתהא ועמלת עלי ביעהא ותמנהא גי דינ ואנא עלי\n[      ] כדלך אן כאן לך חאגה תערפני בהא ותקרי אולאד אל\n[ ] ואברהם אלטראבלסי אלסלם ושלום",
+          "en": "[My warmest greetings] to you. I wrote to you before about the six garments […] with my lord Abū l-Faḍl b. Khalaf al-Andalusī, inside a bundle. […] Take them and try to sell them. Their price is thirteen dinars. I […] likewise. If you need anything, tell me. Give my greetings to the children of […] and to Avraham al-Ṭarābulusī. Peace.",
+          "he": "[ברכות חמות] לך. כבר כתבתי לך בעניין ששת הבגדים […] שנמצאים אצל אדוני אבו אלפצל בן כלף האנדלוסי, בתוך צרור. […] קבל אותם ונסה למכור אותם. מחירם שלושה עשר דינרים. ואני […] גם כן. אם אתה זקוק לדבר מה, הודע לי. מסור שלום לילדיו של […] ולאברהם אלטראבלסי. ושלום."
+        },
+        {
+          "label": "Verso · Address",
+          "original": "לסידי ומולאי אבי יחיי נהראי בן נסים נע ואדה מרדוך בן מוסי נע\nאטאל אללה בקאה ואדאם עזה ותאידה אלפצטאט אן שא אללה",
+          "en": "To my lord and master Abū Yaḥyā Nahray son of Nissim, of blessed memory. From his friend Marduk son of Musa, of blessed memory. May God prolong his life and uphold his honor and strength. To Fustat, God willing.",
+          "he": "לאדוני ורבי אבו יחיא נהראי בן נסים נ״ע, מאוהבו מרדוך בן מוסא נ״ע. יאריך אלוהים את ימיו ויקיים את כבודו וכוחו. לפסטאט, אם ירצה האל."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP 5969 · catalogue and dating",
+          "url": "https://geniza.princeton.edu/en/documents/5969/"
+        },
+        {
+          "label": "Selected transcription · PGPID5969_s13_gil_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/05000/5969/PGPID5969_s13_gil_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 5969. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "08-marduk-2059",
+      "title": "A harbour full of letters",
+      "shelfmark": "T-S 8J20.17",
+      "pgpid": 2059,
+      "date": {
+        "label": "5 Elul; year uncertain (catalogue: 1040–50)",
+        "start": 1040,
+        "end": 1050,
+        "basis": "The letter explicitly dates itself to 5 Elul. PGP catalogue gives 1040–1050; the year is not specified in the surviving text."
+      },
+      "language": "Judaeo-Arabic in Hebrew script",
+      "genre": "Merchant letter",
+      "summary": "Marduk reports arrivals at Alexandria and accounts for letters still at sea. A greeting in the name of Barukh leads into a request to forward a copy to Nissim.",
+      "topics": [
+        "Letters",
+        "Trade",
+        "Shipping",
+        "Correspondence"
+      ],
+      "people": [
+        {
+          "name": "Marduk b. Musa",
+          "role": "Writer, signing as Nahray’s good friend."
+        },
+        {
+          "name": "Abū Yaḥyā Nahray b. Nissim",
+          "role": "Addressee in Fustat."
+        },
+        {
+          "name": "Abū Isḥaq Barhūn b. Ṣāliḥ",
+          "role": "A letter for him arrives and is held with the others."
+        },
+        {
+          "name": "Nissim b. Benaya",
+          "role": "Intended recipient of the enclosed copy."
+        },
+        {
+          "name": "Abū Yaḥyā b. al-Sakā al-Mahdawī",
+          "role": "Passenger on al-Mufaḍḍal al-Ḥayfī’s qārib; name reading uncertain."
+        },
+        {
+          "name": "Al-Mufaḍḍal al-Ḥayfī",
+          "role": "Associated with the qārib arriving from al-Mahdiyya."
+        },
+        {
+          "name": "Barhūn b. Ismāʿīl",
+          "role": "Reported passenger aboard Ibn al-Manajjā’s qārib."
+        },
+        {
+          "name": "Ibn al-Manajjā",
+          "role": "Owner/identifier of the qārib carrying Barhūn and companions."
+        },
+        {
+          "name": "Abū Isḥaq Avraham b. Faraḥ",
+          "role": "PGP identifies his handwriting, distinct from the sender named on the back."
+        },
+        {
+          "name": "Barukh (PGP 2059)",
+          "role": "Introduces himself in a first-person greeting on the recto."
+        }
+      ],
+      "places": [
+        {
+          "name": "Alexandria",
+          "lat": 31.20444,
+          "lon": 29.88,
+          "role": "PGP identifies Alexandria as the origin. The letter itself says “my usual place.”"
+        },
+        {
+          "name": "Fustat",
+          "lat": 30.00472,
+          "lon": 31.2375,
+          "role": "PGP locates Nahray in Fustat; the address says “his usual residence.”"
+        },
+        {
+          "name": "al-Mahdiyya",
+          "lat": 35.5,
+          "lon": 11.07,
+          "role": "Ships depart from this port."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Marduk b. Musa",
+          "to": "Abū Yaḥyā Nahray b. Nissim",
+          "type": "Writes and forwards correspondence",
+          "evidence": "Address and first-person body."
+        },
+        {
+          "from": "Abū Isḥaq Avraham b. Faraḥ",
+          "to": "Marduk b. Musa",
+          "type": "Acts as scribe",
+          "evidence": "Handwriting attribution in PGP catalogue."
+        },
+        {
+          "from": "Barukh (PGP 2059)",
+          "to": "Nissim b. Benaya",
+          "type": "Asks that a copy be forwarded to",
+          "evidence": "The request follows Barukh’s greeting (recto 13–15). The address identifies the enclosure with Nissim b. Benaya."
+        }
+      ],
+      "events": [
+        {
+          "name": "Ships and correspondence",
+          "detail": "Five ships had sailed from al-Mahdiyya; Marduk reports which letters have arrived and promises to hold Nahray’s mail.",
+          "sources": [
+            {
+              "label": "PGP document and scholarly edition",
+              "url": "https://geniza.princeton.edu/documents/2059/",
+              "note": "The letter itself; uncertainties and reported information are not treated as independently verified events."
+            }
+          ]
+        },
+        {
+          "name": "A copy awaits forwarding",
+          "detail": "A request following Barukh’s greeting asks that a copy be forwarded to Nissim and its delivery reported.",
+          "sources": [
+            {
+              "label": "PGP document and scholarly edition",
+              "url": "https://geniza.princeton.edu/documents/2059/",
+              "note": "The letter itself; uncertainties and reported information are not treated as independently verified events."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1040–50",
+        "place": "Alexandria",
+        "title": "A harbour full of letters",
+        "copy": "A boat from al-Mahdiyya brings news of five earlier sailings. Who has Nahray’s letters? A second voice adds a request about an enclosure."
+      },
+      "edition": {
+        "citation": "Moshe Gil, In the Kingdom of Ishmael (in Hebrew) (1997), vol. 3, #529, pp.764-766. Princeton Geniza Project, PGPID 2059, Digital Edition of T-S 8J20.17.",
+        "file": "PGPID2059_s13_gil_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/2059/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All surviving lines in Gil’s digital transcription, including the address. Section headings are given in the passage labels.",
+        "note": "Gil’s transcription is used throughout; PGP also lists a Goitein edition. In lines 7–9 Gil and Udovitch–Rustow differ on the direction of the mail and who has it. We follow the latter, leaving the difficult word כיטי unresolved. The address names Mordekhai (Marduk); the switch to Barukh on the front is preserved. Compared with Gil’s Hebrew rendering and the English translation by A. L. Udovitch and Marina Rustow."
+      },
+      "images": [
+        {
+          "label": "A harbour full of letters",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00008-J-00020-00017/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00008-J-00020-00017",
+          "credit": "Cambridge University Library, Genizah collection, T-S 8J20.17.",
+          "reuseTerms": "Consult Cambridge University Library rights and reuse terms before reproduction."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · 5 Elul, 1–3",
+          "original": "בסם אללה אלעט'ים\nכתאבי יאסיידי ומולאי אטאל אללה בקאך ואדאם עזך ותאיידך וסלאמתך\nמן אלמסתקר לה' כלון מן אלול ואלחאל סלאמה ונעמה ואלחמד ללה רב אלעאלמין",
+          "en": "In the name of God, the Almighty. My lord and master, may God grant you long life and preserve your honor, strength and health. I write from my usual place, five days into Elul, in good health and good circumstances. Praise be to God, Lord of all worlds.",
+          "he": "בשם האל האדיר. אדוני ורבי, יאריך אלוהים את ימיך וישמור על כבודך, כוחך ובריאותך. אני כותב ממקום מושבי הרגיל, בחמישה באלול. אני בריא וטוב לי, השבח לאל ריבון העולמים."
+        },
+        {
+          "label": "Recto · The boat from al-Mahdiyya, 4–7",
+          "original": "ולמא כאן פי יומנא האד'ה וצל קארב אלמפצ'ל אלחיפי מן אלמהדיה ווצל\nפיה אבו יחיי בן אלסכ'א אל[מ]הדוי(?) ודכר אן אקלע קבלה ה' מראכב אללה יאתי\nבהא [סאלמה] אן שא אללה ותרך בקיה אלמראכב עלי אלאקלאע אללה יכתב\nסלאמה אלגמיע ולם אגד לך מעה כתאב לאן אקלע כיטי קבלה ד'כר",
+          "en": "Just today the boat of al-Mufaḍḍal al-Ḥayfī came in from al-Mahdiyya. Aboard was Abū Yaḥyā b. al-Sakā al-Mahdawī [?]. He says five ships sailed before him. May God bring them [safely], God willing. When he left, the others were about to sail. May God keep them all safe. He had no letter for you that I could find, since [others?] had sailed first. He said",
+          "he": "היום ממש הגיעה מאלמהדיה סירתו של אלמפצל אלחיפי. עמה הגיע אבו יחיא בן אלסכא אלמהדוי [?]. לדבריו חמש אוניות הפליגו לפניו. יביא אותן אלוהים [בשלום], אם ירצה האל. כשעזב עמדו שאר האוניות להפליג. ישמור האל על כולן. לא מצאתי אצלו מכתב בשבילך, כי [אחרים?] הפליגו לפניו. הוא סיפר"
+        },
+        {
+          "label": "Recto · Passengers and mail, 8–10",
+          "original": "אן צאחבך פי כל נעמה וסיידי אבו אסחק ברהון וואלדה וברהון בן אסמעיל\nפי קארב בן אלמנגִי רכבו ומא ענדי כתבך אלי מעהם ווצל כתאב אלי\nסיידי אבי אסחק ברהון בן צאלח והו מע אלכתב ואנא אחרס לך פי גמיע",
+          "en": "that your associate is doing very well. My lord Abū Isḥaq Barhūn, his father and Barhūn b. Ismāʿīl took Ibn al-Manajjā’s boat. I do not have the letters for you that are with them. A letter came for my lord Abū Isḥaq Barhūn b. Ṣāliḥ. It is with the other letters. I will keep safe for you everything",
+          "he": "שמצבו של שותפך מצוין. אדוני אבו אסחק ברהון, אביו וברהון בן אסמעיל הפליגו בסירתו של אבן אלמנג׳י. המכתבים המיועדים לך שנמצאים אצלם אינם בידי. הגיע מכתב לאדוני אבו אסחק ברהון בן צאלח, והוא מונח עם שאר המכתבים. אשמור בשבילך על כל מה"
+        },
+        {
+          "label": "Recto · A promise to write, 11–12",
+          "original": "מא יצל אליך אן שא אללה ומא ענדי מא אכתב לך בה ומא יתגדד מן\nאלאכבאר כתבת בה וכיר יכון אן שא אללה קראת עליך אתם סלם",
+          "en": "that comes for you, God willing. I have nothing else to write about. If there is any news, I will write. May it be good, God willing. My warmest greetings to you.",
+          "he": "שיגיע עבורך, אם ירצה האל. אין לי עוד על מה לכתוב. אם יגיעו ידיעות חדשות אכתוב לך. הלוואי שיהיו טובות, אם ירצה האל. דרישת שלום חמה לך."
+        },
+        {
+          "label": "Recto · Barukh’s greeting, 13–15",
+          "original": "ואנא מחבך ברוך אכצך באתם סלם וכתבת כתאב אלי סיידי אבי אל\nפרג נסים נסכה כתאב וצל אליה פאריד אלחפץ' בה ואנפאד'ה\nאליה ותד'כרה פי כתבך אן שא אללה לאעלם וצולה אליה ואלאכבאר",
+          "en": "And I, your friend Barukh, send you my warmest greetings. I have written to my lord Abū l-Faraj Nissim, copying a letter that came for him. Please look after it and send it on to him. Mention it in your letters, God willing, so I know it has reached him. As for the news,",
+          "he": "ואני, אוהבך ברוך, שולח לך ברכות חמות. כתבתי לאדוני אבו אלפרג׳ נסים העתק של מכתב שהגיע בשבילו. אנא שמור עליו ושלח אותו אליו. הזכר זאת במכתביך, אם ירצה האל, כדי שאדע שהגיע לידיו. ובעניין החדשות,"
+        },
+        {
+          "label": "Right margin · A bundle withheld, 1–6",
+          "original": "אכבאר צאלחה\nוללה אלחמד עלי\nדלך ותד'כר אל\nאכסייא אן חבס\nאחד רזמה\n[            ] לך",
+          "en": "the news is good, and I thank God for it. You mention the cloaks, that someone held back a bundle […] for you.",
+          "he": "החדשות טובות, ותודה לאל על כך. הזכרת את הגלימות, שמישהו עיכב צרור […] בשבילך."
+        },
+        {
+          "label": "Right margin · Closing, 7–9",
+          "original": "ואללה וחסבי\nתקתי באללה\nובה אסתעין",
+          "en": "God is enough for me. I place my trust in God and ask His help.",
+          "he": "די לי באלוהים. בו אני בוטח וממנו אני מבקש עזרה."
+        },
+        {
+          "label": "Verso · Address and enclosure",
+          "original": "לסיידי ומולאי אבו יחיי נהראי בן נסים נ'ע'          מן מרדכי בן מוסי נ'ע'\nאטאל אללה בקאה ואדאם עזה ותאידה               מסתקרה אן שא אללה        דרגה כתאב נסים\nבן בנאיה",
+          "en": "To my lord and master Abū Yaḥyā Nahray son of Nissim, of blessed memory, from Mordekhai son of Musa, of blessed memory. May God prolong his life and preserve his honor and strength. To his usual residence, God willing. Enclosed: a letter of Nissim b. Benaya.",
+          "he": "לאדוני ורבי אבו יחיא נהראי בן נסים נ״ע, מאת מרדכי בן מוסא נ״ע. יאריך אלוהים את ימיו וישמור על כבודו וכוחו. למקום מושבו הקבוע, אם ירצה האל. מצורף מכתב של נסים בן בניה."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP 2059 · catalogue and dating",
+          "url": "https://geniza.princeton.edu/en/documents/2059/"
+        },
+        {
+          "label": "Selected transcription · PGPID2059_s13_gil_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/02000/2059/PGPID2059_s13_gil_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 2059. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "08-salama-5826",
+      "title": "Send it to Jerusalem at once",
+      "shelfmark": "T-S 10J4.2",
+      "pgpid": 5826,
+      "date": {
+        "label": "25 August 1059",
+        "start": 1059,
+        "end": 1059,
+        "basis": "The date is written in the letter: Wednesday, 13 Elul. PGP’s catalogue conversion gives 25 August 1059; the year is explicit in the catalogue dating, while the letter itself supplies the day and month."
+      },
+      "language": "Judaeo-Arabic in Hebrew script",
+      "genre": "Merchant letter",
+      "summary": "Writing from Alexandria, Salama reports letters and ships arriving or expected from al-Mahdiyya and Sfax, including one said to have entered Sicily. He asks Nahray to forward a Maghribi letter to Jerusalem and send market prices.",
+      "topics": [
+        "Letters",
+        "Trade",
+        "Shipping",
+        "Correspondence"
+      ],
+      "people": [
+        {
+          "name": "Salama b. Musa ha-Ṣafāqisī",
+          "role": "Writer and signer; identified as the Sfaxian by the address."
+        },
+        {
+          "name": "Abū Yaḥyā Nahray b. Nissim",
+          "role": "Addressee in Fustat; asked to forward a letter and report prices."
+        },
+        {
+          "name": "Abū Isḥaq Avraham b. Faraḥ",
+          "role": "Receives the delivered letters and purses, according to the writer."
+        },
+        {
+          "name": "Abū l-Faḍl Barukh",
+          "role": "Sender of a letter carried aboard the emir’s ship; following text is damaged."
+        },
+        {
+          "name": "Abū Isḥaq Barhūn b. Musa al-Ṭāhartī",
+          "role": "Carries letters from al-Mahdiyya for Nahray."
+        },
+        {
+          "name": "Abū ʿAlī Ḥasūn b. Yaḥyā",
+          "role": "Intended recipient in Jerusalem of the enclosed copy of a Maghribi letter."
+        },
+        {
+          "name": "Amīn al-Dawla",
+          "role": "Emir named in connection with a ship; personal identity is not specified."
+        },
+        {
+          "name": "Ibn al-Shiryānī",
+          "role": "Associated with the ship carrying Barhūn and letters; exact relationship uncertain."
+        },
+        {
+          "name": "Ibn al-ʿAwwād",
+          "role": "Name associated with a ship reported to have sailed toward/into Sicily."
+        }
+      ],
+      "places": [
+        {
+          "name": "Alexandria",
+          "lat": 31.20444,
+          "lon": 29.88,
+          "role": "PGP locates the writer at Alexandria. In the letter he is waiting beneath the lighthouse."
+        },
+        {
+          "name": "Fustat",
+          "lat": 30.00472,
+          "lon": 31.2375,
+          "role": "Destination for the letter to Nahray; prices requested for the Egyptian market."
+        },
+        {
+          "name": "al-Mahdiyya",
+          "lat": 35.5,
+          "lon": 11.07,
+          "role": "Letters carried by Barhūn came from here; two ships are expected."
+        },
+        {
+          "name": "Sfax",
+          "lat": 34.74,
+          "lon": 10.75972,
+          "role": "Three additional ships are reported from here; writer is identified as Sfaxian."
+        },
+        {
+          "name": "Sicily",
+          "role": "A ship is reported to have entered Sicily; the text does not specify Palermo.",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jerusalem",
+          "lat": 31.77667,
+          "lon": 35.23417,
+          "role": "Destination to which Nahray is asked to forward the enclosed letter."
+        },
+        {
+          "name": "Maghrib",
+          "role": "Region from which the copied letter is said to have arrived.",
+          "lat": null,
+          "lon": null
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Salama b. Musa ha-Ṣafāqisī",
+          "to": "Abū Yaḥyā Nahray b. Nissim",
+          "type": "Writes a commercial letter and requests forwarding and market information",
+          "evidence": "Address; recto body and margins."
+        },
+        {
+          "from": "Salama b. Musa ha-Ṣafāqisī",
+          "to": "Abū ʿAlī Ḥasūn b. Yaḥyā",
+          "type": "Sends an enclosed letter for forwarding to Jerusalem",
+          "evidence": "Recto, lines 13–14 and right margin."
+        },
+        {
+          "from": "Abū Isḥaq Barhūn b. Musa al-Ṭāhartī",
+          "to": "Abū Yaḥyā Nahray b. Nissim",
+          "type": "Carries letters",
+          "evidence": "Recto, lines 7–8."
+        },
+        {
+          "from": "Abū l-Faḍl Barukh",
+          "to": "Abū Yaḥyā Nahray b. Nissim",
+          "type": "Sends a letter carried aboard the emir’s ship",
+          "evidence": "Recto, lines 4–6; wording around the cargo is damaged."
+        }
+      ],
+      "events": [
+        {
+          "name": "Ships bring letters",
+          "detail": "Letters for Nahray arrive through several vessels; more ships are expected from al-Mahdiyya and Sfax.",
+          "sources": [
+            {
+              "label": "PGP document and scholarly edition",
+              "url": "https://geniza.princeton.edu/documents/5826/",
+              "note": "The letter itself; uncertainties and reported information are not treated as independently verified events."
+            }
+          ]
+        },
+        {
+          "name": "Urgent forwarding to Jerusalem",
+          "detail": "Salama asks Nahray to send a copied Maghribi letter to Ḥasūn in Jerusalem.",
+          "sources": [
+            {
+              "label": "PGP document and scholarly edition",
+              "url": "https://geniza.princeton.edu/documents/5826/",
+              "note": "The letter itself; uncertainties and reported information are not treated as independently verified events."
+            }
+          ]
+        },
+        {
+          "name": "Market intelligence requested",
+          "detail": "Salama asks for prices of oil, dirhams, flax, spices and gold in Fustat.",
+          "sources": [
+            {
+              "label": "PGP document and scholarly edition",
+              "url": "https://geniza.princeton.edu/documents/5826/",
+              "note": "The letter itself; uncertainties and reported information are not treated as independently verified events."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1059",
+        "place": "Alexandria",
+        "title": "Before Salama sails",
+        "copy": "Waiting beneath the lighthouse, Salama begs Nahray to forward a letter to Jerusalem. In the upper margin he asks for market prices."
+      },
+      "edition": {
+        "citation": "Moshe Gil, In the Kingdom of Ishmael (in Hebrew) (1997), vol. 4, #747. Princeton Geniza Project, PGPID 5826, Digital Edition of T-S 10J4.2.",
+        "file": "PGPID5826_s20_gil_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/5826/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All surviving lines in Gil’s digital transcription, including the address. Section headings are given in the passage labels.",
+        "note": "Gil, vol. 4, no. 747. We retain Amīn al-Dawla and Sicily as transcribed; Gil’s Hebrew rendering has Ḥiṣn al-Dawla and Palermo. The address gives the Hebrew form Solomon son of Moses, rendered Salama b. Musa in the catalogue. The commodity readings in the top margin follow Gil’s interpretation. Compared with Gil’s Hebrew rendering."
+      },
+      "images": [
+        {
+          "label": "Before Salama sails",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-J-00004-00002/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00010-J-00004-00002",
+          "credit": "Cambridge University Library, Genizah collection, T-S 10J4.2.",
+          "reuseTerms": "Consult Cambridge University Library rights and reuse terms before reproduction."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · Wednesday, 13 Elul, 1–3",
+          "original": "סידי ומולאי אטאל אללה בקאך ואדאם סלאמתך ונעמתך ומן חסן אלתופיק לא אכלאך תק[ד]מת כתבי\nאליך ארגו וצולהא ואלגואב מני באלקרב וכתאבי הדא אליך יום אלך ליג כלון מן אלול ען\nחאל סלאמ[ה ונ]עמה נסלה אלמזיד מן פצלה נעלמך יאמולאי אן קד וצל ל[הנא]",
+          "en": "My lord and master, may God lengthen your days, preserve your health and prosperity and always grant you success. I sent you letters earlier. I hope they arrived and a reply is on its way to me. I write on Wednesday, thirteen days into Elul. I am [well and] thriving; we ask Him for still more of His favor. My lord, I must tell you that [here] there arrived",
+          "he": "אדוני ורבי, יאריך אלוהים את ימיך, ישמור על בריאותך ועל רווחתך ויעניק לך הצלחה תמיד. כבר שלחתי אליך מכתבים. אני מקווה שהגיעו ושתשובתך בדרך אליי. אני כותב לך ביום רביעי, י״ג באלול. שלומי [טוב ו]טוב לי, ואנו מבקשים שיוסיף לנו מחסדו. אדוני, אודיע לך כי הגיעה [לכאן]"
+        },
+        {
+          "label": "Recto · Purses and a letter, 4–6",
+          "original": "פי הדא אלאס[בוע] קבל הדא אלכתאב ביום מרכב מולאי אל<א>מיר אמין אלדולה אלדי\nכאנו פיה [     ] וקר וצל לך פיה בעין צרר וכתאב מן סידי אבו אלפצל\nברוך [ ] וקבץ אלגמיע סידי אבו יצחק אברהם בן פראח תם וצלת לך כתב",
+          "en": "this [week], the day before I wrote this, the ship of my lord the emir Amīn al-Dawla. Aboard were […] and on it came purses for you and a letter from my lord Abū l-Faḍl Barukh […]. My lord Abū Isḥaq Avraham b. Faraḥ took delivery of it all. Then more letters came for you",
+          "he": "הש[בוע], יום לפני כתיבת מכתב זה, אונייתו של אדוני האמיר אמין אלדולה. היו בה […] ובה הגיעו בשבילך כיסי כסף ומכתב מאדוני אבו אלפצל ברוך […]. את הכול קיבל אדוני אבו יצחק אברהם בן פראח. אחר כך הגיעו בשבילך עוד מכתבים"
+        },
+        {
+          "label": "Recto · Ships still expected, 7–9",
+          "original": "צ[חב]ה סידי אבו יצחק ברהון בן מוסי תאהרתי מן אלמהדיה פי מרכב בן אלשריאני\nוקבצהא איצא סידי אבו יצחק אברהם בן פראח ארגו וצול אלגמיע אליך וקד דכרו\nאן תרכו באלמהדיה מרכבין עלי אלוצול תם איצא מן ספאקץ ג מראכב",
+          "en": "with my lord Abū Isḥaq Barhūn b. Musa al-Ṭāhartī from al-Mahdiyya, aboard Ibn al-Shiryānī’s ship. My lord Abū Isḥaq Avraham b. Faraḥ received these too. I hope everything has reached you. They say that they left two ships in al-Mahdiyya that are due here, and three more are expected from Sfax.",
+          "he": "עם אדוני אבו יצחק ברהון בן מוסא התאהרתי מאלמהדיה, באוניית אבן אלשריאני. גם אותם קיבל אדוני אבו יצחק אברהם בן פראח. אני מקווה שהכול הגיע לידיך. לדבריהם השאירו באלמהדיה שתי אוניות שאמורות להגיע לכאן, ועוד שלוש צפויות להגיע מספאקס."
+        },
+        {
+          "label": "Recto · Under the lighthouse, 10–14",
+          "original": "מנהא מרכב אבן אלעואד אקלע וקד דכרו אן דכל סקליה ארגו וצולה סאלם\nואלגמיע קבל אקלאענא וק[ד] עולת עלי אלסיר עלי כל חאל ונחן יאסרין\nתחת אלמנאוה אוגו מן אללא חסן אלתופיק לנא וכל ישראיל וכתבך מני באלקרב\nבחאלך וסלאמתך וגמיע חואיגך לאני לך פיהא סארך וצחבת כתאבי הדא\nיאמולאי כתאב לסידי אבי עלי חסון בן יחיי נחב תקצי חאגתי פי תוגיהה",
+          "en": "Among them is Ibn al-ʿAwwād’s ship. It sailed and they say it put in at Sicily. I hope it arrives safely, and all the others too, before we sail. I have decided to leave whatever happens. We are waiting beneath the lighthouse. May God grant us and all Israel good fortune. I hope to hear from you soon about your circumstances, your health and everything you need to buy. Such news would please me. With this, my lord, comes a letter for my lord Abū ʿAlī Ḥasūn b. Yaḥyā. Please do me the favor of sending it on",
+          "he": "ביניהן אוניית אבן אלעואד. היא הפליגה ולדבריהם נכנסה לסיציליה. אני מקווה שתגיע בשלום, היא וכל האחרות, לפני שנפליג. החלטתי לצאת לדרך בכל מקרה. אנחנו ממתינים מתחת למגדלור. הלוואי שיזמן אלוהים הצלחה לנו ולכל ישראל. אני מקווה לקבל בקרוב מכתבים ממך על מצבך, על שלומך ועל כל מה שעליך לקנות. אשמח לשמוע על כך. למכתבי, אדוני, מצורף מכתב לאדוני אבו עלי חסון בן יחיא. אנא עשה לי טובה ושלח אותו"
+        },
+        {
+          "label": "Right margin · A plea for speed, 1–9",
+          "original": "ללקדס מסרע\nאללה אללה תם אללה\nואללה לאן לה פיה\nחאגה אכידה\nלא תגפל ענה\nפי תוגיהה והו\nנסכה כתאב\nוצל אליה מן\nאלגרב",
+          "en": "to Jerusalem at once. For God’s sake, for God’s sake, again I beg you by God! He needs it urgently. Do not forget to forward it. It is a copy of a letter that came for him from the Maghrib.",
+          "he": "לירושלים במהירות. למען השם, למען השם, ושוב אני משביע אותך באלוהים! הוא זקוק לו בדחיפות. אל תשכח להעביר אותו. זהו העתק של מכתב שהגיע בשבילו מהמגרב."
+        },
+        {
+          "label": "Upper margin · Prices in Fustat, 1–10",
+          "original": "נחב יצל אלי\nכתאב בסער\nאלזית במצר\nואלדרה כיף\nתסוא ואלכתאן\nוגמיע אלאסקאט\nואלדהב ושולם\nומולאי אלרב אלגליל\nאלסלאם וסאדאתי\nאצהארך אלסל[אם]",
+          "en": "Please write to tell me the price of oil in Miṣr [Fustat], the value of dirhams [?] and the prices of flax, all kinds of spices and gold. Peace. Greetings to my lord the distinguished rabbi, and [greetings] to my lords, your relations by marriage.",
+          "he": "אנא כתוב לי מה מחיר השמן במצרים [פסטאט], מה שווי הדרהמים [?] ומה מחיריהם של הפשתן, כל מיני התבלינים והזהב. ושלום. דרישת שלום לאדוני הרב הנכבד ו[שלום] לאדוניי, קרוביך מצד הנישואים."
+        },
+        {
+          "label": "Verso · Address",
+          "original": "לסידי ומולאי אל[גליל] אבי יחיי נהראי בר נסים נע מן שאכר תפצלה שלמה בר משה בר יצחק נע\nאטאל אללה בקאה ואדאם סלאמתה ונעמתה [אלאס]פאקצי",
+          "en": "To my [illustrious] lord and master Abū Yaḥyā Nahray son of Nissim, of blessed memory. From one grateful for his kindness, Solomon son of Moses son of Isaac, of blessed memory, the [S]faxian. May God grant him long life, health and prosperity.",
+          "he": "לאדוני ורבי [הנכבד] אבו יחיא נהראי בר נסים נ״ע, מאת המכיר לו טובה, שלמה בר משה בר יצחק נ״ע, ה[ס]פאקסי. יאריך אלוהים את ימיו וישמור על שלומו ורווחתו."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP 5826 · catalogue and dating",
+          "url": "https://geniza.princeton.edu/en/documents/5826/"
+        },
+        {
+          "label": "Selected transcription · PGPID5826_s20_gil_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/05000/5826/PGPID5826_s20_gil_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 5826. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Fetch allowed, bounded private-study facsimiles for the named pilot witnesses.
+"""Fetch bounded private-study facsimiles for explicitly selected witnesses.
 
-Only manifests explicitly attached to chapters 01-03 are considered. Raw
+Only pilot witnesses and individually reviewed Cambridge records are considered. Raw
 manifests and derivatives are confined to .research-cache/facsimiles/.
 """
 import hashlib
@@ -17,7 +17,7 @@ from urllib.parse import urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CACHE = ROOT / ".research-cache" / "facsimiles"
-CHAPTERS = (("01", "Ascalon letter"), ("02", "David letter"), ("03", "B 4066"))
+CAMBRIDGE = {1525,23450,40127,3508,8866,1414,16719,29029,29024,21129,16795,39055,5969,2059,5826}
 MAX_EDGE = 1800
 UA = "CairoGenizaPrivateResearch/1.0 (personal noncommercial study)"
 
@@ -104,22 +104,39 @@ def main():
     inventory = {
         "schema": "cairo-geniza.private-facsimile-inventory.v1",
         "retrieved_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "scope": "Only explicitly linked pilot witness manifests in chapters 01-03; no collection crawl.",
+        "scope": "Pilot witnesses and selected Cambridge fragments in the edited chapters; no collection crawl.",
         "max_edge_px": MAX_EDGE,
         "items": [],
     }
     manifests_seen = set()
-    for chapter, witness in CHAPTERS:
-        record = json.loads((ROOT / f"data/chapters/{chapter}.json").read_text())
+    directory = ROOT / "data/chapters"
+    allowed = {int(r["id"]):r["iiif"] for r in json.loads((ROOT / "data/catalog.json").read_text())
+               if int(r["id"]) in CAMBRIDGE}
+    old = CACHE / "inventory.json"
+    previous = {i["manifest_url"]:i for i in json.loads(old.read_text())["items"]} if old.is_file() else {}
+    for filename in json.loads((directory / "index.json").read_text()):
+        record = json.loads((directory / filename).read_text())
+        chapter, witness = record["id"], record["title"]
         records = record.get("records", [record]) if isinstance(record, dict) else []
         for rec in records:
             for image in rec.get("images", []):
                 manifest_url = image.get("manifest")
                 if not manifest_url or manifest_url in manifests_seen:
                     continue
+                if chapter not in {"01","02","03"} and manifest_url not in allowed.get(rec["pgpid"],[]):
+                    continue
                 manifests_seen.add(manifest_url)
+                existing = previous.get(manifest_url)
+                if existing and existing["canvases"] and all(
+                    c["status"]=="saved" and (ROOT / c["path"]).is_file() and
+                    hashlib.sha256((ROOT / c["path"]).read_bytes()).hexdigest()==c["sha256"]
+                    for c in existing["canvases"]
+                ):
+                    inventory["items"].append(existing)
+                    continue
                 item = {
                     "chapter": chapter, "witness": witness,
+                    "retrieved_at_utc": inventory["retrieved_at_utc"],
                     "label": image.get("label", ""), "viewer_url": image.get("url"),
                     "manifest_url": manifest_url,
                     "rights": image.get("reuseTerms") or image.get("credit", ""),

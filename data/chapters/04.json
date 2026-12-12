@@ -1,0 +1,491 @@
+{
+  "id": "04",
+  "title": "A sister writes to Maimonides",
+  "kicker": "Maimonides and his circle · Three fragments",
+  "description": "Miryam has heard nothing from her son. Could her brother Moses find him? A second letter reports where some wine was left. A third fragment preserves a legal answer in Moses’s own hand.",
+  "records": [
+    {
+      "id": "04-miryam",
+      "title": "Miryam asks Moses for news of her son",
+      "shelfmark": "T-S 10J18.1",
+      "pgpid": 1525,
+      "date": {
+        "label": "c. 1168–77 CE",
+        "start": 1168,
+        "end": 1177,
+        "basis": "PGP’s indexed range combines Moses’s activity in Egypt with the greeting to his brother David, whose death the catalogue places in 1177. The letter gives no year. The greeting is not a report of his death."
+      },
+      "language": "Judaeo-Arabic in Hebrew script, with Hebrew formulae",
+      "genre": "Family letter",
+      "summary": "Miryam writes to her brother Moses about her son, whose whereabouts and news she does not know. She asks Moses to find him, send him her letter with a message of admonition, and write back; the scribe adds greetings of his own.",
+      "topics": [
+        "Siblings",
+        "Mothers and children",
+        "Letters",
+        "Maimonides family"
+      ],
+      "people": [
+        {
+          "name": "Miryam Maimonides",
+          "role": "Sender; identifies herself as Moses’s sister."
+        },
+        {
+          "name": "Moses Maimonides",
+          "role": "Recipient; Miryam asks him to seek news of her son."
+        },
+        {
+          "name": "David Maimonides",
+          "role": "The scribe sends greetings to David, calling him Moses’s brother."
+        },
+        {
+          "name": "Miryam’s son",
+          "role": "Unnamed; his whereabouts are unknown to Miryam and she has received no letter from him."
+        },
+        {
+          "name": "Jacob the cantor’s son",
+          "role": "Scribe, who identifies himself at the end and adds greetings."
+        },
+        {
+          "name": "Jamila",
+          "role": "Possible reading in Melammed’s translation of a damaged greeting."
+        }
+      ],
+      "places": [],
+      "relationships": [
+        {
+          "from": "Miryam Maimonides",
+          "to": "Moses Maimonides",
+          "type": "sister of",
+          "basis": "Letter itself",
+          "evidence": "Opening: מרים אוכתך, “Miriam, your sister.”"
+        },
+        {
+          "from": "Miryam’s son",
+          "to": "Miryam Maimonides",
+          "type": "son of",
+          "basis": "Letter itself",
+          "evidence": "Miryam refers to “my son” and says she has received no news or letter from him; he remains unnamed."
+        },
+        {
+          "from": "David Maimonides",
+          "to": "Moses Maimonides",
+          "type": "brother of",
+          "basis": "Letter and catalogue identification",
+          "sources": [
+            {
+              "label": "PGP 1525",
+              "url": "https://geniza.princeton.edu/en/documents/1525/"
+            },
+            {
+              "label": "David to Moses · PGP 9675",
+              "url": "https://geniza.princeton.edu/en/documents/9675/"
+            }
+          ],
+          "evidence": "The margin explicitly calls David “your brother.” Compare David’s own letter to Moses (PGP 9675)."
+        }
+      ],
+      "events": [
+        {
+          "name": "Miryam asks Moses to find her son",
+          "detail": "Miryam says she has no news of her son and asks Moses to discover where he is, send him her letter and urge him to write back.",
+          "sources": [
+            {
+              "label": "PGP 1525 · digital edition and catalogue",
+              "url": "https://geniza.princeton.edu/en/documents/1525/",
+              "note": "Main text and margin; the request is partly damaged."
+            }
+          ]
+        },
+        {
+          "name": "The scribe adds family greetings",
+          "detail": "The son of Jacob the cantor inserts greetings to Moses’ household, including David and the sisters.",
+          "sources": [
+            {
+              "label": "PGP 1525 · digital edition",
+              "url": "https://geniza.princeton.edu/en/documents/1525/",
+              "note": "Margin and closing lines distinguish the scribe’s voice from Miryam’s."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1168–77",
+        "place": "Family letter",
+        "title": "Miryam asks after her son",
+        "copy": "Miryam asks Moses to locate her son and press him to write. The surviving letter gives no place or exact year."
+      },
+      "edition": {
+        "citation": "S. D. Goitein, \"A New Autograph by Maimonides and a Letter to him from his Sister Miriam\" (in Hebrew), Tarbiz / תרביץ 32, no. 2 (1963), pp. 189-190. Princeton Geniza Project, PGPID 1525, Digital Edition of T-S 10J18.1.",
+        "file": "PGPID1525_s53_goitein_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/1525/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All surviving main text, margin, verso address, and recorded greetings; original editorial headings are represented in passage labels.",
+        "note": "Goitein’s Hebrew and Renée Levine Melammed’s English translations inform the readings here. The broken margin includes stray reversed English annotations in the PGP export; these are left intact, not translated as part of the letter. Melammed reads a possible greeting to Jamila. The scribe adds greetings in his own voice."
+      },
+      "images": [
+        {
+          "label": "T-S 10J18.1 · manuscript image",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00010-J-00018-00001/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00010-J-00018-00001",
+          "credit": "Cambridge University Library, Taylor-Schechter Genizah Collection, T-S 10J18.1. Consult Cambridge’s item-specific reproduction terms before reuse."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · address and opening blessing, lines 1–4",
+          "original": "אלחכם אלמעטם רבנא משה שצ מלתזמה תעטימך (!) מרים אוכתך\nאדאם אללה רפעה מולאי וסידי ותאגי וצוי ופכרי ו (\nועלא דרגתה ואסמי בהגתה וזין חצרתה בטאעתה ולא (זאל\nעאליא ודכרה סאמיא וסעדה מתנאהיא... (",
+          "he": "לחכם הנעלה, רבנו משה, ישמרהו צורו, [מאת] מרים, אחותך, החייבת בהאדרתך.\nיתמיד האל את רוממות אדוני ומורי, כתרי, אורי ותפארתי, ו[…]; יגדיל את מעלתו, ירומם את תפארתו ויקשט את הדרו ביראתו, ולעולם לא יחדל להיות נעלה, ושמו [לא יחדל להיות] רם ואושרו בשיאו…",
+          "en": "To the exalted sage, our master Moses—may his Rock preserve him—[from] Miryam, your sister, who continually seeks your exaltation.\nMay God perpetuate the standing of my lord and master, my crown, my light and my glory, and […]; may He raise his rank, heighten his splendor and adorn his dignity through obedience to Him, and may he never cease to be exalted, his name lofty and his happiness at its height…"
+        },
+        {
+          "label": "Recto · Miryam’s distress, lines 5–9",
+          "original": "אעלי ולו ראיתני לם תמיזני מן סו חאלי ועצים ..... (וסבב\nדלך אלולד אלדי לי אלדי עמית עני אכבארה וצאר מתל (מן\nפי ביר פלם יצלני קט מנה כתאב ולא חצלת לה (\nולא נעלם לה מסתקר וצרת בסבב דלך באכיה\nצאימה ומצא הו עני ונסאני ואלהאהה (!) עני.. (",
+          "he": "הלוואי שתראני; לא תכירני מרוב מצבי הרע ועוצמת […] והסיבה לכך היא בני, שחדלו להגיע אליי ידיעותיו, והוא כאילו […] בבור. לא הגיע אליי ממנו מעולם מכתב, ולא […]\nואיני יודעת היכן הוא יושב. משום כך נעשיתי בוכה וצמה. הוא עזב אותי, שכח אותי והסיח דעתו ממני (!) […]",
+          "en": "If only you could see me: you would not recognize me, so wretched is my state and so great […] The cause is my son, whose news has vanished from me; he has become like someone […] in a well. No letter from him has ever reached me, nor […]\nI do not know where he has settled. Because of this I have become weeping and fasting. He left me, forgot me and turned his attention away from me (!) […]"
+        },
+        {
+          "label": "Recto · request for Moses’ help, lines 10–17",
+          "original": "כיר אם גירה וא.. לם ילקיני ענה שי פא(\nפהו מקדמה ..ן כנת פי כיר פלא אסת(\nולם נחסב מנך אלא אן תכון לי פי דלך מ(\nאן נצאבך מלם וחקך אעטם\nאלמ.. אלתרביה\nלי בחאלה וחית מסתקרה..( הל\nהו פי אלמוצע אלמזדאן בך פ(\nלי ואן כאן הוא גאיבא פי מוצע (אכר פאנפד",
+          "he": "לטוב או לרע. דבר לא […] הסיח את דעתי ממנו […]. הוא מנהיג […]. אילו הייתי בטוב, לא הייתי […]. פניתי אליך רק משום שתוכל [לעזור] לי בעניין הזה […]. מעמדך […] וזכותך גדולה […] החינוך […]. [ספר] לי מה שלומו והיכן הוא גר. האם הוא במקום המתכבד בנוכחותך? […] ואם הוא נמצא במקום [אחר], שלח",
+          "en": "for better or worse. Nothing […] has taken my mind off him […]. He is a leader […]. If I were well, I would not […]. I turned to you only because you could [help] me in this matter […]. Your standing […] and your merit are great […] upbringing […]. [Tell] me how he is and where he lives. Is he in the place honored by your presence? […] If he is away in [another] place, send"
+        },
+        {
+          "label": "Recto · send him her letter, lines 18–19",
+          "original": "לה כתאבי וכתאב מן קבלך באלוצ(יה\nפעסי יכאתבני ויערפני גליה אכב(ארה...",
+          "he": "לו את מכתבי, בצירוף מכתב עצה ממך. אולי יכתוב לי ויספר לי בבירור מה שלומו.",
+          "en": "him my letter, with a letter of advice from you. Perhaps he will write and tell me plainly how he is."
+        },
+        {
+          "label": "Margin · request for a reply",
+          "original": "וכתאב מן קבלך לי בפצלך פליס יעגזך מן יוצלה תערפני גמיע אמורה תשרח בדלך צדרי\nותסכת בכאי ותשפי גלילי וענאי פעלת מאנא מתפצלא ואל(סלאם אל...אל)אעז אלאכד עלי מולאי וסידי\n(......) עבידך יכצוך באתם אלסלאם ותכץ בסלאם גמ(יעכם ? ואקרא סלאמי ע)לי דויד אכיך וכואתך\nצאנהם אלל(ה... nrot) אפצל אלסלאם (וכאתבה פלוני בן :eb yam .nrot) יעקב חזן יקרא עלי",
+          "he": "אנא שלח לי גם מכתב משלך. ודאי תוכל למצוא מי שימסור אותו. ספר לי את כל הקורות אותו, וכך תרגיע את לבי, תשקיט את בכיי ותקל את מכאוביי. עשה עמי את החסד הזה. דרישת שלום חמה לאדוני ורבי. [הסופר:] […] עבדיך שולחים את מיטב ברכותיהם. מסור את ברכתי ל[ג׳מילה?], לדוד אחיך ולאחיותיך, ישמרם האל […]. הכותב, [פלוני בן] יעקב החזן, מוסר",
+          "en": "Please send me a letter yourself. Surely you can find someone to deliver it. Tell me all about him. That will ease my heart, quiet my weeping and relieve my anguish. Do me this kindness. My warmest greetings to my lord and master. [The scribe:] […] Your servants send their best greetings. Give my regards to [Jamila?], to David your brother and to your sisters, may God protect them […]. The writer, [so-and-so son of] Jacob the cantor, sends"
+        },
+        {
+          "label": "Top margin · The scribe’s greeting continues",
+          "original": "גמיעכם אלסלאם",
+          "he": "דרישת שלום לכולכם.",
+          "en": "greetings to you all."
+        },
+        {
+          "label": "Verso · Address",
+          "original": "...אל) מעטם אלסנד אלמכרם סידנא ועמאדנא אלאקדם מרנא ורבנא (משה ה...\nהמופלא הכתר המעולה בן כבוד רבנו מימון זצל ירום הודו (ויגדל כבודו ?)",
+          "he": "[אל] הנעלה, המשען המכובד, אדוננו ועמודנו הקדום, מורנו ורבנו [משה ה…], המופלא, הכתר המעולה, בן כבוד רבנו מימון זצ״ל; ירום הודו [ויגדל כבודו?].",
+          "en": "[To] the exalted one, the honored support, our lord and ancient pillar, our master and teacher [Moses …], the outstanding one, the excellent crown, son of our honored master Maimon, of blessed memory; may his splendor rise [and his honor grow?]."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP 1525 · catalogue and scholarship",
+          "url": "https://geniza.princeton.edu/en/documents/1525/",
+          "note": "Catalogue descriptions, authorship, dating context and linked editions."
+        },
+        {
+          "label": "Cambridge IIIF manifest",
+          "url": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-00010-J-00018-00001",
+          "note": "Item metadata and links to the manuscript images."
+        },
+        {
+          "label": "Selected transcription · PGPID1525_s53_goitein_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/01000/1525/PGPID1525_s53_goitein_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 1525. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "04-wine",
+      "title": "“The wine was deposited with Umm Manṣūr”",
+      "shelfmark": "T-S Misc.28.98",
+      "pgpid": 23450,
+      "date": {
+        "label": "Ca. 1168–1204 CE",
+        "start": 1168,
+        "end": 1204,
+        "basis": "PGP dates the fragment by the period of Maimonides’ activity in Egypt; no year is written. The range is contextual, not a date of the wine deposit."
+      },
+      "language": "Hebrew and Judaeo-Arabic",
+      "genre": "Letter fragment",
+      "summary": "After an elaborate Hebrew blessing addressed to Moses, the writer says Moses’ letter arrived and was understood: the wine had been deposited with Umm Manṣūr. The surviving fragment does not identify the writer or what happened next.",
+      "topics": [
+        "Wine",
+        "Deposits",
+        "Letters",
+        "Maimonides"
+      ],
+      "people": [
+        {
+          "name": "Moses Maimonides",
+          "role": "Addressee, named in the Hebrew address."
+        },
+        {
+          "name": "Umm Manṣūr",
+          "role": "Woman with whom the wine was deposited; her identity is not established by this fragment."
+        },
+        {
+          "name": "Correspondent about the wine (PGP 23450)",
+          "role": "Writer; says Moses’ letter arrived and was understood."
+        }
+      ],
+      "places": [],
+      "relationships": [
+        {
+          "from": "Correspondent about the wine (PGP 23450)",
+          "to": "Moses Maimonides",
+          "type": "Replies to",
+          "basis": "Letter itself",
+          "evidence": "The text says “the letter of my master has arrived. I read it and understood its contents.”"
+        },
+        {
+          "from": "Correspondent about the wine (PGP 23450)",
+          "to": "Umm Manṣūr",
+          "type": "Reports wine deposited with",
+          "basis": "Letter itself",
+          "evidence": "The text says “this wine was deposited with Umm Manṣūr”; it does not name who deposited or collected it."
+        }
+      ],
+      "events": [
+        {
+          "name": "A letter reports where the wine was left",
+          "detail": "The writer tells Moses that the wine was deposited with Umm Manṣūr; the fragment ends before the account is complete.",
+          "sources": [
+            {
+              "label": "Ashur’s edition and translation",
+              "url": "https://www.lib.cam.ac.uk/collections/departments/taylor-schechter-genizah-research-unit/fragment-month/fragment-month-13-3",
+              "note": "The extant Judaeo-Arabic lines and the fragment’s context."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1168–1204",
+        "place": "Letter fragment",
+        "title": "Wine with Umm Manṣūr",
+        "copy": "An unnamed correspondent tells Moses that wine was deposited with Umm Manṣūr; the fragment gives no exact date or location."
+      },
+      "edition": {
+        "citation": "Amir Ashur, \"A new letter to Maimonides, T-S Misc.28.98,\" Fragment of the Month (2010). Princeton Geniza Project, PGPID 23450, Digital Edition of T-S Misc.28.98.",
+        "file": "PGPID23450_s1098_ashur_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/23450/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All twelve surviving lines of the verso in Ashur’s transcription: eight lines of Hebrew address and blessing, then four of Judaeo-Arabic.",
+        "note": "The source ends after “Umm Manṣūr”; no outcome is supplied. The scholarly Ashur translation was consulted as a cross-check. The writer and Umm Manṣūr are not further identified; no place of writing is given."
+      },
+      "images": [
+        {
+          "label": "T-S Misc.28.98 · Cambridge manuscript image",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-MISC-00028-00098/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-MISC-00028-00098",
+          "credit": "Cambridge University Library, Taylor-Schechter Genizah Collection, T-S Misc.28.98. Consult Cambridge’s item-specific reproduction terms before reuse."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Verso · Hebrew address and blessing, lines 1–8",
+          "original": "ממלוך הדרת יקרת צפירת תפארת הוד ועטרת\nוצניף כותרת מרנו ורבנו משה הרב ה[גדול]\nהפטיש החזק ה[...]ו שמים יאריך אלהינו\nימיו בטוב ושנותיו בנעימים בזכות איש\nבא בימים ונעקד כשה [תמי]ם ומכהן [ב]אורים\nותומים וכן יהי רצון מלפני צור עולמים:\nשיהיה לו מעוז ומחסה בזכות אהרן ומשה:\nועוד יהיה לו מגן ועזרה בזכות דניאל ועזרא:",
+          "he": "מאת עבד הדרת הכבוד היקרה, ציצית התפארת, ההוד והעטרה,\nוהטורבן המוכתר, מורנו ורבנו משה, הרב הגדול,\nהפטיש החזק, ה[…] שמים. יאריך אלוהינו\nאת ימיו בטוב ואת שנותיו בנעימים, בזכות האיש\nבא בימים, והנעקד כשה תמים, והכהן באורים\nובתומים. וכן יהי רצון מלפני צור העולמים:\nשיהיה לו מעוז ומחסה בזכות אהרן ומשה;\nויהיה לו עוד מגן ועזרה בזכות דניאל ועזרא.",
+          "en": "From the servant of the precious honor, diadem of glory, splendor and crown,\nthe crowning turban: our master and teacher Moses, the great rabbi,\nthe mighty hammer, […] heaven. May our God prolong\nhis days in prosperity and his years in delight, by the merit of the man\nadvanced in years, the one bound like an unblemished lamb, and the priest with Urim\nand Thummim. May this be the will of the Rock of Ages:\nmay He be his refuge and shelter by the merit of Aaron and Moses,\nand his shield and aid by the merit of Daniel and Ezra.",
+          "originalLang": "he"
+        },
+        {
+          "label": "Verso · Judaeo-Arabic report, lines 9–12",
+          "original": "וגיר דלך יא מולאי אלדי תריד עלמה אן\nוצל כתאב אלמולא וקראתה ופהמת\nמצ׳מונה ודלך יא אכי אן הדא אלנביד\nכאן מודוע ענד אם מנצור ...",
+          "he": "ועוד, אדוני, מה שאתה מבקש לדעת הוא שמכתב אדוני הגיע; קראתי אותו והבנתי את תוכנו. והעניין, אחי, הוא שהיין הזה היה מופקד אצל אום מנצור […].",
+          "en": "Furthermore, my lord, what you want to know is this: your letter arrived; I read it and understood its contents. The matter, my brother, is that this wine was deposited with Umm Manṣūr […]",
+          "originalLang": "jrb"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP 23450 · catalogue",
+          "url": "https://geniza.princeton.edu/en/documents/23450/",
+          "note": "Fragment description, date basis, language and Cambridge image links."
+        },
+        {
+          "label": "Cambridge IIIF manifest",
+          "url": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-MISC-00028-00098",
+          "note": "Item metadata and links to the manuscript images."
+        },
+        {
+          "label": "Selected transcription · PGPID23450_s1098_ashur_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/23000/23450/PGPID23450_s1098_ashur_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 23450. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "04-responsum",
+      "title": "“He is liable to lashes”: a responsum in Maimonides’ hand",
+      "shelfmark": "T-S AS 221.306",
+      "pgpid": 40127,
+      "date": {
+        "label": "Ca. 1168–1204 CE",
+        "start": 1168,
+        "end": 1204,
+        "basis": "PGP dates the responsum by Maimonides’ period of activity in Egypt and identifies the hand as his; the fragment itself gives no year."
+      },
+      "language": "Judaeo-Arabic in Hebrew script",
+      "genre": "Legal query and responsum",
+      "summary": "A damaged legal query asks what penalty applies to a man who cursed another and his deceased father. In the answer, Maimonides says that if he cursed him or his father, he is liable to lashes; the fragment preserves an incomplete continuation.",
+      "topics": [
+        "Responsa",
+        "Jewish law",
+        "Insults",
+        "Maimonides"
+      ],
+      "people": [
+        {
+          "name": "Moses Maimonides",
+          "role": "Respondent; the hand is identified as his by the catalogue and scholarly edition."
+        },
+        {
+          "name": "Unnamed questioner",
+          "role": "Communal authority or leader, as described by PGP; asks about the appropriate penalty."
+        },
+        {
+          "name": "Unnamed complainant",
+          "role": "Man whom the offender allegedly cursed, along with his late father."
+        },
+        {
+          "name": "Unnamed accused man",
+          "role": "Subject of the legal question; the query and ruling are partly damaged."
+        }
+      ],
+      "places": [
+        {
+          "name": "Fustat",
+          "lat": 30.00472,
+          "lon": 31.2375,
+          "role": "PGP catalogue context identifies the responsum as written in Fustat; this is not inferred from the repository."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Moses Maimonides",
+          "to": "Unnamed questioner",
+          "type": "Answers legal query from",
+          "basis": "Catalogue and document",
+          "sources": [
+            {
+              "label": "PGP 40127",
+              "url": "https://geniza.princeton.edu/en/documents/40127/"
+            }
+          ],
+          "evidence": "The text marks the answer אלג׳ואב (“the answer”) and the catalogue identifies the document as Maimonides’ responsum."
+        },
+        {
+          "from": "Unnamed accused man",
+          "to": "Unnamed complainant",
+          "type": "Accused of cursing",
+          "basis": "Surviving query",
+          "evidence": "The English scholarly translation renders the question as asking about a man who cursed the complainant and his late father."
+        }
+      ],
+      "events": [
+        {
+          "name": "A legal question about a curse",
+          "detail": "The question asks what liability follows from cursing a man and his deceased father; the query has substantial losses.",
+          "sources": [
+            {
+              "label": "Friedman and Ashur · Fragment of the Month",
+              "url": "https://www.lib.cam.ac.uk/collections/departments/taylor-schechter-genizah-research-unit/fragment-month/fragment-month-15-2",
+              "note": "Edition, interpretation and identification of the autograph."
+            }
+          ]
+        },
+        {
+          "name": "Maimonides rules on lashes",
+          "detail": "In the surviving answer, the offender is liable to lashes if he cursed the man or his father; additional wording is incomplete.",
+          "sources": [
+            {
+              "label": "PGP 40127",
+              "url": "https://geniza.princeton.edu/en/documents/40127/",
+              "note": "Responsum transcription, translation and catalogue description."
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "year": "1168–1204",
+        "place": "Fustat",
+        "title": "Maimonides answers a legal query",
+        "copy": "A question about cursing a man and his late father receives a ruling of lashes. The fragment is in Maimonides’ hand."
+      },
+      "edition": {
+        "citation": "Mordechai Akiva Friedman and Amir Ashur, \"A newly-discovered autograph responsum of Maimonides, lower script of a pseudo-palimpsest colophon: T-S AS 221.306–307,\" Fragment of the Month (2012). Princeton Geniza Project, PGPID 40127, Digital Edition of T-S AS 221.306.",
+        "file": "PGPID40127_s1118_friedman-ashur_transcription.txt",
+        "url": "https://geniza.princeton.edu/en/documents/40127/scholarship/",
+        "rights": "Source text: Princeton Geniza Project Datasets v1.3, footnotes.csv, CC BY-NC 4.0. Passage divisions and modern Hebrew and English renderings are the atlas editors’ work. Image rights are separate.",
+        "scope": "All lines in the transcribed recto, including the query, answer heading and unfinished final clause.",
+        "note": "Line breaks, diacritics, editorial brackets, gaps and spelling are retained exactly in the transcription. The Friedman–Ashur scholarly translation and discussion were consulted as cross-checks. The catalogue describes additional mirrored text from the adjacent fragment T-S AS 221.307; that separate text is not part of this transcription or translation."
+      },
+      "images": [
+        {
+          "label": "T-S AS 221.306 · Cambridge manuscript image",
+          "url": "https://cudl.lib.cam.ac.uk/view/MS-TS-AS-00221-00306/1",
+          "manifest": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-AS-00221-00306",
+          "credit": "Cambridge University Library, Taylor-Schechter Genizah Collection, T-S AS 221.306. Consult Cambridge’s item-specific reproduction terms before reuse."
+        }
+      ],
+      "passages": [
+        {
+          "label": "Recto · end of question, lines 1–4",
+          "original": "עליה ובדר מנה עליהִ וִעלי ואלדִה\nאלמתופא בלשון קללהִ [יורינו] רבינו\nמא ילזמה חק עלי תגריחה (?) בלשון\nהרע ושכרו כפול מן השמים",
+          "he": "עליו, ובשל כעסו תקף אותו ואת אביו —\nהמנוח — בלשון קללה. [יורנו] רבנו,\nמה עליו לפי הדין, לאחר שגידף אותו (?) בלשון\nהרע? ושכרו כפול מן השמים.",
+          "en": "[…] against him, and in anger he assailed him and his late father with a curse. [Instruct us,] our master: what is he liable for, having defamed him (?) with slander? May your reward be doubled in heaven."
+        },
+        {
+          "label": "Recto · answer and surviving ruling, lines 5–8",
+          "original": "אלג׳ואב\nאן כאן לענה או לואלדה (?) ב...\nולו ב... פילזמה מלקות\nואן כאן א.... פי צ׳רב",
+          "he": "התשובה:\nאם קילל אותו או את אביו (?) ב[…],\nואפילו ב[…], הוא חייב מלקות;\nואם […] בעניין הכאה […]",
+          "en": "The answer:\nIf he cursed him or his father (?) in […],\neven in […], he is liable to lashes;\nand if […] in a matter of striking […]"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PGP 40127 · catalogue and edition",
+          "url": "https://geniza.princeton.edu/en/documents/40127/",
+          "note": "Catalogue date and place context, attribution, translation and linked fragment."
+        },
+        {
+          "label": "Cambridge IIIF manifest",
+          "url": "https://cudl.lib.cam.ac.uk/iiif/MS-TS-AS-00221-00306",
+          "note": "Item metadata and links to the manuscript images."
+        },
+        {
+          "label": "Fustat gazetteer entry",
+          "url": "https://geniza.princeton.edu/en/places/fustat/",
+          "note": "Coordinates are a gazetteer reference point, not a precise manuscript location."
+        },
+        {
+          "label": "Selected transcription · PGPID40127_s1118_friedman-ashur_transcription.txt",
+          "url": "https://github.com/princetongenizalab/pgp-text/blob/f3479c81be27200040e03088e4ab169d75c7409d/40000/40127/PGPID40127_s1118_friedman-ashur_transcription.txt"
+        },
+        {
+          "label": "Princeton Geniza Project Datasets v1.3",
+          "url": "https://doi.org/10.5281/zenodo.24723829",
+          "note": "Digital Edition, document_id 40127. The transcription matches this release apart from whitespace."
+        },
+        {
+          "label": "CC BY-NC 4.0 · terms",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    }
+  ]
+}

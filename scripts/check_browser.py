@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Interaction smoke checks. Run with the atlas server open and Playwright installed."""
 import argparse
+import json
 from pathlib import Path
+from urllib.parse import quote
 from playwright.sync_api import sync_playwright, expect
 
 
@@ -11,6 +13,10 @@ def main():
     args.add_argument("--screenshots",type=Path)
     args=args.parse_args()
     if args.screenshots: args.screenshots.mkdir(parents=True,exist_ok=True)
+    directory = Path(__file__).resolve().parents[1] / "data/chapters"
+    chapters = [json.loads((directory / f).read_text()) for f in json.loads((directory / 'index.json').read_text())]
+    readings = [r for chapter in chapters for r in chapter["records"]]
+    place_count = len({place["name"] for r in readings for place in r["places"] if place.get("lat") is not None})
     with sync_playwright() as pw:
         chrome=Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
         browser=pw.chromium.launch(executable_path=str(chrome) if chrome.is_file() else None)
@@ -18,13 +24,13 @@ def main():
         errors=[]
         p.on("pageerror",lambda e: errors.append(str(e)))
         p.goto(args.url)
-        expect(p.locator(".city")).to_have_count(9)
+        expect(p.locator(".city")).to_have_count(place_count)
         p.evaluate("document.fonts.ready")
         p.evaluate("Promise.all(Array.from(document.querySelectorAll('.field img'),im=>im.decode()))")
         p.evaluate("Promise.allSettled(document.getAnimations().filter(a=>a.effect.getTiming().iterations!==Infinity).map(a=>a.finished))")
         if args.screenshots:p.screenshot(path=args.screenshots/"atlas-desktop.png",full_page=True)
         p.locator(".city.jerusalem").click()
-        expect(p.locator(".folio-item")).to_contain_text("Home of the captives")
+        expect(p.locator(".folio-item").filter(has_text="Home of the captives")).to_have_count(1)
         p.get_by_role("button",name="Close documents").click()
         p.emulate_media(reduced_motion="reduce")
         p.get_by_role("button",name="Show all places").click()
@@ -34,6 +40,9 @@ def main():
                 const r=m.getBoundingClientRect();return r.width>0&&r.left>=box.left&&r.right<=box.right&&r.top>=box.top&&r.bottom<=box.bottom});
             }""")
         assert all_places_in_frame()
+        p.get_by_role("button",name="Madīnat al-Fayyūm · 3 documents").click()
+        expect(p.locator(".folio-item")).to_have_count(3)
+        p.get_by_role("button",name="Close documents").click()
         p.locator('[data-tool=tilt]').click()
         expect(p.locator('[data-tool=tilt]')).to_have_attribute("aria-pressed","false")
         p.get_by_role("button",name="Reset map").click()
@@ -50,6 +59,9 @@ def main():
         expect(p.locator(".desk-row").first.locator(".desk-id")).to_contain_text("PGP 444",timeout=20000)
         p.goto(args.url+"#atlas")
         p.get_by_role("button",name="Timeline",exact=True).click()
+        expect(p.locator('.ticks button[data-record]')).to_have_count(len(readings)+sum(bool(e.get('dateCE')) for r in readings for e in r['events']))
+        expect(p.locator(".exhibit h1")).to_contain_text("1013")
+        p.locator('[data-record="ascalon-elders"]').first.click()
         expect(p.locator(".context-event")).to_contain_text("1099")
         p.keyboard.press("ArrowRight")
         expect(p.locator(".exhibit h1")).to_contain_text("1100")
@@ -59,6 +71,7 @@ def main():
         expect(p.locator('input[name=from]')).to_have_value('1101')
         expect(p.locator('.pager').first).to_contain_text('2,846')
         p.goto(args.url+"#atlas?view=time")
+        p.locator('[data-record="ascalon-elders"]').first.click()
         p.locator(".context-event").click()
         expect(p.locator("#reader-panel")).to_contain_text("Gesta Francorum")
         p.get_by_role("button",name="Read the text").click()
@@ -88,7 +101,37 @@ def main():
         expect(p.locator('.desk-evidence a[href*="PGPID5221_"][href$=".txt"]').first).to_be_visible()
         p.get_by_role("button",name="Reset",exact=True).click()
         p.locator("select[name=available]").select_option("local")
-        expect(p.locator(".desk-row")).to_have_count(4)
+        expect(p.locator(".pager").first).to_contain_text(f"of {len(readings)} results")
+        p.goto(args.url+"#chapters")
+        expect(p.locator(".chapter-card")).to_have_count(len(chapters))
+        p.goto(args.url+"#chapter/07")
+        p.locator(".mini-atlas").click()
+        expect(p.locator(".ticks button")).to_have_count(3)
+        p.locator('[data-mode="map"]').click()
+        expect(p.locator(".invitation")).to_contain_text("No recorded location")
+        p.locator("#browse").click()
+        expect(p.locator(".record-line")).to_have_count(3)
+        p.goto(args.url+"#atlas?view=time&period=13")
+        expect(p.locator('.ticks button')).to_have_count(sum(r['date']['start'] <= 1300 and r['date']['end'] >= 1201 for r in readings if r['date']['start']))
+        p.goto(args.url+"#read/david-to-moses")
+        p.get_by_label("Reading columns").select_option("all")
+        for r in readings:
+            p.goto(args.url+"#read/"+r["id"])
+            expect(p.locator(".detail-banner h1")).to_have_text(r["title"])
+            expect(p.locator(".parallel-group")).to_have_count(len(r["passages"]))
+            expect(p.locator(".parallel-group .passage-text")).to_have_count(3*len(r["passages"]))
+            if r["language"] == "Arabic":
+                expect(p.locator('.parallel-group .passage-text[lang="ar"]')).to_have_count(len(r["passages"]))
+            p.get_by_role("button",name="Manuscript images").click()
+            expect(p.locator('#reader-panel a[href="'+r['images'][0]['url']+'"]').first).to_be_visible()
+        p.keyboard.press("Control+k")
+        search.fill("PGPID 1525")
+        search.press("Enter")
+        expect(p.locator(".detail-banner h1")).to_contain_text("Miryam")
+        p.goto(args.url+"#entities/people/Moses%20Maimonides")
+        expect(p.locator('.annotation h3 a')).to_have_count(4)
+        p.goto(args.url+"#entities/people/"+quote("Abū Yaḥyā Nahray b. Nissim"))
+        expect(p.locator('.annotation h3 a')).to_have_count(3)
         p.goto(args.url+"#archive-map?place=Jerusalem")
         expect(p.locator(".archive-map__metrics")).to_contain_text("5,909",timeout=20000)
         expect(p.locator(".archive-map__list-head")).to_contain_text("Jerusalem")
@@ -99,7 +142,7 @@ def main():
         for width in [390,320]:
             p.set_viewport_size({"width":width,"height":844})
             p.goto(args.url+"#atlas")
-            expect(p.locator(".city")).to_have_count(9)
+            expect(p.locator(".city")).to_have_count(place_count)
             assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"),f"horizontal overflow: {width}"
             if args.screenshots and width==390:p.screenshot(path=args.screenshots/"atlas-mobile.png",full_page=True)
             p.get_by_role("button",name="Show all places").click()
@@ -107,7 +150,7 @@ def main():
             p.get_by_role("button",name="Timeline",exact=True).click()
             expect(p.locator(".exhibit .folio-art svg")).to_be_visible()
             p.get_by_role("button",name="Next moment").click()
-            expect(p.locator(".exhibit h1")).to_contain_text("1100")
+            expect(p.locator(".ticks button").nth(1)).to_have_attribute("aria-pressed","true")
             assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
         p.goto(args.url+"#read/david-to-moses")
         p.get_by_label("Reading columns").select_option("all")

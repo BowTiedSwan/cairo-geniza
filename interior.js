@@ -1,9 +1,14 @@
-// Three small woodcuts for the reading room. The skylines are illustrations,
+// Small woodcuts for the reading room. The skylines are illustrations,
 // not reconstructions of the places or reproductions of the manuscripts.
 const scenes = {
   '01': { place: 'Jerusalem', sky: '#f0d7b4', far: '#d9ac84', mid: '#bf7857', dark: '#783d30', sun: '#c6562f' },
   '02': { place: 'ʿAydhāb', sky: '#dbe4d9', far: '#afc8bc', mid: '#659795', dark: '#204d51', sun: '#d88b51' },
-  '03': { place: 'Fustat', sky: '#efe1b9', far: '#d7bd85', mid: '#a6945c', dark: '#495138', sun: '#d18b3b' }
+  '03': { place: 'Fustat', sky: '#efe1b9', far: '#d7bd85', mid: '#a6945c', dark: '#495138', sun: '#d18b3b' },
+  '04': { place: 'Fustat', sky: '#f0d7b4', far: '#d9ac84', mid: '#bf7857', dark: '#783d30', sun: '#c6562f' },
+  '05': { place: 'Fustat', sky: '#efe1b9', far: '#d7bd85', mid: '#a6945c', dark: '#495138', sun: '#d18b3b' },
+  '06': { place: 'Fayyūm', sky: '#dbe4d9', far: '#afc8bc', mid: '#659795', dark: '#204d51', sun: '#d88b51' },
+  '07': { place: 'Fatimid court', sky: '#f0d7b4', far: '#d9ac84', mid: '#bf7857', dark: '#783d30', sun: '#c6562f' },
+  '08': { place: 'Alexandria', sky: '#dbe4d9', far: '#afc8bc', mid: '#659795', dark: '#204d51', sun: '#d88b51' }
 };
 
 const repeat = (count, draw) => Array.from({length: count}, (_, i) => draw(i)).join('');
@@ -31,6 +36,91 @@ function palm(x, y, scale) {
 }
 
 function city(id, hatch) {
+  if (id === '04') return `
+    <path d="M0 220Q132 189 284 219T640 199V300H0Z" fill="var(--mid)"/>
+    ${skyline(18,207,7,.82)}${skyline(490,205,5,.82)}
+    <g transform="translate(178 83)" stroke-width="2.5">
+      <path d="M20 20Q20 5 38 5H248Q266 5 266 20V190H20Z" fill="#f3e5c7"/>
+      <path d="M14 18H272M32 29V182M254 29V182" fill="none"/>
+      <path d="M72 58Q72 31 104 31Q136 31 136 58V172H72Z" fill="currentColor"/>
+      <path d="M81 58Q81 39 104 39Q127 39 127 58V166H81Z" fill="#e8c89c"/>
+      <path d="M168 56Q168 37 190 37Q212 37 212 56V172H168Z" fill="currentColor"/>
+      <path d="M178 56Q178 46 190 46Q202 46 202 56V166H178Z" fill="#e8c89c"/>
+      <path d="M55 89h-5v-6h5m170 6h-5v-6h5" fill="none"/>
+    </g>
+    <g transform="translate(283 205) rotate(-5)" stroke-width="2">
+      <path d="M0 0h105v69H0z" fill="#f7e6c6"/><path d="M0 0l53 36L105 0M0 69l36-34m69 34L69 35" fill="none"/>
+      <path d="M16 17h27m-27 8h20m38-8h14" fill="none" stroke="var(--mid)"/>
+    </g>
+    <g transform="translate(443 202)" stroke-width="2">
+      <path d="M15 17h25l5 14q20 25 14 46H-3q-6-21 14-46z" fill="#d88b51"/>
+      <path d="M19 17V4h17v13M-1 75h62M8 41h39" fill="none"/>
+      <path d="M25 42q6 7 12 0" fill="none" stroke="#f3e5c7"/>
+    </g>`;
+  if (id === '05') return `
+    <path d="M0 215L150 188L310 213L476 181L640 207V300H0Z" fill="var(--mid)"/>
+    ${skyline(12,207,8,.75)}${skyline(530,208,5,.72)}
+    <g transform="translate(126 126)" stroke-width="2.5">
+      <path d="M0 22Q0 0 22 0H366Q388 0 388 22V130H0Z" fill="#f3e5c7"/>
+      <path d="M0 22H388M18 29v94m352-94v94" fill="none"/>
+      <path d="M36 58Q36 36 64 36Q92 36 92 58V123H36ZM145 58Q145 36 173 36Q201 36 201 58V123H145ZM254 58Q254 36 282 36Q310 36 310 58V123H254Z" fill="currentColor"/>
+      <path d="M45 59Q45 44 64 44Q83 44 83 59V119H45ZM154 59Q154 44 173 44Q192 44 192 59V119H154ZM263 59Q263 44 282 44Q301 44 301 59V119H263Z" fill="#e8cf9f"/>
+      <path d="M6 130H382" fill="none"/>
+    </g>
+    <g transform="translate(214 205)" stroke-width="2.5">
+      <path d="M0 0q4-12 15-12h185q12 0 16 12l-8 12H8z" fill="#d88b51"/>
+      <path d="M8 12v54q0 12 12 12h176q12 0 12-12V12M20 25h160m-160 12h160m-160 12h160" fill="none"/>
+      <path d="M32 23v30m23-30v30m23-30v30m23-30v30m23-30v30m23-30v30m23-30v30" stroke="#f3e5c7"/>
+    </g>
+    <path d="M80 271h478" stroke="var(--far)" stroke-width="2" fill="none"/>`;
+  if (id === '06') return `
+    <path d="M0 192Q144 166 294 194T640 178V300H0Z" fill="var(--mid)"/>
+    <path d="M0 226Q149 205 302 226T640 210V300H0Z" fill="url(#${hatch})" opacity=".8"/>
+    ${palm(86,160,.68)}${palm(554,151,.74)}
+    <path d="M0 236Q160 216 320 237T640 222" fill="none" stroke="#dbe4d9" stroke-width="3"/>
+    <g transform="translate(194 100)" stroke-width="2.5">
+      <path d="M0 0h248v118H0z" fill="#f3e5c7"/>
+      <path d="M0 18h248M14 0v118m220-118v118" fill="none"/>
+      <path d="M24 20h54v91H24z" fill="#a33b24"/><path d="M89 20h54v91H89z" fill="#d88b51"/><path d="M154 20h72v91h-72z" fill="#659795"/>
+      <path d="M24 20q27 13 54 0m11 0q27 13 54 0m11 0q36 13 72 0" fill="none" stroke="#f3e5c7"/>
+      <path d="M39 38v56m16-56v56m49-56v56m17-56v56m48-56v56m19-56v56m18-56v56" stroke="#f3e5c7" stroke-width="1.2"/>
+      <path d="M32 111h40m25 0h40m25 0h56" fill="none"/>
+    </g>
+    <g transform="translate(292 231)" fill="#f3e5c7" stroke-width="1.5">
+      <path d="M0 0h70v37H0zM10-9h50v9H10z"/><path d="M8 8h54m-54 8h54m-54 8h54" fill="none" stroke="currentColor"/>
+    </g>
+    <path d="M106 282q98-19 182 0t237 0" fill="none" stroke="var(--far)" stroke-width="2"/>`;
+  if (id === '07') return `
+    ${skyline(12,199,7,.76)}${skyline(552,200,5,.72)}
+    <path d="M0 216L140 191L310 218L485 190L640 212V300H0Z" fill="var(--mid)"/>
+    <g transform="translate(165 69)" stroke-width="3">
+      <path d="M0 65L154 0L310 65M16 66H294V204H16Z" fill="#f3e5c7"/>
+      <path d="M0 65H310M30 78v116m250-116v116" fill="none"/>
+      <path d="M73 204V119Q73 79 155 79Q237 79 237 119V204Z" fill="currentColor"/>
+      <path d="M87 204V121Q87 93 155 93Q223 93 223 121V204Z" fill="#d9ac84"/>
+      <path d="M98 204v-78q0-25 57-25t57 25v78" fill="none" stroke="#783d30"/>
+      <path d="M38 85h27v18H38zm207 0h27v18h-27zM25 177h36m188 0h36" fill="none"/>
+      <path d="M146 67h18M155 58v18" stroke="#c6562f"/>
+    </g>
+    <path d="M0 270q150-22 320 0t320-2" fill="none" stroke="var(--far)" stroke-width="2"/>`;
+  if (id === '08') return `
+    <path d="M0 177L96 153L182 171L275 140L384 163L480 137L640 158V300H0Z" fill="var(--far)"/>
+    <path d="M0 194Q146 180 312 195T640 184V300H0Z" fill="var(--mid)"/>
+    ${skyline(18,198,7,.7)}${skyline(510,198,6,.68)}
+    <g transform="translate(35 206)" stroke-width="2">
+      <path d="M0 54H566M22 54v-35m518 35V9M22 19h518" fill="none"/>
+      <path d="M75 48q8-30 32-30t32 30m-55-1v-19m22 19V18m21 29V18M179 48q8-30 32-30t32 30m-55-1v-19m22 19V18m21 29V18" fill="none"/>
+    </g>
+    <g transform="translate(157 205)" stroke-width="2.5">
+      <path d="M0 40h103v48H0zM113 28h108v60H113zM232 45h97v43h-97z" fill="#d88b51"/>
+      <path d="M0 53h103m10-11h108m14 15h97M14 40v48m28-48v48m28-48v48m56-60v60m29-60v60m29-60v60m26-43v43m28-43v43m28-43v43" fill="none" stroke="#f3e5c7" stroke-width="1.4"/>
+      <path d="M-8 88h345" fill="none"/>
+    </g>
+    <g transform="translate(401 201)" stroke-width="2.5">
+      <path d="M0 54q67 17 141 0l-15 24H16z" fill="currentColor"/>
+      <path d="M69 51V3L30 48zm8-35 47 32H77z" fill="#f3e5c7"/>
+      <path d="M5 88h132m-118 8h107" fill="none" stroke="#dbe4d9"/>
+    </g>`;
   if (id === '01') return `
     <g fill="#f7e6c6" stroke-width="2">
       <path d="M239 171v-52l28-11h64l25 11v52zM266 109v62m65-62v62M236 123h122"/>
