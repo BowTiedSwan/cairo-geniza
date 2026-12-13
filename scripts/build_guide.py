@@ -42,4 +42,18 @@ if __name__=="__main__":
     article{{max-width:780px;margin:36px auto 80px}}article h1{{font-size:clamp(42px,5vw,68px)}}article h2{{font-size:32px;line-height:1.15;letter-spacing:-.05em;margin:40px 0 16px}}article p{{font:18px/1.65 var(--body);margin:14px 0;overflow-wrap:anywhere}}article a{{color:var(--red)}}.contents{{display:grid;gap:6px;border-block:1px solid var(--faint);padding:16px 0;margin:20px 0;font:14px/1.5 var(--sans)}}
     </style></head><body><header class="masthead"><div class="shell mast-inner"><a class="wordmark" href="../index.html#sources"><img src="../assets/mark.svg" alt=""> Geniza Atlas</a></div></header><main class="shell"><article><span class="eyebrow">Sources / Research guide</span><h1>{escape(title)}</h1><nav aria-label="In this guide" class="contents">{"".join(contents)}</nav>{"".join(parts)}<a href="../index.html#sources">← Back to the source directory</a></article></main></body></html>'''
     links=''.join(f'<link rel="stylesheet" href="../{name}.css">' for name in ('atlas','interiors'))
-    OUTPUT.write_text(html.replace('</head>',links+'</head>'),encoding="utf-8")
+    social = f'''
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Geniza Atlas">
+<meta property="og:url" content="https://cairo-geniza.vercel.app/reports/guide.html">
+<meta property="og:title" content="{escape(title)} · The Geniza Atlas">
+<meta property="og:description" content="Where to find Cairo Geniza manuscripts, compare scholarly editions and trace the evidence behind the atlas.">
+<meta property="og:image" content="https://cairo-geniza.vercel.app/assets/geniza-atlas.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Geniza Atlas — an illustrated map of Alexandria, Fustat and Jerusalem with a sailing ship in the Mediterranean.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cairo-geniza.vercel.app/assets/geniza-atlas.jpg">
+'''
+    OUTPUT.write_text(html.replace('</head>',links+social+'</head>'),encoding="utf-8")

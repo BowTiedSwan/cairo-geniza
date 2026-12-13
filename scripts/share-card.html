@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>The Geniza Atlas · Social artwork</title>
+<base href="../assets/">
+<style>
+  @font-face { font-family: Instrument; src: url(fonts/instrument-serif.woff2) }
+  @font-face { font-family: Instrument; font-style: italic; src: url(fonts/instrument-serif-italic.woff2) }
+  @font-face { font-family: DM; src: url(fonts/dm-sans.woff2) }
+  body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #f7f1e2; color: #152e29 }
+  body::after { content: ''; position: absolute; inset: 0; background: url(grain.png); mix-blend-mode: multiply; opacity: .14 }
+  .map { position: absolute; inset: 0; background: url(relief.webp) 0 -122px / 1788px 1193px no-repeat;
+    mask-image: radial-gradient(ellipse 653px 810px at 0 249px, transparent 49%, #0001 68%, #000 100%) }
+  .city, .ship { position: absolute; transform: translate(-50%,-100%); filter: drop-shadow(2px 6px 4px #461c0e42) }
+  .label { position: absolute; transform: translateX(-50%); font: italic 31px Instrument; color: #34251b;
+    text-shadow: 0 0 5px #fff3d4,0 0 12px #fff3d4,0 0 10px #fff3d4 }
+  .title { position: absolute; width: 545px; left: 18px; top: 79px; text-align: center }
+  .ornament { display: flex; align-items: center; justify-content: center; gap: 20px }
+  .ornament::before, .ornament::after { content: ''; width: 108px; height: 1px; background: #ac6748 }
+  h1 { margin: 24px 0 43px; font: 132px/.95 Instrument; letter-spacing: -.05em }
+  em { display: block; color: #a13e25; font-size: 198px; line-height: .85; letter-spacing: -.055em; padding-right: 20px }
+  p { margin: 0; font: 600 18px DM; letter-spacing: .19em; text-transform: uppercase }
+</style>
+<div class="map"></div>
+<svg width="1200" height="630" style="position:absolute" fill="none">
+  <path d="M639 348 Q868 212 1072 305 Q955 433 815 461 Q713 408 639 348 M815 461 Q714 512 891 676"
+        stroke="#913c22" stroke-width="2.6" stroke-dasharray="2 8" stroke-linecap="round"
+        style="filter:drop-shadow(0 1px 1px #ffedc8)"/>
+</svg>
+<img class="ship" src="dhow.svg" width="125" style="left:790px;top:241px">
+<img class="city" src="cities/alexandria.svg" width="185" style="left:621px;top:361px">
+<img class="city" src="cities/jerusalem.svg" width="202" style="left:1072px;top:322px">
+<img class="city" src="cities/fustat.svg" width="263" style="left:820px;top:468px">
+<span class="label" style="left:609px;top:364px">Alexandria</span>
+<span class="label" style="left:1090px;top:324px">Jerusalem</span>
+<span class="label" style="left:827px;top:471px">Fustat</span>
+<div class="title">
+  <div class="ornament"><img src="mark.svg" width="68" height="68"></div>
+  <h1>The Geniza <em>Atlas</em></h1>
+  <p>A world in fragments</p>
+</div>
+</html>

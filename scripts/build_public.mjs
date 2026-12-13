@@ -11,7 +11,7 @@ const files = [
   "corpus.js", "discovery.js", "document-desk.js", "facsimile.css",
   "facsimile.js", "map.css", "map.js", "reports/guide.html",
   "atlas.css", "plate.js", "terrain.js", "time.js", "interior.js", "interiors.css", "search.js", "search.css",
-  "assets/dhow.svg", "assets/grain.png", "assets/world.webp", "assets/relief.webp", "assets/overview.webp",
+  "assets/geniza-atlas.jpg", "assets/dhow.svg", "assets/grain.png", "assets/world.webp", "assets/relief.webp", "assets/overview.webp",
   "assets/relief-height.png", "assets/overview-height.png",
   ...["fustat","alexandria","antioch","jerusalem","town","port"].map(city=>`assets/cities/${city}.svg`),
   ...["dm-sans","dm-sans-ext","instrument-serif","instrument-serif-italic","instrument-serif-ext","instrument-serif-ext-italic"].map(f=>`assets/fonts/${f}.woff2`),
